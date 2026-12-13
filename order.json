@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 15:08（沪）",
+  "updatedAt": "2026-12-13 15:22（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "vac",
@@ -8,8 +8,8 @@
     "light",
     "balm",
     "stain",
-    "clean",
     "mug",
+    "clean",
     "tape",
     "crack",
     "scratch",
@@ -25,43 +25,43 @@
   "topMomentum": [
     {
       "id": "vac",
-      "d2h": 1618,
-      "d6h": 1618,
-      "d24h": 1618,
-      "views": 1618
+      "d2h": 1702,
+      "d6h": 1702,
+      "d24h": 1702,
+      "views": 1702
     },
     {
       "id": "pan",
-      "d2h": 1120,
+      "d2h": 810,
       "d6h": 1482,
       "d24h": 1482,
       "views": 1482
     },
     {
       "id": "spray",
-      "d2h": 699,
-      "d6h": 6628,
-      "d24h": 26028,
-      "views": 26028
+      "d2h": 667,
+      "d6h": 1747,
+      "d24h": 26061,
+      "views": 26061
     },
     {
       "id": "light",
-      "d2h": 7,
-      "d6h": 1318,
-      "d24h": 1318,
-      "views": 1318
+      "d2h": 9,
+      "d6h": 36,
+      "d24h": 1320,
+      "views": 1320
     },
     {
       "id": "balm",
       "d2h": 5,
-      "d6h": 14,
+      "d6h": 9,
       "d24h": 23,
       "views": 1516
     },
     {
       "id": "stain",
       "d2h": 5,
-      "d6h": 12,
+      "d6h": 7,
       "d24h": 17,
       "views": 1331
     }
