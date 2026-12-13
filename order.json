@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-14 05:13（沪）",
+  "updatedAt": "2026-12-14 07:44（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
+    "crack",
     "vac",
-    "tape",
     "spray",
     "pan",
-    "light",
+    "tape",
     "jump",
+    "light",
     "clean",
     "stain",
     "balm",
     "mug",
-    "crack",
-    "glow",
     "scratch",
+    "glow",
     "dash",
     "mold",
     "wood",
@@ -28,13 +28,16 @@
     "lock"
   ],
   "tags": {
-    "vac": "Trending #1",
+    "crack": "Trending #1",
+    "vac": "Viral Reel",
     "spray": "Viral Reel"
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "tape",
+      "heroSku": "scratch",
       "skus": [
+        "scratch",
+        "crack",
         "tape",
         "vac",
         "spray",
@@ -44,8 +47,6 @@
         "balm",
         "mug",
         "stain",
-        "crack",
-        "scratch",
         "mold",
         "wood",
         "pet",
@@ -79,46 +80,46 @@
   },
   "topMomentum": [
     {
-      "id": "vac",
-      "d2h": 0,
-      "d6h": 329,
-      "d24h": 18505,
-      "views": 18505
+      "id": "crack",
+      "d2h": 495,
+      "d6h": 495,
+      "d24h": 495,
+      "views": 495
     },
     {
-      "id": "tape",
-      "d2h": 0,
-      "d6h": 114,
-      "d24h": 114,
-      "views": 114
+      "id": "vac",
+      "d2h": 62,
+      "d6h": 276,
+      "d24h": 18650,
+      "views": 18650
     },
     {
       "id": "spray",
-      "d2h": 0,
-      "d6h": 46,
-      "d24h": 7469,
-      "views": 26869
+      "d2h": 12,
+      "d6h": 50,
+      "d24h": 7504,
+      "views": 26904
     },
     {
       "id": "pan",
-      "d2h": 0,
-      "d6h": 32,
-      "d24h": 1585,
-      "views": 1585
+      "d2h": 3,
+      "d6h": 25,
+      "d24h": 1597,
+      "views": 1597
     },
     {
-      "id": "light",
-      "d2h": 0,
-      "d6h": 11,
-      "d24h": 1358,
-      "views": 1358
+      "id": "tape",
+      "d2h": 2,
+      "d6h": 134,
+      "d24h": 134,
+      "views": 134
     },
     {
       "id": "jump",
       "d2h": 0,
-      "d6h": 4,
-      "d24h": 4,
-      "views": 4
+      "d6h": 126,
+      "d24h": 126,
+      "views": 126
     }
   ]
 }
