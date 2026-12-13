@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Nora Simmons (@norasimmons105) | Tested Reel Finds</title>
+  <meta name="description" content="Exact home, auto, and everyday fixes tested on @norasimmons105 Instagram Reels. Filter by the keyword from any video." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F6F7F9;
+      --surface: #FFFFFF;
+      --border: #E2E5EC;
+      --border-strong: #CBD0DC;
+      --ink: #13161E;
+      --ink-muted: #555D6E;
+      --ink-soft: #7A8294;
+      --amazon-gold: #F5A51C;
+      --amazon-gold-hover: #E6950A;
+      --wine-bg: #FFF1F3;
+      --wine-ink: #9F1239;
+      --wine-border: #FECDD3;
+      --focus-ring: #13161E;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 48px;
+    }
+
+    .shell {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 20px 16px 0;
+    }
+
+    .profile-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: #13161E;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 19px;
+      flex-shrink: 0;
+      overflow: hidden;
+      border: 2px solid var(--surface);
+      box-shadow: 0 1px 3px rgba(19, 22, 30, 0.12);
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-meta h1 {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .profile-handle {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      text-decoration: none;
+    }
+
+    .profile-handle:hover {
+      text-decoration: underline;
+    }
+
+    .profile-bio {
+      font-size: 14px;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .disclosure-bar {
+      font-size: 12px;
+      color: var(--ink-muted);
+      background: #ECEEF3;
+      border-radius: 8px;
+      padding: 8px 11px;
+      margin-bottom: 16px;
+    }
+
+    .search-wrap {
+      position: relative;
+      margin-bottom: 10px;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 44px;
+      padding: 0 38px 0 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .search-input::placeholder {
+      color: var(--ink-soft);
+    }
+
+    .search-input:focus {
+      border-color: var(--focus-ring);
+      box-shadow: 0 0 0 1px var(--focus-ring);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 17px;
+      height: 17px;
+      color: var(--ink-soft);
+      pointer-events: none;
+    }
+
+    .clear-btn {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: #ECEEF3;
+      color: var(--ink-muted);
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 13px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .chips {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+      scrollbar-width: none;
+    }
+
+    .chips::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .chip.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .featured-card {
+      background: var(--surface);
+      border: 1.5px solid var(--ink);
+      border-radius: 14px;
+      padding: 14px;
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .thumb-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 14;
+      border-radius: 9px;
+      overflow: hidden;
+      background: #E6E8EE;
+    }
+
+    .thumb-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .kw-pill {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: #EFF1F5;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .kw-pill.viral {
+      background: var(--wine-bg);
+      color: var(--wine-ink);
+      border: 1px solid var(--wine-border);
+    }
+
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-width: 0;
+    }
+
+    .card-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .btn-amazon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      background: var(--amazon-gold);
+      color: var(--ink);
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .btn-amazon:hover {
+      background: var(--amazon-gold-hover);
+    }
+
+    .alt-link {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-align: center;
+    }
+
+    .list-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .item-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 12px;
+      display: grid;
+      grid-template-columns: 94px 1fr;
+      gap: 13px;
+    }
+
+    .item-card.highlighted {
+      border: 1.5px solid var(--ink);
+      background: #FFFDF8;
+    }
+
+    .empty-state {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 18px;
+      text-align: center;
+    }
+
+    .empty-state p {
+      font-size: 14px;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+
+    .reset-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+
+    footer p + p {
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="profile-head">
+        <div class="avatar">
+          <img src="thumbs/01_sofa_spray.jpg" alt="Nora Simmons tested finds" />
+        </div>
+        <div class="profile-meta">
+          <h1>Nora Simmons</h1>
+          <a class="profile-handle" href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">@norasimmons105 on Instagram</a>
+        </div>
+      </div>
+      <p class="profile-bio">Every 3-second home, auto, and everyday fix tested in our Reels. Tap the keyword from the video or search below.</p>
+      <p class="disclosure-bar">As an Amazon Associate I earn from qualifying purchases.</p>
+    </header>
+
+    <section aria-label="Filter tested products">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="kwInput" class="search-input" type="search" placeholder="Type reel keyword (Spray, Light, Clean, Mug...)" autocomplete="off" />
+        <button id="clearBtn" class="clear-btn" type="button" aria-label="Clear search">&times;</button>
+      </div>
+
+      <div class="chips" id="chipBar">
+        <button class="chip active" data-kw="all" type="button">All finds</button>
+        <button class="chip" data-kw="spray" type="button">Spray</button>
+        <button class="chip" data-kw="light" type="button">Light</button>
+        <button class="chip" data-kw="clean" type="button">Clean</button>
+        <button class="chip" data-kw="balm" type="button">Balm</button>
+        <button class="chip" data-kw="stain" type="button">Stain</button>
+        <button class="chip" data-kw="mug" type="button">Mug</button>
+        <button class="chip" data-kw="pan" type="button">Pan</button>
+        <button class="chip" data-kw="vac" type="button">Vac</button>
+        <button class="chip" data-kw="tape" type="button">Tape</button>
+      </div>
+    </section>
+
+    <section id="productContainer" aria-label="Tested Amazon finds"></section>
+
+    <div id="emptyState" class="empty-state">
+      <p>No reel matched that keyword. Try Spray, Light, Clean, Mug, Pan, Vac, or Tape.</p>
+      <button id="resetSearch" class="reset-btn" type="button">Show all tested finds</button>
+    </div>
+
+    <footer>
+      <p>As an Amazon Associate I earn from qualifying purchases. Product availability is managed directly on Amazon.com.</p>
+      <p>&copy; 2026 Nora Simmons (@norasimmons105)</p>
+    </footer>
+  </main>
+
+  <script>
+    const TAG = 'norafinds0d8-20';
+    const PRODUCTS = [
+      {
+        id: 'spray',
+        keyword: 'Spray',
+        aliases: ['spray', 'wine', 'sofa', 'couch', 'waterproof', 'linen'],
+        featured: true,
+        badge: 'Most requested reel · Keyword: Spray',
+        title: 'Hydrophobic Fabric & Upholstery Water Shield',
+        desc: 'Repels red wine, iced coffee, and spills on light linen sofas so liquids bead up and roll right off.',
+        thumb: 'thumbs/01_sofa_spray.jpg',
+        asin: 'B085JZ2SNS',
+        searchQuery: 'waterproof+fabric+protector+spray+couch+upholstery',
+        altLabel: 'Browse more fabric protector sprays on Amazon'
+      },
+      {
+        id: 'light',
+        keyword: 'Light',
+        aliases: ['light', 'headlight', 'car', 'yellow', 'foggy'],
+        featured: false,
+        badge: 'Keyword: Light',
+        title: 'Ceramic Headlight Restoration Kit',
+        desc: 'Clears oxidized, yellow headlights back to factory clarity in minutes without an $800 shop visit.',
+        thumb: 'thumbs/02_headlight.jpg',
+        asin: 'B084RQKLV8',
+        searchQuery: 'headlight+restoration+spray+kit+clear',
+        altLabel: 'See more headlight restoration sprays'
+      },
+      {
+        id: 'clean',
+        keyword: 'Clean',
+        aliases: ['clean', 'sneaker', 'shoe', 'white', 'foam', 'mud'],
+        featured: false,
+        badge: 'Keyword: Clean',
+        title: 'White Sneaker Cleaner & Brush Kit',
+        desc: 'Lifts black mud and scuffs off leather, mesh, and rubber soles without soaking your shoes.',
+        thumb: 'thumbs/03_sneaker.jpg',
+        asin: 'B00A7NDT3A',
+        searchQuery: 'white+sneaker+foam+cleaner+with+brush',
+        altLabel: 'See pocket foam brush bottles'
+      },
+      {
+        id: 'balm',
+        keyword: 'Balm',
+        aliases: ['balm', 'leather', 'link', 'seat', 'scratch', 'cognac'],
+        featured: false,
+        badge: 'Keyword: Balm / Link',
+        title: 'Leather Recoloring & Scratch Repair Balm',
+        desc: 'Blends away key scratches and worn spots on cognac, tan, brown, or black leather seats and couches.',
+        thumb: 'thumbs/04_leather.jpg',
+        asin: 'B00FOKONJ0',
+        searchQuery: 'leather+recoloring+balm+scratch+repair',
+        altLabel: 'Pick your exact leather color shade'
+      },
+      {
+        id: 'stain',
+        keyword: 'Stain',
+        aliases: ['stain', 'link', 'coffee', 'coat', 'shirt', 'pocket'],
+        featured: false,
+        badge: 'Keyword: Stain / Link',
+        title: 'Instant Portable Clothes Stain Treater Spray',
+        desc: 'Erases fresh iced coffee, wine, and food splashes from white coats and shirts on the go.',
+        thumb: 'thumbs/05_stain.jpg',
+        asin: 'B01EIG6A4Q',
+        searchQuery: 'instant+clothes+stain+remover+spray+portable',
+        altLabel: 'See travel-size stain remover sprays'
+      },
+      {
+        id: 'mug',
+        keyword: 'Mug',
+        aliases: ['mug', 'coffee', 'vortex', 'stirring', 'protein'],
+        featured: false,
+        badge: 'Keyword: Mug',
+        title: 'Rechargeable Magnetic Self-Stirring Mug',
+        desc: 'One tap spins espresso, cocoa, or protein coffee into a smooth vortex with zero clumps.',
+        thumb: 'thumbs/06_mug.jpg',
+        asin: 'B09V7Q7FV3',
+        searchQuery: 'rechargeable+magnetic+self+stirring+coffee+mug',
+        altLabel: 'See more self-stirring mugs on Amazon'
+      },
+      {
+        id: 'pan',
+        keyword: 'Pan',
+        aliases: ['pan', 'pot', 'cookware', 'stainless', 'burnt', 'paste'],
+        featured: false,
+        badge: 'Keyword: Pan',
+        title: 'Miracle Cookware & Stainless Steel Cleaning Paste',
+        desc: 'Cuts through baked-on black grease and scorched pan bottoms back to a clean mirror shine.',
+        thumb: 'thumbs/07_pan.jpg',
+        asin: 'B00DU5SRIY',
+        searchQuery: 'stainless+steel+cookware+burnt+pan+cleaner+paste',
+        altLabel: 'Also view Bar Keepers Friend options'
+      },
+      {
+        id: 'vac',
+        keyword: 'Vac',
+        aliases: ['vac', 'vacuum', 'cereal', 'crumbs', 'interior'],
+        featured: false,
+        badge: 'Keyword: Vac',
+        title: 'Cordless High-Power Mini Car Vacuum',
+        desc: 'Glovebox-sized turbo suction clears spilled cereal, crumbs, and pet hair out of seat seams.',
+        thumb: 'thumbs/08_car_vac.jpg',
+        asin: 'B0B596Q91H',
+        searchQuery: 'portable+cordless+mini+car+vacuum+high+power',
+        altLabel: 'Browse compact cordless car vacuums'
+      },
+      {
+        id: 'tape',
+        keyword: 'Tape',
+        aliases: ['tape', 'nano', 'mounting', 'clear', 'wall'],
+        featured: false,
+        badge: 'Keyword: Tape',
+        title: 'Heavy-Duty Clear Nano Mounting Tape',
+        desc: 'Holds heavy organizers, frames, and tools firmly on smooth walls and peels off cleanly without residue.',
+        thumb: 'thumbs/09_nano_tape.jpg',
+        asin: 'B07VNSXY31',
+        searchQuery: 'heavy+duty+clear+nano+double+sided+mounting+tape',
+        altLabel: 'See multipack rolls on Amazon'
+      }
+    ];
+
+    const container = document.getElementById('productContainer');
+    const kwInput = document.getElementById('kwInput');
+    const clearBtn = document.getElementById('clearBtn');
+    const emptyState = document.getElementById('emptyState');
+    const chipBar = document.getElementById('chipBar');
+
+    function render(filterText = '') {
+      const q = filterText.trim().toLowerCase();
+      clearBtn.style.display = q ? 'flex' : 'none';
+
+      const matched = PRODUCTS.filter((p) => {
+        if (!q || q === 'all') return true;
+        return (
+          p.id === q ||
+          p.keyword.toLowerCase().includes(q) ||
+          p.title.toLowerCase().includes(q) ||
+          p.desc.toLowerCase().includes(q) ||
+          p.aliases.some((a) => a.includes(q))
+        );
+      });
+
+      if (matched.length === 0) {
+        container.innerHTML = '';
+        emptyState.style.display = 'block';
+        return;
+      }
+
+      emptyState.style.display = 'none';
+      let html = '';
+      const rest = [];
+
+      matched.forEach((p, idx) => {
+        const dpUrl = `https://www.amazon.com/dp/${p.asin}?tag=${TAG}`;
+        const searchUrl = `https://www.amazon.com/s?k=${p.searchQuery}&tag=${TAG}`;
+        const isHero = (p.featured && (!q || q === 'all')) || (q && idx === 0);
+
+        if (isHero) {
+          html += `
+            <article class="featured-card">
+              <a class="thumb-box" href="${dpUrl}" target="_blank" rel="noopener sponsored">
+                <img src="${p.thumb}" alt="${p.title}" loading="eager" />
+              </a>
+              <div class="card-body">
+                <div>
+                  <span class="kw-pill ${p.id === 'spray' ? 'viral' : ''}">${p.badge}</span>
+                  <h2 class="card-title">${p.title}</h2>
+                  <p class="card-desc">${p.desc}</p>
+                </div>
+                <div class="cta-group">
+                  <a class="btn-amazon" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon</a>
+                  <a class="alt-link" href="${searchUrl}" target="_blank" rel="noopener sponsored">${p.altLabel}</a>
+                </div>
+              </div>
+            </article>
+          `;
+        } else {
+          rest.push(`
+            <article class="item-card">
+              <a class="thumb-box" href="${dpUrl}" target="_blank" rel="noopener sponsored">
+                <img src="${p.thumb}" alt="${p.title}" loading="lazy" />
+              </a>
+              <div class="card-body">
+                <div>
+                  <span class="kw-pill">${p.badge}</span>
+                  <h2 class="card-title">${p.title}</h2>
+                  <p class="card-desc">${p.desc}</p>
+                </div>
+                <div class="cta-group">
+                  <a class="btn-amazon" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon</a>
+                  <a class="alt-link" href="${searchUrl}" target="_blank" rel="noopener sponsored">${p.altLabel}</a>
+                </div>
+              </div>
+            </article>
+          `);
+        }
+      });
+
+      if (rest.length > 0) {
+        html += `<div class="list-grid">${rest.join('')}</div>`;
+      }
+      container.innerHTML = html;
+    }
+
+    function setFilter(val) {
+      const clean = (val || '').trim().toLowerCase();
+      document.querySelectorAll('.chip').forEach((btn) => {
+        const bkw = btn.dataset.kw;
+        btn.classList.toggle('active', (!clean && bkw === 'all') || bkw === clean);
+      });
+      render(clean);
+    }
+
+    kwInput.addEventListener('input', (e) => setFilter(e.target.value));
+
+    clearBtn.addEventListener('click', () => {
+      kwInput.value = '';
+      setFilter('');
+      kwInput.focus();
+    });
+
+    document.getElementById('resetSearch').addEventListener('click', () => {
+      kwInput.value = '';
+      setFilter('');
+    });
+
+    chipBar.addEventListener('click', (e) => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      const kw = btn.dataset.kw;
+      kwInput.value = kw === 'all' ? '' : btn.textContent;
+      setFilter(kw === 'all' ? '' : kw);
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const initialKw = params.get('k') || params.get('kw') || window.location.hash.replace('#', '');
+    if (initialKw) {
+      kwInput.value = initialKw;
+      setFilter(initialKw);
+    } else {
+      render('');
+    }
+  </script>
+</body>
+</html>
