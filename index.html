@@ -120,6 +120,21 @@
       margin-bottom: 10px;
     }
 
+    .region-bar {
+      display: none;
+      font-size: 11.5px;
+      color: #1E3A5F;
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      border-radius: 7px;
+      padding: 6px 10px;
+      margin-bottom: 10px;
+    }
+
+    .region-bar strong {
+      font-weight: 700;
+    }
+
     .search-wrap {
       position: relative;
       margin-bottom: 8px;
@@ -474,6 +489,7 @@
         </div>
       </div>
       <p class="disclosure-bar">As an Amazon Associate I earn from qualifying purchases.</p>
+      <p id="regionBar" class="region-bar"></p>
     </header>
 
     <section aria-label="Filter tested products">
@@ -509,6 +525,18 @@
 
   <script>
     const TAG = 'norafinds0d8-20';
+    // Regional Amazon stores for Tier-1 non-US visitors (plug in OneLink/regional tags anytime)
+    const REGIONAL_STORES = {
+      CA: { label: 'Amazon.ca', host: 'www.amazon.ca', tag: '' },
+      GB: { label: 'Amazon.co.uk', host: 'www.amazon.co.uk', tag: '' },
+      AU: { label: 'Amazon.com.au', host: 'www.amazon.com.au', tag: '' },
+      DE: { label: 'Amazon.de', host: 'www.amazon.de', tag: '' },
+      FR: { label: 'Amazon.fr', host: 'www.amazon.fr', tag: '' },
+      IT: { label: 'Amazon.it', host: 'www.amazon.it', tag: '' },
+      ES: { label: 'Amazon.es', host: 'www.amazon.es', tag: '' },
+      JP: { label: 'Amazon.co.jp', host: 'www.amazon.co.jp', tag: '' },
+    };
+    let visitorCountry = 'US';
     // AUTO_ORDER_START
     const DEFAULT_ORDER = ["pan","vac","spray","light","balm","stain","clean","mug","tape","crack","scratch","mold","wood","pet","glass"];
     const DEFAULT_TAGS = {"pan":"Trending #1","vac":"Just Posted","spray":"Viral Reel"};
@@ -744,10 +772,15 @@
 
       let html = '';
 
+      const regionStore = visitorCountry !== 'US' ? REGIONAL_STORES[visitorCountry] || null : null;
+
       if (isFiltered) {
         const hero = matched[0];
         const dpUrl = `https://www.amazon.com/dp/${hero.asin}?tag=${TAG}`;
         const searchUrl = `https://www.amazon.com/s?k=${hero.searchQuery}&tag=${TAG}`;
+        const regionalUrl = regionStore
+          ? `https://${regionStore.host}/s?k=${hero.searchQuery}${regionStore.tag ? `&tag=${regionStore.tag}` : ''}`
+          : '';
         const tagLabel = activeTags[hero.id] ? `${activeTags[hero.id]} · ${hero.keyword}` : `Keyword: ${hero.keyword}`;
 
         html += `
@@ -762,8 +795,8 @@
                 <p class="card-desc">${hero.desc}</p>
               </div>
               <div class="cta-group">
-                <a class="btn-amazon" data-sku="${hero.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon →</a>
-                <a class="alt-link" data-sku="${hero.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${hero.altLabel}</a>
+                <a class="btn-amazon" data-sku="${hero.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon US →</a>
+                ${regionalUrl ? `<a class="alt-link" data-sku="${hero.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Or shop on ${regionStore.label} →</a>` : `<a class="alt-link" data-sku="${hero.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${hero.altLabel}</a>`}
               </div>
             </div>
           </article>
@@ -784,6 +817,10 @@
 
     function renderGridCard(p, idx) {
       const dpUrl = `https://www.amazon.com/dp/${p.asin}?tag=${TAG}`;
+      const regionStore = visitorCountry !== 'US' ? REGIONAL_STORES[visitorCountry] || null : null;
+      const regionalUrl = regionStore
+        ? `https://${regionStore.host}/s?k=${p.searchQuery}${regionStore.tag ? `&tag=${regionStore.tag}` : ''}`
+        : '';
       const tagText = activeTags[p.id] ? `${activeTags[p.id]} · ${p.keyword}` : p.keyword;
       const isHot = idx === 0 || Boolean(activeTags[p.id]);
       return `
@@ -796,6 +833,7 @@
             <h2 class="grid-title">${p.title}</h2>
             <div class="grid-cta">
               <a class="btn-amazon" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">Shop on Amazon →</a>
+              ${regionalUrl ? `<a class="alt-link" data-sku="${p.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Also on ${regionStore.label}</a>` : ''}
             </div>
           </div>
         </article>
@@ -861,11 +899,23 @@
       })
       .catch(() => {});
 
-    // Privacy-safe visit & outbound click telemetry (bot-filtered, mobile zero-drop, skips ?notrack=1)
+    // Privacy-safe visit & outbound click telemetry (bot-filtered, country + Bio/DM source attributed, mobile zero-drop, skips ?notrack=1)
     const METRIC_BASE = 'https://abacus.jasoncameron.dev/hit/norafinds0d8_live';
     const noTrack = params.get('notrack') === '1';
     const BOT_UA_RE = /bot|crawl|spider|slurp|facebookexternalhit|facebot|meta-external|whatsapp|telegrambot|twitterbot|linkedinbot|discordbot|headless|phantom|puppeteer|playwright|lighthouse|pagespeed|curl|wget|python|go-http|axios|node-fetch|ahrefs|semrush|bingpreview|applebot/i;
     const MOBILE_OR_INAPP_RE = /iPhone|iPad|iPod|Android|Instagram|FBAN|FBAV|Musical_ly|ByteLocale|TikTok/i;
+
+    function resolveTrafficSource() {
+      const rawSrc = (params.get('src') || params.get('utm_source') || '').trim().toLowerCase();
+      if (rawSrc === 'dm' || rawSrc === 'comment' || rawSrc === 'autodm') return 'dm';
+      if (rawSrc === 'bio' || rawSrc === 'ig' || rawSrc === 'profile') return 'bio';
+      if (rawSrc === 'tk' || rawSrc === 'tiktok') return 'tk';
+      const ref = (document.referrer || '').toLowerCase();
+      if (ref.includes('instagram.com')) return initialKw ? 'dm' : 'bio';
+      if (ref.includes('tiktok.com')) return 'tk';
+      return initialKw ? 'dm' : 'bio';
+    }
+    const trafficSource = resolveTrafficSource();
 
     function isLikelyBot() {
       if (noTrack) return true;
@@ -888,7 +938,44 @@
       }).catch(() => {});
     }
 
-    function recordPageview() {
+    let countryResolved = false;
+    const countryPromise = (async () => {
+      try {
+        const cached = sessionStorage.getItem('nf_cc');
+        if (cached && /^[A-Z]{2}$/.test(cached)) {
+          visitorCountry = cached;
+          countryResolved = true;
+          return cached;
+        }
+      } catch {}
+      try {
+        const ac = new AbortController();
+        const tid = setTimeout(() => ac.abort(), 1600);
+        const r = await fetch('https://api.country.is/', { signal: ac.signal, cache: 'no-store' });
+        clearTimeout(tid);
+        if (r.ok) {
+          const j = await r.json();
+          const cc = String(j?.country || '').trim().toUpperCase();
+          if (/^[A-Z]{2}$/.test(cc)) {
+            visitorCountry = cc;
+            countryResolved = true;
+            try { sessionStorage.setItem('nf_cc', cc); } catch {}
+            if (cc !== 'US' && REGIONAL_STORES[cc]) {
+              const bar = document.getElementById('regionBar');
+              if (bar) {
+                bar.innerHTML = `Shopping outside the US? Direct links open <strong>Amazon US</strong>, and each card also includes a local <strong>${REGIONAL_STORES[cc].label}</strong> option.`;
+                bar.style.display = 'block';
+              }
+              render(currentFilter);
+            }
+            return cc;
+          }
+        }
+      } catch {}
+      return visitorCountry;
+    })();
+
+    async function recordPageview() {
       if (isLikelyBot() || document.visibilityState !== 'visible') return;
       const dayKey = getShanghaiDayKey();
       try {
@@ -897,6 +984,19 @@
       } catch {}
       hitMetric('pageview');
       hitMetric('pv_' + dayKey);
+      hitMetric('pv_src_' + trafficSource);
+      const cc = await Promise.race([
+        countryPromise,
+        new Promise((resolve) => setTimeout(() => resolve(countryResolved ? visitorCountry : 'UNK'), 1700)),
+      ]);
+      if (cc === 'US') {
+        hitMetric('pv_us');
+      } else if (cc && cc !== 'UNK') {
+        hitMetric('pv_non_us');
+        if (['CA', 'GB', 'AU', 'IN', 'IR', 'TR', 'DE'].includes(cc)) {
+          hitMetric('pv_cc_' + cc.toLowerCase());
+        }
+      }
     }
 
     if (!isLikelyBot()) {
@@ -929,14 +1029,23 @@
         lastClickTs = now;
 
         const dayKey = getShanghaiDayKey();
+        const geoClickKey = countryResolved
+          ? visitorCountry === 'US'
+            ? 'clicks_us'
+            : 'clicks_non_us'
+          : null;
         const fireClicks = () =>
           isDupTap
             ? Promise.resolve()
-            : Promise.allSettled([
-                hitMetric('click_' + sku),
-                hitMetric('clicks_total'),
-                hitMetric('clicks_' + dayKey),
-              ]);
+            : Promise.allSettled(
+                [
+                  hitMetric('click_' + sku),
+                  hitMetric('clicks_total'),
+                  hitMetric('clicks_' + dayKey),
+                  hitMetric('clicks_src_' + trafficSource),
+                  geoClickKey ? hitMetric(geoClickKey) : null,
+                ].filter(Boolean)
+              );
 
         const isPlainClick =
           e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
