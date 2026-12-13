@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-13 14:22（沪）",
+  "updatedAt": "2026-12-13 14:52（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "pan",
-    "spray",
     "vac",
+    "spray",
     "light",
     "balm",
     "stain",
@@ -20,30 +20,30 @@
   ],
   "tags": {
     "pan": "Trending #1",
-    "spray": "Viral Reel",
-    "vac": "Just Posted"
+    "vac": "Just Posted",
+    "spray": "Viral Reel"
   },
   "topMomentum": [
     {
       "id": "pan",
-      "d2h": 1307,
-      "d6h": 1459,
-      "d24h": 1459,
-      "views": 1459
-    },
-    {
-      "id": "spray",
-      "d2h": 596,
-      "d6h": 6331,
-      "d24h": 25731,
-      "views": 25731
+      "d2h": 1311,
+      "d6h": 1463,
+      "d24h": 1463,
+      "views": 1463
     },
     {
       "id": "vac",
-      "d2h": 454,
-      "d6h": 454,
-      "d24h": 454,
-      "views": 454
+      "d2h": 749,
+      "d6h": 749,
+      "d24h": 749,
+      "views": 749
+    },
+    {
+      "id": "spray",
+      "d2h": 666,
+      "d6h": 6401,
+      "d24h": 25801,
+      "views": 25801
     },
     {
       "id": "light",
