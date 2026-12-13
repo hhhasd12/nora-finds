@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Nora Simmons (@norasimmons105) | Tested Reel Finds</title>
-  <meta name="description" content="Exact home, auto, and everyday fixes tested on @norasimmons105 Instagram Reels. Filter by the keyword from any video." />
+  <meta name="description" content="Exact home, auto, and everyday fixes tested on @norasimmons105 Instagram Reels. Sorted by trending Reels." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -19,9 +19,10 @@
       --ink-soft: #7A8294;
       --amazon-gold: #F5A51C;
       --amazon-gold-hover: #E6950A;
-      --wine-bg: #FFF1F3;
-      --wine-ink: #9F1239;
-      --wine-border: #FECDD3;
+      --hot-bg: #BE123C;
+      --hot-soft-bg: #FFF1F3;
+      --hot-soft-ink: #9F1239;
+      --hot-soft-border: #FECDD3;
       --focus-ring: #13161E;
     }
 
@@ -35,27 +36,27 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       background-color: var(--bg);
       color: var(--ink);
-      line-height: 1.45;
+      line-height: 1.4;
       -webkit-font-smoothing: antialiased;
-      padding-bottom: 48px;
+      padding-bottom: 44px;
     }
 
     .shell {
-      max-width: 540px;
+      max-width: 560px;
       margin: 0 auto;
-      padding: 20px 16px 0;
+      padding: 14px 12px 0;
     }
 
     .profile-head {
       display: flex;
       align-items: center;
-      gap: 14px;
-      margin-bottom: 12px;
+      gap: 11px;
+      margin-bottom: 8px;
     }
 
     .avatar {
-      width: 52px;
-      height: 52px;
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
       background: #13161E;
       color: #FFFFFF;
@@ -63,7 +64,7 @@
       align-items: center;
       justify-content: center;
       font-weight: 700;
-      font-size: 19px;
+      font-size: 16px;
       flex-shrink: 0;
       overflow: hidden;
       border: 2px solid var(--surface);
@@ -76,15 +77,26 @@
       object-fit: cover;
     }
 
+    .profile-meta {
+      min-width: 0;
+    }
+
+    .profile-title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
     .profile-meta h1 {
-      font-size: 18px;
+      font-size: 16.5px;
       font-weight: 700;
       letter-spacing: -0.015em;
       color: var(--ink);
     }
 
     .profile-handle {
-      font-size: 13.5px;
+      font-size: 12.5px;
       color: var(--ink-muted);
       text-decoration: none;
     }
@@ -93,35 +105,35 @@
       text-decoration: underline;
     }
 
-    .profile-bio {
-      font-size: 14px;
-      color: var(--ink);
-      margin-bottom: 10px;
+    .profile-sub {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 1px;
     }
 
     .disclosure-bar {
-      font-size: 12px;
+      font-size: 11px;
       color: var(--ink-muted);
       background: #ECEEF3;
-      border-radius: 8px;
-      padding: 8px 11px;
-      margin-bottom: 16px;
+      border-radius: 7px;
+      padding: 5px 9px;
+      margin-bottom: 10px;
     }
 
     .search-wrap {
       position: relative;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .search-input {
       width: 100%;
-      height: 44px;
-      padding: 0 38px 0 40px;
+      height: 40px;
+      padding: 0 34px 0 36px;
       border-radius: 10px;
       border: 1px solid var(--border-strong);
       background: var(--surface);
       font-family: inherit;
-      font-size: 14.5px;
+      font-size: 14px;
       color: var(--ink);
       outline: none;
       transition: border-color 0.15s ease;
@@ -138,25 +150,25 @@
 
     .search-icon {
       position: absolute;
-      left: 13px;
+      left: 11px;
       top: 50%;
       transform: translateY(-50%);
-      width: 17px;
-      height: 17px;
+      width: 16px;
+      height: 16px;
       color: var(--ink-soft);
       pointer-events: none;
     }
 
     .clear-btn {
       position: absolute;
-      right: 10px;
+      right: 9px;
       top: 50%;
       transform: translateY(-50%);
       border: none;
       background: #ECEEF3;
       color: var(--ink-muted);
-      width: 22px;
-      height: 22px;
+      width: 20px;
+      height: 20px;
       border-radius: 50%;
       font-size: 13px;
       cursor: pointer;
@@ -167,10 +179,10 @@
 
     .chips {
       display: flex;
-      gap: 7px;
+      gap: 6px;
       overflow-x: auto;
-      padding-bottom: 6px;
-      margin-bottom: 16px;
+      padding-bottom: 4px;
+      margin-bottom: 11px;
       scrollbar-width: none;
     }
 
@@ -183,12 +195,13 @@
       background: var(--surface);
       color: var(--ink-muted);
       font-family: inherit;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
-      padding: 6px 12px;
+      padding: 5px 11px;
       border-radius: 999px;
       cursor: pointer;
       white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .chip.active {
@@ -197,15 +210,110 @@
       color: #FFFFFF;
     }
 
+    .section-note {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+      padding: 0 2px;
+    }
+
+    /* 2-Column Visual Shop Grid (First screen shows Top 4 rising Reels immediately) */
+    .shop-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .grid-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 1px 2px rgba(19, 22, 30, 0.04);
+    }
+
+    .grid-card.rank-top {
+      border-color: #13161E;
+      box-shadow: 0 2px 8px rgba(19, 22, 30, 0.08);
+    }
+
+    .grid-thumb {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 4.25;
+      background: #E6E8EE;
+      overflow: hidden;
+    }
+
+    .grid-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-tag {
+      position: absolute;
+      left: 7px;
+      top: 7px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: rgba(19, 22, 30, 0.82);
+      color: #FFFFFF;
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+    }
+
+    .thumb-tag.hot {
+      background: var(--hot-bg);
+    }
+
+    .grid-body {
+      padding: 9px 9px 10px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 8px;
+    }
+
+    .grid-title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .grid-cta {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    /* Full-width Featured Hero Card (used for DM deep links & filtered search) */
     .featured-card {
       background: var(--surface);
       border: 1.5px solid var(--ink);
       border-radius: 14px;
-      padding: 14px;
+      padding: 13px;
       display: grid;
       grid-template-columns: 112px 1fr;
-      gap: 14px;
-      margin-bottom: 16px;
+      gap: 13px;
+      margin-bottom: 14px;
     }
 
     .thumb-box {
@@ -215,6 +323,7 @@
       border-radius: 9px;
       overflow: hidden;
       background: #E6E8EE;
+      display: block;
     }
 
     .thumb-box img {
@@ -226,7 +335,7 @@
 
     .kw-pill {
       display: inline-block;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
       padding: 3px 8px;
       border-radius: 6px;
@@ -235,10 +344,10 @@
       margin-bottom: 6px;
     }
 
-    .kw-pill.viral {
-      background: var(--wine-bg);
-      color: var(--wine-ink);
-      border: 1px solid var(--wine-border);
+    .kw-pill.hot {
+      background: var(--hot-soft-bg);
+      color: var(--hot-soft-ink);
+      border: 1px solid var(--hot-soft-border);
     }
 
     .card-body {
@@ -249,7 +358,7 @@
     }
 
     .card-title {
-      font-size: 15.5px;
+      font-size: 15px;
       font-weight: 700;
       letter-spacing: -0.01em;
       color: var(--ink);
@@ -257,9 +366,9 @@
     }
 
     .card-desc {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--ink-muted);
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .cta-group {
@@ -273,12 +382,12 @@
       align-items: center;
       justify-content: center;
       width: 100%;
-      min-height: 40px;
-      padding: 8px 14px;
-      border-radius: 9px;
+      min-height: 36px;
+      padding: 7px 10px;
+      border-radius: 8px;
       background: var(--amazon-gold);
       color: var(--ink);
-      font-size: 13.5px;
+      font-size: 12.5px;
       font-weight: 700;
       text-decoration: none;
       text-align: center;
@@ -288,8 +397,14 @@
       background: var(--amazon-gold-hover);
     }
 
+    .featured-card .btn-amazon {
+      min-height: 40px;
+      font-size: 13.5px;
+      border-radius: 9px;
+    }
+
     .alt-link {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 500;
       color: var(--ink-muted);
       text-decoration: underline;
@@ -297,25 +412,9 @@
       text-align: center;
     }
 
-    .list-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
-    }
-
-    .item-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 13px;
-      padding: 12px;
-      display: grid;
-      grid-template-columns: 94px 1fr;
-      gap: 13px;
-    }
-
-    .item-card.highlighted {
-      border: 1.5px solid var(--ink);
-      background: #FFFDF8;
+    .more-bar {
+      margin-top: 12px;
+      text-align: center;
     }
 
     .empty-state {
@@ -323,12 +422,12 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 28px 18px;
+      padding: 26px 16px;
       text-align: center;
     }
 
     .empty-state p {
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--ink-muted);
       margin-bottom: 12px;
     }
@@ -346,16 +445,16 @@
     }
 
     footer {
-      margin-top: 28px;
-      padding-top: 16px;
+      margin-top: 24px;
+      padding-top: 14px;
       border-top: 1px solid var(--border);
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--ink-soft);
       text-align: center;
     }
 
     footer p + p {
-      margin-top: 6px;
+      margin-top: 5px;
     }
   </style>
 </head>
@@ -367,11 +466,13 @@
           <img src="thumbs/01_sofa_spray.jpg" alt="Nora Simmons tested finds" />
         </div>
         <div class="profile-meta">
-          <h1>Nora Simmons</h1>
-          <a class="profile-handle" href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">@norasimmons105 on Instagram</a>
+          <div class="profile-title-row">
+            <h1>Nora Simmons</h1>
+            <a class="profile-handle" href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">@norasimmons105</a>
+          </div>
+          <p class="profile-sub">Tested 3-sec home &amp; auto fixes — newest trending Reels first.</p>
         </div>
       </div>
-      <p class="profile-bio">Every 3-second home, auto, and everyday fix tested in our Reels. Tap the keyword from the video or search below.</p>
       <p class="disclosure-bar">As an Amazon Associate I earn from qualifying purchases.</p>
     </header>
 
@@ -381,34 +482,22 @@
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
-        <input id="kwInput" class="search-input" type="search" placeholder="Type reel keyword (Spray, Light, Clean, Mug...)" autocomplete="off" />
+        <input id="kwInput" class="search-input" type="search" placeholder="Search Reel keyword (Pan, Spray, Vac, Light...)" autocomplete="off" />
         <button id="clearBtn" class="clear-btn" type="button" aria-label="Clear search">&times;</button>
       </div>
 
-      <div class="chips" id="chipBar">
-        <button class="chip active" data-kw="all" type="button">All finds</button>
-        <button class="chip" data-kw="spray" type="button">Spray</button>
-        <button class="chip" data-kw="light" type="button">Light</button>
-        <button class="chip" data-kw="clean" type="button">Clean</button>
-        <button class="chip" data-kw="balm" type="button">Balm</button>
-        <button class="chip" data-kw="stain" type="button">Stain</button>
-        <button class="chip" data-kw="mug" type="button">Mug</button>
-        <button class="chip" data-kw="pan" type="button">Pan</button>
-        <button class="chip" data-kw="vac" type="button">Vac</button>
-        <button class="chip" data-kw="tape" type="button">Tape</button>
-        <button class="chip" data-kw="crack" type="button">Crack</button>
-        <button class="chip" data-kw="scratch" type="button">Scratch</button>
-        <button class="chip" data-kw="mold" type="button">Mold</button>
-        <button class="chip" data-kw="wood" type="button">Wood</button>
-        <button class="chip" data-kw="pet" type="button">Pet</button>
-        <button class="chip" data-kw="glass" type="button">Glass</button>
-      </div>
+      <div class="chips" id="chipBar"></div>
     </section>
+
+    <div class="section-note" id="sectionNote">
+      <span>Sorted by trending Reels</span>
+      <span>Tap any find to view on Amazon</span>
+    </div>
 
     <section id="productContainer" aria-label="Tested Amazon finds"></section>
 
     <div id="emptyState" class="empty-state">
-      <p>No reel matched that keyword. Try Spray, Light, Clean, Mug, Pan, Vac, or Tape.</p>
+      <p>No reel matched that keyword. Try Pan, Spray, Vac, Light, Clean, or Balm.</p>
       <button id="resetSearch" class="reset-btn" type="button">Show all tested finds</button>
     </div>
 
@@ -420,13 +509,16 @@
 
   <script>
     const TAG = 'norafinds0d8-20';
+    // AUTO_ORDER_START
+    const DEFAULT_ORDER = ["pan","spray","vac","light","balm","stain","mug","clean","tape","crack","scratch","mold","wood","pet","glass"];
+    const DEFAULT_TAGS = {"pan":"Trending #1","spray":"Viral Reel","vac":"Just Posted"};
+    // AUTO_ORDER_END
+
     const PRODUCTS = [
       {
         id: 'spray',
         keyword: 'Spray',
         aliases: ['spray', 'wine', 'sofa', 'couch', 'waterproof', 'linen'],
-        featured: true,
-        badge: 'Most requested reel · Keyword: Spray',
         title: 'Hydrophobic Fabric & Upholstery Water Shield',
         desc: 'Repels red wine, iced coffee, and spills on light linen sofas so liquids bead up and roll right off.',
         thumb: 'thumbs/01_sofa_spray.jpg',
@@ -438,8 +530,6 @@
         id: 'light',
         keyword: 'Light',
         aliases: ['light', 'headlight', 'car', 'yellow', 'foggy'],
-        featured: false,
-        badge: 'Keyword: Light',
         title: 'Ceramic Headlight Restoration Kit',
         desc: 'Clears oxidized, yellow headlights back to factory clarity in minutes without an $800 shop visit.',
         thumb: 'thumbs/02_headlight.jpg',
@@ -451,8 +541,6 @@
         id: 'clean',
         keyword: 'Clean',
         aliases: ['clean', 'sneaker', 'shoe', 'white', 'foam', 'mud'],
-        featured: false,
-        badge: 'Keyword: Clean',
         title: 'White Sneaker Cleaner & Brush Kit',
         desc: 'Lifts black mud and scuffs off leather, mesh, and rubber soles without soaking your shoes.',
         thumb: 'thumbs/03_sneaker.jpg',
@@ -464,8 +552,6 @@
         id: 'balm',
         keyword: 'Balm',
         aliases: ['balm', 'leather', 'link', 'seat', 'scratch', 'cognac'],
-        featured: false,
-        badge: 'Keyword: Balm / Link',
         title: 'Leather Recoloring & Scratch Repair Balm',
         desc: 'Blends away key scratches and worn spots on cognac, tan, brown, or black leather seats and couches.',
         thumb: 'thumbs/04_leather.jpg',
@@ -477,8 +563,6 @@
         id: 'stain',
         keyword: 'Stain',
         aliases: ['stain', 'link', 'coffee', 'coat', 'shirt', 'pocket'],
-        featured: false,
-        badge: 'Keyword: Stain / Link',
         title: 'Instant Portable Clothes Stain Treater Spray',
         desc: 'Erases fresh iced coffee, wine, and food splashes from white coats and shirts on the go.',
         thumb: 'thumbs/05_stain.jpg',
@@ -490,8 +574,6 @@
         id: 'mug',
         keyword: 'Mug',
         aliases: ['mug', 'coffee', 'vortex', 'stirring', 'protein'],
-        featured: false,
-        badge: 'Keyword: Mug',
         title: 'Rechargeable Magnetic Self-Stirring Mug',
         desc: 'One tap spins espresso, cocoa, or protein coffee into a smooth vortex with zero clumps.',
         thumb: 'thumbs/06_mug.jpg',
@@ -503,8 +585,6 @@
         id: 'pan',
         keyword: 'Pan',
         aliases: ['pan', 'pot', 'cookware', 'stainless', 'burnt', 'paste'],
-        featured: false,
-        badge: 'Keyword: Pan',
         title: 'Miracle Cookware & Stainless Steel Cleaning Paste',
         desc: 'Cuts through baked-on black grease and scorched pan bottoms back to a clean mirror shine.',
         thumb: 'thumbs/07_pan.jpg',
@@ -516,8 +596,6 @@
         id: 'vac',
         keyword: 'Vac',
         aliases: ['vac', 'vacuum', 'cereal', 'crumbs', 'interior'],
-        featured: false,
-        badge: 'Keyword: Vac',
         title: 'Cordless High-Power Mini Car Vacuum',
         desc: 'Glovebox-sized turbo suction clears spilled cereal, crumbs, and pet hair out of seat seams.',
         thumb: 'thumbs/08_car_vac.jpg',
@@ -529,8 +607,6 @@
         id: 'tape',
         keyword: 'Tape',
         aliases: ['tape', 'nano', 'mounting', 'clear', 'wall'],
-        featured: false,
-        badge: 'Keyword: Tape',
         title: 'Heavy-Duty Clear Nano Mounting Tape',
         desc: 'Holds heavy organizers, frames, and tools firmly on smooth walls and peels off cleanly without residue.',
         thumb: 'thumbs/09_nano_tape.jpg',
@@ -542,8 +618,6 @@
         id: 'crack',
         keyword: 'Crack',
         aliases: ['crack', 'windshield', 'glass', 'chip', 'resin', 'rock'],
-        featured: false,
-        badge: 'Keyword: Crack',
         title: 'Windshield Crack & Chip Nano Resin Repair Kit',
         desc: 'Fills star chips and cracks on car windshields in minutes under sunlight without a $600 glass replacement.',
         thumb: 'thumbs/10_crack.jpg',
@@ -555,8 +629,6 @@
         id: 'scratch',
         keyword: 'Scratch',
         aliases: ['scratch', 'paint', 'door', 'compound', 'polish', 'car'],
-        featured: false,
-        badge: 'Keyword: Scratch',
         title: 'Pro Car Scratch & Swirl Remover Compound',
         desc: 'Buffs away white shopping-cart scratches and scuffs on glossy car doors without a $1,200 body shop repaint.',
         thumb: 'thumbs/11_scratch.jpg',
@@ -568,8 +640,6 @@
         id: 'mold',
         keyword: 'Mold',
         aliases: ['mold', 'caulk', 'grout', 'bathroom', 'shower', 'gel'],
-        featured: false,
-        badge: 'Keyword: Mold',
         title: 'No-Scrub Bathroom Caulk & Grout Mold Remover Gel',
         desc: 'Thick clinging gel dissolves stubborn black mold stains off shower silicone caulk and washing machine seals.',
         thumb: 'thumbs/12_mold.jpg',
@@ -581,8 +651,6 @@
         id: 'wood',
         keyword: 'Wood',
         aliases: ['wood', 'floor', 'hardwood', 'walnut', 'marker', 'furniture'],
-        featured: false,
-        badge: 'Keyword: Wood',
         title: 'Hardwood Floor & Furniture Scratch Touch-Up Marker Kit',
         desc: 'Blends away raw scratches and moving gouges on walnut, oak, cherry, and espresso wood floors in one stroke.',
         thumb: 'thumbs/13_wood.jpg',
@@ -594,8 +662,6 @@
         id: 'pet',
         keyword: 'Pet',
         aliases: ['pet', 'dog', 'cat', 'fur', 'hair', 'roller', 'lint'],
-        featured: false,
-        badge: 'Keyword: Pet',
         title: 'Reusable Tape-Free Pet Hair Remover Couch Roller',
         desc: 'Lifts embedded dog and cat fur off dark velvet couches, rugs, and car seats with zero sticky tape refills.',
         thumb: 'thumbs/14_pet.jpg',
@@ -607,8 +673,6 @@
         id: 'glass',
         keyword: 'Glass',
         aliases: ['glass', 'water', 'shower', 'calcium', 'hardwater', 'lime'],
-        featured: false,
-        badge: 'Keyword: Glass',
         title: 'Heavy-Duty Glass Shower Door Hard Water Stain Remover',
         desc: 'Dissolves cloudy white calcium and hard water buildup off glass shower doors and chrome fixtures in seconds.',
         thumb: 'thumbs/15_glass.jpg',
@@ -618,17 +682,45 @@
       }
     ];
 
+    let activeOrder = [...DEFAULT_ORDER];
+    let activeTags = { ...DEFAULT_TAGS };
+    let currentFilter = '';
+
     const container = document.getElementById('productContainer');
     const kwInput = document.getElementById('kwInput');
     const clearBtn = document.getElementById('clearBtn');
     const emptyState = document.getElementById('emptyState');
     const chipBar = document.getElementById('chipBar');
+    const sectionNote = document.getElementById('sectionNote');
+
+    function getOrderedProducts() {
+      const rank = new Map(activeOrder.map((id, i) => [id, i]));
+      return [...PRODUCTS].sort((a, b) => {
+        const ra = rank.has(a.id) ? rank.get(a.id) : 999;
+        const rb = rank.has(b.id) ? rank.get(b.id) : 999;
+        return ra - rb;
+      });
+    }
+
+    function renderChips() {
+      const ordered = getOrderedProducts();
+      const clean = currentFilter.trim().toLowerCase();
+      chipBar.innerHTML = [
+        `<button class="chip ${!clean || clean === 'all' ? 'active' : ''}" data-kw="all" type="button">All finds</button>`,
+        ...ordered.map(
+          (p) =>
+            `<button class="chip ${clean === p.id ? 'active' : ''}" data-kw="${p.id}" type="button">${p.keyword}</button>`
+        ),
+      ].join('');
+    }
 
     function render(filterText = '') {
-      const q = filterText.trim().toLowerCase();
+      currentFilter = filterText || '';
+      const q = currentFilter.trim().toLowerCase();
       clearBtn.style.display = q ? 'flex' : 'none';
+      const ordered = getOrderedProducts();
 
-      const matched = PRODUCTS.filter((p) => {
+      const matched = ordered.filter((p) => {
         if (!q || q === 'all') return true;
         return (
           p.id === q ||
@@ -641,72 +733,79 @@
 
       if (matched.length === 0) {
         container.innerHTML = '';
+        sectionNote.style.display = 'none';
         emptyState.style.display = 'block';
         return;
       }
 
       emptyState.style.display = 'none';
+      const isFiltered = Boolean(q && q !== 'all');
+      sectionNote.style.display = isFiltered ? 'none' : 'flex';
+
       let html = '';
-      const rest = [];
 
-      matched.forEach((p, idx) => {
-        const dpUrl = `https://www.amazon.com/dp/${p.asin}?tag=${TAG}`;
-        const searchUrl = `https://www.amazon.com/s?k=${p.searchQuery}&tag=${TAG}`;
-        const isHero = (p.featured && (!q || q === 'all')) || (q && idx === 0);
+      if (isFiltered) {
+        const hero = matched[0];
+        const dpUrl = `https://www.amazon.com/dp/${hero.asin}?tag=${TAG}`;
+        const searchUrl = `https://www.amazon.com/s?k=${hero.searchQuery}&tag=${TAG}`;
+        const tagLabel = activeTags[hero.id] ? `${activeTags[hero.id]} · ${hero.keyword}` : `Keyword: ${hero.keyword}`;
 
-        if (isHero) {
-          html += `
-            <article class="featured-card">
-              <a class="thumb-box" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
-                <img src="${p.thumb}" alt="${p.title}" loading="eager" />
-              </a>
-              <div class="card-body">
-                <div>
-                  <span class="kw-pill ${p.id === 'spray' ? 'viral' : ''}">${p.badge}</span>
-                  <h2 class="card-title">${p.title}</h2>
-                  <p class="card-desc">${p.desc}</p>
-                </div>
-                <div class="cta-group">
-                  <a class="btn-amazon" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon</a>
-                  <a class="alt-link" data-sku="${p.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${p.altLabel}</a>
-                </div>
+        html += `
+          <article class="featured-card">
+            <a class="thumb-box" data-sku="${hero.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
+              <img src="${hero.thumb}" alt="${hero.title}" loading="eager" />
+            </a>
+            <div class="card-body">
+              <div>
+                <span class="kw-pill ${activeTags[hero.id] ? 'hot' : ''}">${tagLabel}</span>
+                <h2 class="card-title">${hero.title}</h2>
+                <p class="card-desc">${hero.desc}</p>
               </div>
-            </article>
-          `;
+              <div class="cta-group">
+                <a class="btn-amazon" data-sku="${hero.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon →</a>
+                <a class="alt-link" data-sku="${hero.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${hero.altLabel}</a>
+              </div>
+            </div>
+          </article>
+        `;
+
+        const others = matched.slice(1);
+        if (others.length > 0) {
+          html += `<div class="shop-grid">${others.map((p, i) => renderGridCard(p, i + 1)).join('')}</div>`;
         } else {
-          rest.push(`
-            <article class="item-card">
-              <a class="thumb-box" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
-                <img src="${p.thumb}" alt="${p.title}" loading="lazy" />
-              </a>
-              <div class="card-body">
-                <div>
-                  <span class="kw-pill">${p.badge}</span>
-                  <h2 class="card-title">${p.title}</h2>
-                  <p class="card-desc">${p.desc}</p>
-                </div>
-                <div class="cta-group">
-                  <a class="btn-amazon" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon</a>
-                  <a class="alt-link" data-sku="${p.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${p.altLabel}</a>
-                </div>
-              </div>
-            </article>
-          `);
+          html += `<div class="more-bar"><button class="reset-btn" data-reset-all="1" type="button">Browse all ${PRODUCTS.length} tested finds</button></div>`;
         }
-      });
-
-      if (rest.length > 0) {
-        html += `<div class="list-grid">${rest.join('')}</div>`;
+      } else {
+        html = `<div class="shop-grid">${matched.map((p, i) => renderGridCard(p, i)).join('')}</div>`;
       }
+
       container.innerHTML = html;
+    }
+
+    function renderGridCard(p, idx) {
+      const dpUrl = `https://www.amazon.com/dp/${p.asin}?tag=${TAG}`;
+      const tagText = activeTags[p.id] ? `${activeTags[p.id]} · ${p.keyword}` : p.keyword;
+      const isHot = idx === 0 || Boolean(activeTags[p.id]);
+      return `
+        <article class="grid-card ${idx < 2 ? 'rank-top' : ''}">
+          <a class="grid-thumb" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
+            <img src="${p.thumb}" alt="${p.title}" loading="${idx < 4 ? 'eager' : 'lazy'}" />
+            <span class="thumb-tag ${isHot ? 'hot' : ''}">${tagText}</span>
+          </a>
+          <div class="grid-body">
+            <h2 class="grid-title">${p.title}</h2>
+            <div class="grid-cta">
+              <a class="btn-amazon" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">Shop on Amazon →</a>
+            </div>
+          </div>
+        </article>
+      `;
     }
 
     function setFilter(val) {
       const clean = (val || '').trim().toLowerCase();
-      document.querySelectorAll('.chip').forEach((btn) => {
-        const bkw = btn.dataset.kw;
-        btn.classList.toggle('active', (!clean && bkw === 'all') || bkw === clean);
-      });
+      currentFilter = clean;
+      renderChips();
       render(clean);
     }
 
@@ -723,6 +822,13 @@
       setFilter('');
     });
 
+    container.addEventListener('click', (e) => {
+      if (e.target.closest('[data-reset-all]')) {
+        kwInput.value = '';
+        setFilter('');
+      }
+    });
+
     chipBar.addEventListener('click', (e) => {
       const btn = e.target.closest('.chip');
       if (!btn) return;
@@ -737,8 +843,23 @@
       kwInput.value = initialKw;
       setFilter(initialKw);
     } else {
-      render('');
+      setFilter('');
     }
+
+    // Live order refresh from order.json (auto-updated by latest Reel view-growth ranking)
+    fetch('order.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((cfg) => {
+        if (!cfg || !Array.isArray(cfg.order) || !cfg.order.length) return;
+        const changed = cfg.order.join(',') !== activeOrder.join(',');
+        activeOrder = cfg.order;
+        if (cfg.tags && typeof cfg.tags === 'object') activeTags = cfg.tags;
+        if (changed) {
+          renderChips();
+          render(currentFilter);
+        }
+      })
+      .catch(() => {});
 
     // Privacy-safe visit & outbound click telemetry (bot-filtered, mobile zero-drop, skips ?notrack=1)
     const METRIC_BASE = 'https://abacus.jasoncameron.dev/hit/norafinds0d8_live';
