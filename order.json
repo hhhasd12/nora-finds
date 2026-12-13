@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 21:02（沪）",
+  "updatedAt": "2026-12-13 21:26（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "vac",
@@ -60,7 +60,7 @@
         "screen"
       ]
     },
-    "clairewoods844": {
+    "ella02548": {
       "heroSku": "cafe",
       "skus": [
         "cafe",
@@ -80,43 +80,43 @@
   "topMomentum": [
     {
       "id": "vac",
-      "d2h": 291,
-      "d6h": 17236,
+      "d2h": 139,
+      "d6h": 16283,
       "d24h": 17985,
       "views": 17985
     },
     {
       "id": "spray",
-      "d2h": 21,
-      "d6h": 976,
+      "d2h": 13,
+      "d6h": 716,
       "d24h": 26777,
       "views": 26777
     },
     {
       "id": "pan",
-      "d2h": 15,
-      "d6h": 75,
+      "d2h": 8,
+      "d6h": 56,
       "d24h": 1538,
       "views": 1538
     },
     {
       "id": "light",
       "d2h": 2,
-      "d6h": 29,
+      "d6h": 23,
       "d24h": 1343,
       "views": 1343
     },
     {
       "id": "clean",
       "d2h": 0,
-      "d6h": 24,
+      "d6h": 19,
       "d24h": 1233,
       "views": 1407
     },
     {
       "id": "stain",
       "d2h": 0,
-      "d6h": 19,
+      "d6h": 14,
       "d24h": 31,
       "views": 1345
     }
