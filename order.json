@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 20:09（沪）",
+  "updatedAt": "2026-12-13 21:02（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "vac",
@@ -60,7 +60,7 @@
         "screen"
       ]
     },
-    "noahwilliams96677": {
+    "clairewoods844": {
       "heroSku": "cafe",
       "skus": [
         "cafe",
@@ -80,35 +80,35 @@
   "topMomentum": [
     {
       "id": "vac",
-      "d2h": 431,
-      "d6h": 17812,
-      "d24h": 17846,
-      "views": 17846
+      "d2h": 291,
+      "d6h": 17236,
+      "d24h": 17985,
+      "views": 17985
     },
     {
       "id": "spray",
-      "d2h": 28,
-      "d6h": 1234,
-      "d24h": 26764,
-      "views": 26764
+      "d2h": 21,
+      "d6h": 976,
+      "d24h": 26777,
+      "views": 26777
     },
     {
       "id": "pan",
-      "d2h": 16,
-      "d6h": 139,
-      "d24h": 1530,
-      "views": 1530
+      "d2h": 15,
+      "d6h": 75,
+      "d24h": 1538,
+      "views": 1538
     },
     {
       "id": "light",
-      "d2h": 3,
+      "d2h": 2,
       "d6h": 29,
-      "d24h": 1341,
-      "views": 1341
+      "d24h": 1343,
+      "views": 1343
     },
     {
       "id": "clean",
-      "d2h": 1,
+      "d2h": 0,
       "d6h": 24,
       "d24h": 1233,
       "views": 1407
