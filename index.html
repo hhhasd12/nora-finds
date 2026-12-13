@@ -573,7 +573,7 @@
         if (isHero) {
           html += `
             <article class="featured-card">
-              <a class="thumb-box" href="${dpUrl}" target="_blank" rel="noopener sponsored">
+              <a class="thumb-box" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
                 <img src="${p.thumb}" alt="${p.title}" loading="eager" />
               </a>
               <div class="card-body">
@@ -583,8 +583,8 @@
                   <p class="card-desc">${p.desc}</p>
                 </div>
                 <div class="cta-group">
-                  <a class="btn-amazon" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon</a>
-                  <a class="alt-link" href="${searchUrl}" target="_blank" rel="noopener sponsored">${p.altLabel}</a>
+                  <a class="btn-amazon" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon</a>
+                  <a class="alt-link" data-sku="${p.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${p.altLabel}</a>
                 </div>
               </div>
             </article>
@@ -592,7 +592,7 @@
         } else {
           rest.push(`
             <article class="item-card">
-              <a class="thumb-box" href="${dpUrl}" target="_blank" rel="noopener sponsored">
+              <a class="thumb-box" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
                 <img src="${p.thumb}" alt="${p.title}" loading="lazy" />
               </a>
               <div class="card-body">
@@ -602,8 +602,8 @@
                   <p class="card-desc">${p.desc}</p>
                 </div>
                 <div class="cta-group">
-                  <a class="btn-amazon" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon</a>
-                  <a class="alt-link" href="${searchUrl}" target="_blank" rel="noopener sponsored">${p.altLabel}</a>
+                  <a class="btn-amazon" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon</a>
+                  <a class="alt-link" data-sku="${p.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${p.altLabel}</a>
                 </div>
               </div>
             </article>
@@ -654,6 +654,29 @@
       setFilter(initialKw);
     } else {
       render('');
+    }
+
+    // Lightweight privacy-safe click & visit telemetry (skips ?notrack=1 probes)
+    const METRIC_BASE = 'https://abacus.jasoncameron.dev/hit/norafinds0d8_live';
+    const noTrack = params.get('notrack') === '1';
+    if (!noTrack) {
+      try {
+        if (!sessionStorage.getItem('nf_pv')) {
+          sessionStorage.setItem('nf_pv', '1');
+          fetch(`${METRIC_BASE}/pageview`, { mode: 'cors', keepalive: true }).catch(() => {});
+        }
+      } catch {
+        fetch(`${METRIC_BASE}/pageview`, { mode: 'cors', keepalive: true }).catch(() => {});
+      }
+      container.addEventListener('click', (e) => {
+        const link = e.target.closest('a[data-sku]');
+        if (!link) return;
+        const sku = link.getAttribute('data-sku');
+        if (sku) {
+          fetch(`${METRIC_BASE}/click_${sku}`, { mode: 'cors', keepalive: true }).catch(() => {});
+          fetch(`${METRIC_BASE}/clicks_total`, { mode: 'cors', keepalive: true }).catch(() => {});
+        }
+      });
     }
   </script>
 </body>
