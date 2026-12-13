@@ -740,25 +740,98 @@
       render('');
     }
 
-    // Lightweight privacy-safe click & visit telemetry (skips ?notrack=1 probes)
+    // Privacy-safe visit & outbound click telemetry (bot-filtered, mobile zero-drop, skips ?notrack=1)
     const METRIC_BASE = 'https://abacus.jasoncameron.dev/hit/norafinds0d8_live';
     const noTrack = params.get('notrack') === '1';
-    if (!noTrack) {
+    const BOT_UA_RE = /bot|crawl|spider|slurp|facebookexternalhit|facebot|meta-external|whatsapp|telegrambot|twitterbot|linkedinbot|discordbot|headless|phantom|puppeteer|playwright|lighthouse|pagespeed|curl|wget|python|go-http|axios|node-fetch|ahrefs|semrush|bingpreview|applebot/i;
+    const MOBILE_OR_INAPP_RE = /iPhone|iPad|iPod|Android|Instagram|FBAN|FBAV|Musical_ly|ByteLocale|TikTok/i;
+
+    function isLikelyBot() {
+      if (noTrack) return true;
+      if (navigator.webdriver) return true;
+      const ua = navigator.userAgent || '';
+      if (!ua || BOT_UA_RE.test(ua)) return true;
+      return false;
+    }
+
+    function getShanghaiDayKey() {
+      return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
+    }
+
+    function hitMetric(key) {
+      return fetch(`${METRIC_BASE}/${key}`, {
+        method: 'GET',
+        mode: 'cors',
+        keepalive: true,
+        cache: 'no-store',
+      }).catch(() => {});
+    }
+
+    function recordPageview() {
+      if (isLikelyBot() || document.visibilityState !== 'visible') return;
+      const dayKey = getShanghaiDayKey();
       try {
-        if (!sessionStorage.getItem('nf_pv')) {
-          sessionStorage.setItem('nf_pv', '1');
-          fetch(`${METRIC_BASE}/pageview`, { mode: 'cors', keepalive: true }).catch(() => {});
-        }
-      } catch {
-        fetch(`${METRIC_BASE}/pageview`, { mode: 'cors', keepalive: true }).catch(() => {});
+        if (sessionStorage.getItem('nf_pv_' + dayKey)) return;
+        sessionStorage.setItem('nf_pv_' + dayKey, '1');
+      } catch {}
+      hitMetric('pageview');
+      hitMetric('pv_' + dayKey);
+    }
+
+    if (!isLikelyBot()) {
+      if (document.visibilityState === 'visible') {
+        recordPageview();
+      } else {
+        document.addEventListener(
+          'visibilitychange',
+          () => {
+            if (document.visibilityState === 'visible') recordPageview();
+          },
+          { once: true }
+        );
       }
+
+      let lastClickKey = '';
+      let lastClickTs = 0;
+
       container.addEventListener('click', (e) => {
         const link = e.target.closest('a[data-sku]');
         if (!link) return;
         const sku = link.getAttribute('data-sku');
-        if (sku) {
-          fetch(`${METRIC_BASE}/click_${sku}`, { mode: 'cors', keepalive: true }).catch(() => {});
-          fetch(`${METRIC_BASE}/clicks_total`, { mode: 'cors', keepalive: true }).catch(() => {});
+        const href = link.getAttribute('href');
+        if (!sku || !href) return;
+
+        const now = Date.now();
+        const clickKey = sku + ':' + href;
+        const isDupTap = clickKey === lastClickKey && now - lastClickTs < 800;
+        lastClickKey = clickKey;
+        lastClickTs = now;
+
+        const dayKey = getShanghaiDayKey();
+        const fireClicks = () =>
+          isDupTap
+            ? Promise.resolve()
+            : Promise.allSettled([
+                hitMetric('click_' + sku),
+                hitMetric('clicks_total'),
+                hitMetric('clicks_' + dayKey),
+              ]);
+
+        const isPlainClick =
+          e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
+        const isMobileWebView = MOBILE_OR_INAPP_RE.test(navigator.userAgent || '');
+
+        if (isPlainClick && isMobileWebView) {
+          // Ensure Abacus GET finishes before IG/TK WebView suspends or hands off to Amazon App
+          e.preventDefault();
+          Promise.race([
+            fireClicks(),
+            new Promise((resolve) => setTimeout(resolve, 220)),
+          ]).finally(() => {
+            window.location.href = href;
+          });
+        } else {
+          fireClicks();
         }
       });
     }
