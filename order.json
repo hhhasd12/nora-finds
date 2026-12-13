@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 19:19（沪）",
+  "updatedAt": "2026-12-13 20:09（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "vac",
@@ -37,8 +37,8 @@
       "skus": [
         "vac",
         "pan",
-        "light",
         "spray",
+        "light",
         "clean",
         "stain",
         "mug",
@@ -80,35 +80,35 @@
   "topMomentum": [
     {
       "id": "vac",
-      "d2h": 635,
-      "d6h": 17694,
-      "d24h": 17694,
-      "views": 17694
+      "d2h": 431,
+      "d6h": 17812,
+      "d24h": 17846,
+      "views": 17846
     },
     {
       "id": "spray",
-      "d2h": 135,
-      "d6h": 1362,
-      "d24h": 26756,
-      "views": 26756
+      "d2h": 28,
+      "d6h": 1234,
+      "d24h": 26764,
+      "views": 26764
     },
     {
       "id": "pan",
-      "d2h": 14,
-      "d6h": 851,
-      "d24h": 1523,
-      "views": 1523
+      "d2h": 16,
+      "d6h": 139,
+      "d24h": 1530,
+      "views": 1530
     },
     {
       "id": "light",
-      "d2h": 5,
-      "d6h": 30,
+      "d2h": 3,
+      "d6h": 29,
       "d24h": 1341,
       "views": 1341
     },
     {
       "id": "clean",
-      "d2h": 5,
+      "d2h": 1,
       "d6h": 24,
       "d24h": 1233,
       "views": 1407
