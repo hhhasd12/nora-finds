@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14 01:41（沪）",
+  "updatedAt": "2026-12-14 03:12（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "vac",
+    "tape",
     "spray",
     "pan",
     "light",
+    "jump",
     "clean",
     "stain",
     "mug",
     "balm",
-    "tape",
-    "jump",
     "crack",
     "glow",
     "scratch",
@@ -29,12 +29,14 @@
   ],
   "tags": {
     "vac": "Trending #1",
+    "tape": "Just Posted",
     "spray": "Viral Reel"
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "vac",
+      "heroSku": "tape",
       "skus": [
+        "tape",
         "vac",
         "pan",
         "spray",
@@ -43,7 +45,6 @@
         "mug",
         "stain",
         "balm",
-        "tape",
         "crack",
         "scratch",
         "mold",
@@ -80,45 +81,45 @@
   "topMomentum": [
     {
       "id": "vac",
-      "d2h": 137,
-      "d6h": 467,
-      "d24h": 18313,
-      "views": 18313
+      "d2h": 131,
+      "d6h": 520,
+      "d24h": 18505,
+      "views": 18505
+    },
+    {
+      "id": "tape",
+      "d2h": 114,
+      "d6h": 114,
+      "d24h": 114,
+      "views": 114
     },
     {
       "id": "spray",
-      "d2h": 19,
-      "d6h": 78,
-      "d24h": 7442,
-      "views": 26842
+      "d2h": 15,
+      "d6h": 92,
+      "d24h": 7469,
+      "views": 26869
     },
     {
       "id": "pan",
-      "d2h": 14,
-      "d6h": 37,
-      "d24h": 1567,
-      "views": 1567
+      "d2h": 13,
+      "d6h": 47,
+      "d24h": 1585,
+      "views": 1585
     },
     {
       "id": "light",
-      "d2h": 3,
-      "d6h": 9,
-      "d24h": 1350,
-      "views": 1350
+      "d2h": 6,
+      "d6h": 15,
+      "d24h": 1358,
+      "views": 1358
     },
     {
-      "id": "clean",
-      "d2h": 0,
-      "d6h": 1,
-      "d24h": 31,
-      "views": 1408
-    },
-    {
-      "id": "stain",
-      "d2h": 0,
-      "d6h": 1,
-      "d24h": 27,
-      "views": 1346
+      "id": "jump",
+      "d2h": 4,
+      "d6h": 4,
+      "d24h": 4,
+      "views": 4
     }
   ]
 }
