@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 04:42（沪）",
+  "updatedAt": "2026-12-14 05:13（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "vac",
@@ -29,7 +29,6 @@
   ],
   "tags": {
     "vac": "Trending #1",
-    "tape": "Just Posted",
     "spray": "Viral Reel"
   },
   "byAccount": {
@@ -38,8 +37,8 @@
       "skus": [
         "tape",
         "vac",
-        "pan",
         "spray",
+        "pan",
         "light",
         "clean",
         "balm",
