@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-13 17:52（沪）",
+  "updatedAt": "2026-12-13 18:22（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "vac",
     "spray",
     "pan",
-    "light",
     "clean",
+    "light",
     "stain",
     "mug",
     "balm",
     "tape",
-    "crack",
-    "scratch",
-    "mold",
-    "wood",
-    "pet",
-    "glass",
     "jump",
-    "dash",
-    "screen",
     "cafe",
-    "creami",
-    "lock",
+    "crack",
     "glow",
+    "scratch",
+    "dash",
+    "mold",
+    "creami",
+    "wood",
     "thera",
-    "groom"
+    "pet",
+    "screen",
+    "lock",
+    "groom",
+    "glass"
   ],
   "tags": {
     "vac": "Trending #1",
@@ -34,43 +34,43 @@
   "topMomentum": [
     {
       "id": "vac",
-      "d2h": 15713,
+      "d2h": 8673,
       "d6h": 17415,
       "d24h": 17415,
       "views": 17415
     },
     {
       "id": "spray",
-      "d2h": 675,
-      "d6h": 1806,
+      "d2h": 306,
+      "d6h": 1601,
       "d24h": 26736,
       "views": 26736
     },
     {
       "id": "pan",
-      "d2h": 32,
-      "d6h": 1514,
+      "d2h": 14,
+      "d6h": 1362,
       "d24h": 1514,
       "views": 1514
     },
     {
-      "id": "light",
-      "d2h": 18,
-      "d6h": 32,
-      "d24h": 1338,
-      "views": 1338
-    },
-    {
       "id": "clean",
-      "d2h": 18,
+      "d2h": 10,
       "d6h": 23,
       "d24h": 1232,
       "views": 1406
     },
     {
+      "id": "light",
+      "d2h": 6,
+      "d6h": 30,
+      "d24h": 1338,
+      "views": 1338
+    },
+    {
       "id": "stain",
-      "d2h": 14,
-      "d6h": 21,
+      "d2h": 6,
+      "d6h": 19,
       "d24h": 31,
       "views": 1345
     }
