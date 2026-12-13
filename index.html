@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Nora Simmons (@norasimmons105) | Tested Reel Finds</title>
-  <meta name="description" content="Exact home, auto, and everyday fixes tested on @norasimmons105 Instagram Reels. Sorted by trending Reels." />
+  <title>Nora Finds | Practical Home, Auto &amp; Smart Living Guides</title>
+  <meta name="description" content="Exact models, fitment checks, payback calculators, and practical buying guides from our Instagram Reels channels." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -12,6 +12,7 @@
     :root {
       --bg: #F6F7F9;
       --surface: #FFFFFF;
+      --surface-subtle: #F2F4F8;
       --border: #E2E5EC;
       --border-strong: #CBD0DC;
       --ink: #13161E;
@@ -23,6 +24,12 @@
       --hot-soft-bg: #FFF1F3;
       --hot-soft-ink: #9F1239;
       --hot-soft-border: #FECDD3;
+      --ok-bg: #ECFDF5;
+      --ok-ink: #065F46;
+      --ok-border: #A7F3D0;
+      --warn-bg: #FFFBEB;
+      --warn-ink: #92400E;
+      --warn-border: #FDE68A;
       --focus-ring: #13161E;
     }
 
@@ -36,7 +43,7 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       background-color: var(--bg);
       color: var(--ink);
-      line-height: 1.4;
+      line-height: 1.42;
       -webkit-font-smoothing: antialiased;
       padding-bottom: 44px;
     }
@@ -89,7 +96,7 @@
     }
 
     .profile-meta h1 {
-      font-size: 16.5px;
+      font-size: 16px;
       font-weight: 700;
       letter-spacing: -0.015em;
       color: var(--ink);
@@ -131,10 +138,6 @@
       margin-bottom: 10px;
     }
 
-    .region-bar strong {
-      font-weight: 700;
-    }
-
     .iab-tip {
       display: none;
       font-size: 11px;
@@ -144,80 +147,6 @@
       border-radius: 7px;
       padding: 6px 10px;
       margin-bottom: 10px;
-    }
-
-    .guide-details {
-      margin-top: 6px;
-      border-top: 1px solid var(--border);
-      padding-top: 6px;
-      font-size: 11.5px;
-      color: var(--ink-muted);
-    }
-
-    .guide-details summary {
-      cursor: pointer;
-      font-weight: 600;
-      color: var(--ink);
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .guide-details summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .guide-details summary::after {
-      content: '+';
-      font-size: 13px;
-      color: var(--ink-soft);
-    }
-
-    .guide-details[open] summary::after {
-      content: '−';
-    }
-
-    .guide-notes {
-      margin-top: 6px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      line-height: 1.45;
-    }
-
-    .guide-notes strong {
-      color: var(--ink);
-    }
-
-    .featured-notes {
-      margin: 6px 0 10px;
-      padding: 8px 10px;
-      background: #F6F7F9;
-      border-radius: 8px;
-      font-size: 12px;
-      color: var(--ink-muted);
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .featured-notes strong {
-      color: var(--ink);
-    }
-
-    .footer-links {
-      display: flex;
-      justify-content: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-top: 8px;
-    }
-
-    .footer-links a {
-      color: var(--ink-muted);
-      text-decoration: underline;
-      text-underline-offset: 2px;
     }
 
     .search-wrap {
@@ -315,12 +244,306 @@
       align-items: center;
       justify-content: space-between;
       font-size: 11.5px;
-      color: var(--ink-soft);
-      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin: 6px 0 8px;
       padding: 0 2px;
     }
 
-    /* 2-Column Visual Shop Grid (First screen shows Top 4 rising Reels immediately) */
+    /* Full-width Featured Hero Decision Card */
+    .featured-card {
+      background: var(--surface);
+      border: 1.5px solid var(--ink);
+      border-radius: 14px;
+      padding: 13px;
+      margin-bottom: 14px;
+      box-shadow: 0 3px 10px rgba(19, 22, 30, 0.06);
+    }
+
+    .featured-top {
+      display: grid;
+      grid-template-columns: 106px 1fr;
+      gap: 12px;
+    }
+
+    .thumb-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 12.5;
+      border-radius: 9px;
+      overflow: hidden;
+      background: #E6E8EE;
+      display: block;
+    }
+
+    .thumb-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .pill-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 5px;
+    }
+
+    .kw-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2.5px 8px;
+      border-radius: 6px;
+      background: #EFF1F5;
+      color: var(--ink);
+    }
+
+    .kw-pill.hot {
+      background: var(--hot-soft-bg);
+      color: var(--hot-soft-ink);
+      border: 1px solid var(--hot-soft-border);
+    }
+
+    .price-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2.5px 7px;
+      border-radius: 6px;
+      background: #F4F5F7;
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .card-desc {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .featured-notes {
+      margin: 10px 0 0;
+      padding: 9px 10px;
+      background: var(--surface-subtle);
+      border-radius: 9px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .featured-notes strong {
+      color: var(--ink);
+    }
+
+    /* Interactive Decision Micro-Tools (Fitment Checker & Payback Calculator) */
+    .decision-box {
+      margin-top: 10px;
+      padding: 10px 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: #FAFBFD;
+    }
+
+    .decision-head {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .decision-tag {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: #ECEEF3;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    .opt-btns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .opt-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 7px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: left;
+      line-height: 1.3;
+    }
+
+    .opt-btn.active {
+      border-color: var(--ink);
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .verdict-box {
+      padding: 8px 9px;
+      border-radius: 8px;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .verdict-box.ok {
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+      border: 1px solid var(--ok-border);
+    }
+
+    .verdict-box.warn {
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      border: 1px solid var(--warn-border);
+    }
+
+    .verdict-alt-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 7px;
+      width: 100%;
+      padding: 7px 10px;
+      border-radius: 7px;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .calc-field {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 8px;
+    }
+
+    .calc-label {
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .step-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .step-val {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .calc-result {
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      color: var(--ok-ink);
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .calc-note {
+      font-size: 10.5px;
+      color: var(--ink-soft);
+      margin-top: 5px;
+    }
+
+    .cta-group {
+      margin-top: 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .btn-amazon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 36px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      background: var(--amazon-gold);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .btn-amazon:hover {
+      background: var(--amazon-gold-hover);
+    }
+
+    .featured-card .btn-amazon {
+      min-height: 42px;
+      font-size: 13.5px;
+      border-radius: 9px;
+    }
+
+    .alt-link {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-align: center;
+    }
+
+    /* 2-Column Shop Grid */
     .shop-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -382,7 +605,7 @@
       display: flex;
       flex-direction: column;
       flex: 1;
-      gap: 8px;
+      gap: 7px;
     }
 
     .grid-title {
@@ -397,6 +620,50 @@
       overflow: hidden;
     }
 
+    .guide-details {
+      margin-top: 2px;
+      border-top: 1px solid var(--border);
+      padding-top: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .guide-details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--ink);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .guide-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .guide-details summary::after {
+      content: '+';
+      font-size: 13px;
+      color: var(--ink-soft);
+    }
+
+    .guide-details[open] summary::after {
+      content: '−';
+    }
+
+    .guide-notes {
+      margin-top: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      line-height: 1.45;
+    }
+
+    .guide-notes strong {
+      color: var(--ink);
+    }
+
     .grid-cta {
       margin-top: auto;
       display: flex;
@@ -404,116 +671,8 @@
       gap: 4px;
     }
 
-    /* Full-width Featured Hero Card (used for DM deep links & filtered search) */
-    .featured-card {
-      background: var(--surface);
-      border: 1.5px solid var(--ink);
-      border-radius: 14px;
-      padding: 13px;
-      display: grid;
-      grid-template-columns: 112px 1fr;
-      gap: 13px;
-      margin-bottom: 14px;
-    }
-
-    .thumb-box {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 9 / 14;
-      border-radius: 9px;
-      overflow: hidden;
-      background: #E6E8EE;
-      display: block;
-    }
-
-    .thumb-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .kw-pill {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 6px;
-      background: #EFF1F5;
-      color: var(--ink);
-      margin-bottom: 6px;
-    }
-
-    .kw-pill.hot {
-      background: var(--hot-soft-bg);
-      color: var(--hot-soft-ink);
-      border: 1px solid var(--hot-soft-border);
-    }
-
-    .card-body {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-width: 0;
-    }
-
-    .card-title {
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      color: var(--ink);
-      margin-bottom: 4px;
-    }
-
-    .card-desc {
-      font-size: 12.5px;
-      color: var(--ink-muted);
-      margin-bottom: 10px;
-    }
-
-    .cta-group {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .btn-amazon {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      min-height: 36px;
-      padding: 7px 10px;
-      border-radius: 8px;
-      background: var(--amazon-gold);
-      color: var(--ink);
-      font-size: 12.5px;
-      font-weight: 700;
-      text-decoration: none;
-      text-align: center;
-    }
-
-    .btn-amazon:hover {
-      background: var(--amazon-gold-hover);
-    }
-
-    .featured-card .btn-amazon {
-      min-height: 40px;
-      font-size: 13.5px;
-      border-radius: 9px;
-    }
-
-    .alt-link {
-      font-size: 11.5px;
-      font-weight: 500;
-      color: var(--ink-muted);
-      text-decoration: underline;
-      text-underline-offset: 2px;
-      text-align: center;
-    }
-
     .more-bar {
-      margin-top: 12px;
+      margin-top: 13px;
       text-align: center;
     }
 
@@ -537,7 +696,7 @@
       background: var(--surface);
       color: var(--ink);
       font-family: inherit;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       padding: 8px 14px;
       border-radius: 8px;
@@ -556,6 +715,20 @@
     footer p + p {
       margin-top: 5px;
     }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .footer-links a {
+      color: var(--ink-muted);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
   </style>
 </head>
 <body>
@@ -563,28 +736,28 @@
     <header>
       <div class="profile-head">
         <div class="avatar">
-          <img src="thumbs/01_sofa_spray.jpg" alt="Nora Simmons tested finds" />
+          <img id="channelAvatar" src="thumbs/01_sofa_spray.jpg" alt="Channel avatar" />
         </div>
         <div class="profile-meta">
           <div class="profile-title-row">
-            <h1>Nora Simmons</h1>
-            <a class="profile-handle" href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">@norasimmons105</a>
+            <h1 id="channelName">Nora Simmons</h1>
+            <a id="channelHandle" class="profile-handle" href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">@norasimmons105</a>
           </div>
-          <p class="profile-sub">Tested 3-sec home &amp; auto fixes — newest trending Reels first.</p>
+          <p id="channelSub" class="profile-sub">Practical home &amp; car fixes — exact models &amp; buying guides.</p>
         </div>
       </div>
-      <p class="disclosure-bar">As an Amazon Associate I earn from qualifying purchases.</p>
+      <p class="disclosure-bar">As an Amazon Associate I earn from qualifying purchases. Commission links marked below.</p>
       <p id="iabTip" class="iab-tip">Tip: Tap <strong>⋯</strong> at the top right and choose <strong>Open in Browser</strong> to jump straight into your signed-in Amazon App.</p>
       <p id="regionBar" class="region-bar"></p>
     </header>
 
-    <section aria-label="Filter tested products">
+    <section aria-label="Filter products">
       <div class="search-wrap">
         <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
-        <input id="kwInput" class="search-input" type="search" placeholder="Search Reel keyword (Pan, Spray, Vac, Light...)" autocomplete="off" />
+        <input id="kwInput" class="search-input" type="search" placeholder="Search keyword (Screen, Cafe, Groom, Jump, Vac...)" autocomplete="off" />
         <button id="clearBtn" class="clear-btn" type="button" aria-label="Clear search">&times;</button>
       </div>
 
@@ -592,31 +765,77 @@
     </section>
 
     <div class="section-note" id="sectionNote">
-      <span>Sorted by trending Reels</span>
-      <span>Tap any find to view on Amazon</span>
+      <span id="sectionLeft">Featured from latest Reels</span>
+      <span>Tap any guide to view on Amazon</span>
     </div>
 
-    <section id="productContainer" aria-label="Tested Amazon finds"></section>
+    <section id="productContainer" aria-label="Recommended Amazon products"></section>
 
     <div id="emptyState" class="empty-state">
-      <p>No reel matched that keyword. Try Pan, Spray, Vac, Light, Clean, or Balm.</p>
-      <button id="resetSearch" class="reset-btn" type="button">Show all tested finds</button>
+      <p>No product matched that keyword. Try Jump, Screen, Cafe, Groom, Vac, or Spray.</p>
+      <button id="resetSearch" class="reset-btn" type="button">Show all product guides</button>
     </div>
 
     <footer>
-      <p>As an Amazon Associate I earn from qualifying purchases. Product pricing and availability are managed directly on Amazon.com.</p>
-      <p>&copy; 2026 Nora Simmons (@norasimmons105) · Independent Home &amp; Auto Maintenance Guides</p>
+      <p>As an Amazon Associate I earn from qualifying purchases. Product pricing, specs, and availability are managed directly on Amazon.com.</p>
+      <p>&copy; 2026 Nora Finds Network · Practical Product &amp; Fitment Guides</p>
       <nav class="footer-links" aria-label="Site policies">
-        <a href="/about.html">About &amp; How We Test</a>
+        <a href="/about.html">About &amp; How We Research</a>
         <a href="/privacy.html">Privacy Policy &amp; Disclosure</a>
-        <a href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">Instagram @norasimmons105</a>
+        <a id="footerIgLink" href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">Instagram @norasimmons105</a>
       </nav>
     </footer>
   </main>
 
   <script>
-    const TAG = 'norafinds0d8-20';
-    // Regional Amazon stores for Tier-1 non-US visitors (plug in OneLink/regional tags anytime)
+    const CHANNEL_PROFILES = {
+      norasimmons105: {
+        key: 'norasimmons105',
+        name: 'Nora Simmons · Home & Car Fixes',
+        handle: '@norasimmons105',
+        igUrl: 'https://www.instagram.com/norasimmons105/',
+        sub: 'Practical home & auto fixes — exact models, limits & buying guides.',
+        avatar: 'thumbs/01_sofa_spray.jpg',
+        tag: 'norafinds0d8-20',
+      },
+      wyattfox901: {
+        key: 'wyattfox901',
+        name: 'Wyatt Fox · Roadside & Auto Gear',
+        handle: '@wyattfox901',
+        igUrl: 'https://www.instagram.com/wyattfox901/',
+        sub: 'Emergency jump starters, 4K dash cams & car fitment checks.',
+        avatar: 'thumbs/b5_jump.jpg',
+        tag: 'wyattauto-20',
+      },
+      noahwilliams96677: {
+        key: 'noahwilliams96677',
+        name: 'Noah Williams · Smart Home & Kitchen',
+        handle: '@noahwilliams96677',
+        igUrl: 'https://www.instagram.com/noahwilliams96677/',
+        sub: 'Countertop appliances, smart locks & honest payback calculators.',
+        avatar: 'thumbs/b5_cafe.jpg',
+        tag: 'noahhome08-20',
+      },
+      zanekelly90: {
+        key: 'zanekelly90',
+        name: 'Zane Kelly · Home Wellness & Pet Tech',
+        handle: '@zanekelly90',
+        igUrl: 'https://www.instagram.com/zanekelly90/',
+        sub: 'At-home LED, percussion recovery & zero-mess pet grooming.',
+        avatar: 'thumbs/b5_glow.jpg',
+        tag: 'zanewell-20',
+      },
+    };
+
+    const EXP_TAGS = {
+      a: 'expactrl-20',
+      ctrl: 'expactrl-20',
+      expa: 'expactrl-20',
+      b: 'expbreas-20',
+      reason: 'expbreas-20',
+      expb: 'expbreas-20',
+    };
+
     const REGIONAL_STORES = {
       CA: { label: 'Amazon.ca', host: 'www.amazon.ca', tag: '' },
       GB: { label: 'Amazon.co.uk', host: 'www.amazon.co.uk', tag: '' },
@@ -627,36 +846,80 @@
       ES: { label: 'Amazon.es', host: 'www.amazon.es', tag: '' },
       JP: { label: 'Amazon.co.jp', host: 'www.amazon.co.jp', tag: '' },
     };
+
+    const params = new URLSearchParams(window.location.search);
+    function normalizeAccountParam(raw) {
+      const s = String(raw || '').trim().toLowerCase().replace(/^@/, '').replace(/[^a-z0-9_]/g, '');
+      if (s === 'wyatt' || s.startsWith('wyattfox')) return 'wyattfox901';
+      if (s === 'noah' || s.startsWith('noahwilliams')) return 'noahwilliams96677';
+      if (s === 'zane' || s.startsWith('zanekelly')) return 'zanekelly90';
+      if (s === 'nora' || s.startsWith('norasimmons')) return 'norasimmons105';
+      return '';
+    }
+
+    const explicitAcc = normalizeAccountParam(params.get('acc') || params.get('channel'));
+    const activeAccountKey = explicitAcc || 'norasimmons105';
+    const isChannelLanding = Boolean(explicitAcc);
+    const activeChannel = CHANNEL_PROFILES[activeAccountKey] || CHANNEL_PROFILES.norasimmons105;
+
+    const rawExp = String(params.get('exp') || '').trim().toLowerCase();
+    const expGroup = EXP_TAGS[rawExp] ? (EXP_TAGS[rawExp] === 'expactrl-20' ? 'a' : 'b') : '';
+    const ACTIVE_TAG = EXP_TAGS[rawExp] || activeChannel.tag || 'norafinds0d8-20';
+
+    // Apply channel header branding immediately
+    document.getElementById('channelAvatar').src = activeChannel.avatar;
+    document.getElementById('channelName').textContent = activeChannel.name;
+    const chHandleEl = document.getElementById('channelHandle');
+    chHandleEl.textContent = activeChannel.handle;
+    chHandleEl.href = activeChannel.igUrl;
+    document.getElementById('channelSub').textContent = activeChannel.sub;
+    const footerIg = document.getElementById('footerIgLink');
+    footerIg.textContent = 'Instagram ' + activeChannel.handle;
+    footerIg.href = activeChannel.igUrl;
+
     let visitorCountry = 'US';
     // AUTO_ORDER_START
-    const DEFAULT_ORDER = ["vac","spray","pan","clean","light","stain","mug","balm","tape","jump","cafe","crack","glow","scratch","dash","mold","creami","wood","thera","pet","screen","lock","groom","glass"];
+    const DEFAULT_ORDER = ["vac","spray","pan","light","clean","stain","mug","balm","tape","jump","cafe","crack","glow","scratch","dash","mold","creami","wood","thera","pet","screen","lock","groom","glass"];
     const DEFAULT_TAGS = {"vac":"Trending #1","spray":"Viral Reel"};
+    const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"vac","skus":["vac","pan","light","spray","clean","stain","mug","balm","tape","crack","scratch","mold","wood","pet","glass"]},"wyattfox901":{"heroSku":"jump","skus":["jump","dash","screen"]},"noahwilliams96677":{"heroSku":"cafe","skus":["cafe","creami","lock"]},"zanekelly90":{"heroSku":"glow","skus":["glow","thera","groom"]}};
     // AUTO_ORDER_END
 
     const PRODUCTS = [
       {
         id: 'spray',
+        owner: 'norasimmons105',
+        priceLabel: '~$13',
         keyword: 'Spray',
         aliases: ['spray', 'wine', 'sofa', 'couch', 'waterproof', 'linen'],
         title: 'Scotchgard Fabric & Upholstery Water Shield',
-        desc: 'Repels red wine, iced coffee, and spills on light linen sofas so liquids bead up instead of soaking in.',
-        bestFor: 'Light-colored linen, polyester, or cotton couches, dining chairs, and accent pillows.',
-        howToUse: 'Vacuum fabric first, spray two light overlapping coats from 6 inches away in a ventilated room, and let dry fully before use.',
-        watchOut: 'Always spot-test delicate silk or velvet on a hidden seam; reapply every 6–12 months or after steam cleaning.',
+        desc: 'Pre-treatment fabric shield that helps liquids bead up on clean linen and cotton couches before spills soak in.',
+        bestFor: 'Pre-treating clean, new, or freshly steam-cleaned linen, cotton, and polyester upholstery.',
+        howToUse: 'Vacuum fabric first, spray two light overlapping coats 6 inches away in a ventilated room, and let dry fully.',
+        watchOut: 'This is a preventive shield, NOT a stain remover for spills that already happened; spot-test silk or velvet first.',
         thumb: 'thumbs/01_sofa_spray.jpg',
         asin: 'B085JZ2SNS',
         searchQuery: 'waterproof+fabric+protector+spray+couch+upholstery',
-        altLabel: 'Browse more fabric protector sprays on Amazon'
+        altLabel: 'Browse more fabric protector sprays on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Before You Buy: Pre-Treat vs. Existing Spill?',
+          options: [
+            { label: 'Protecting a clean / new sofa', ok: true, verdict: 'Right match: Scotchgard Water Shield is designed to pre-treat clean fabric before spills happen (reapply every 6–12 months).' },
+            { label: 'Cleaning wine/coffee already spilled', ok: false, verdict: 'Hold on: A water shield will trap existing stains. For deep liquid spills already in fabric, use a portable extractor instead:', altAsin: 'B0016HF5GK', altTitle: 'View BISSELL Little Green Spot Extractor (~$123) →', altSku: 'bissell' }
+          ]
+        }
       },
       {
         id: 'light',
+        owner: 'norasimmons105',
+        priceLabel: '~$17',
         keyword: 'Light',
         aliases: ['light', 'headlight', 'car', 'yellow', 'foggy'],
         title: 'CERAKOTE Ceramic Headlight Restoration Kit',
-        desc: 'Clears oxidized, yellow headlights back to factory clarity with a UV-blocking ceramic clear coat—no drill required.',
-        bestFor: 'Hazy, yellowed polycarbonate headlights that fail inspection or reduce nighttime visibility.',
-        howToUse: 'Wash lenses first, wipe with oxidation pads until residue turns clear, wet-sand evenly with the included discs, dry completely, then apply the ceramic coat in one single pass.',
-        watchOut: 'Work in the shade on a dry day and avoid getting the final ceramic wipe onto surrounding car paint.',
+        desc: 'Clears oxidized, yellow headlights back to clear visibility with a UV-blocking ceramic coat—no power drill needed.',
+        bestFor: 'Exterior yellow oxidation haze on polycarbonate headlights failing inspection or dimming night beams.',
+        howToUse: 'Wash lenses, wipe with oxidation pads, wet-sand evenly with included discs, dry completely, and wipe ceramic coat in one pass.',
+        watchOut: 'Only fixes exterior UV oxidation (not moisture condensation trapped inside a cracked headlight housing).',
         thumb: 'thumbs/02_headlight.jpg',
         asin: 'B084RQKLV8',
         searchQuery: 'headlight+restoration+spray+kit+clear',
@@ -664,13 +927,15 @@
       },
       {
         id: 'clean',
+        owner: 'norasimmons105',
+        priceLabel: '~$16',
         keyword: 'Clean',
         aliases: ['clean', 'sneaker', 'shoe', 'white', 'foam', 'mud'],
         title: 'Pink Miracle White Sneaker Cleaner & Brush Kit',
-        desc: 'Concentrated cleanser and bristle brush that lifts mud, grass, and scuffs off white leather, mesh, and rubber midsoles.',
-        bestFor: 'Everyday white leather sneakers, canvas shoes, and rubber toe caps without tossing them in the washer.',
-        howToUse: 'Add a few drops of concentrate to a wet brush, scrub in small circles to build lather, then blot dry with a clean microfiber towel.',
-        watchOut: 'Use minimal water on suede or nubuck and test colorfastness on dyed panels first.',
+        desc: 'Concentrated shoe cleanser and brush that lifts mud, grass, and scuffs off white leather, mesh, and rubber midsoles.',
+        bestFor: 'White leather sneakers, canvas shoes, and rubber midsoles without tossing shoes in the washing machine.',
+        howToUse: 'Add a few drops to a wet brush, scrub in small circles to build lather, then blot dry with microfiber.',
+        watchOut: 'Use minimal water on dyed suede or nubuck and test colorfastness on a hidden edge first.',
         thumb: 'thumbs/03_sneaker.jpg',
         asin: 'B00A7NDT3A',
         searchQuery: 'white+sneaker+foam+cleaner+with+brush',
@@ -678,13 +943,15 @@
       },
       {
         id: 'balm',
+        owner: 'norasimmons105',
+        priceLabel: '~$26',
         keyword: 'Balm',
         aliases: ['balm', 'leather', 'link', 'seat', 'scratch', 'cognac'],
         title: 'Furniture Clinic Leather Recoloring & Repair Balm',
-        desc: 'Pigmented conditioning balm that blends away dry scuffs, pet scratches, and sun-faded bolsters on leather seats and sofas.',
-        bestFor: 'Absorbent aniline, semi-aniline, or lightly worn automotive and sofa leather.',
-        howToUse: 'Clean and degrease the leather, rub a thin coat of balm into the scratch using circular strokes, let soak for 10 minutes, then buff off excess with a dry cloth.',
-        watchOut: 'Pick the closest shade on the listing chart and test on an unseen corner; sealed glossy vinyl will not absorb pigment.',
+        desc: 'Pigmented conditioning balm that blends dry scuffs, pet scratches, and sun-faded bolsters on absorbent leather.',
+        bestFor: 'Absorbent aniline, semi-aniline, or worn genuine leather sofa cushions and car bolsters.',
+        howToUse: 'Clean leather first, rub a thin layer into scuffs in circular strokes, wait 10 minutes, and buff dry.',
+        watchOut: 'Check if a drop of water soaks in: sealed glossy vinyl/faux leather will not absorb pigment balm.',
         thumb: 'thumbs/04_leather.jpg',
         asin: 'B00FOKONJ0',
         searchQuery: 'leather+recoloring+balm+scratch+repair',
@@ -692,13 +959,15 @@
       },
       {
         id: 'stain',
+        owner: 'norasimmons105',
+        priceLabel: '~$15',
         keyword: 'Stain',
         aliases: ['stain', 'link', 'coffee', 'coat', 'shirt', 'pocket'],
         title: 'Miss Mouth’s Messy Eater Instant Stain Treater Spray',
-        desc: 'Compact EPA Safer Choice stain spray that breaks down fresh iced coffee, wine, berry, and food splashes before they set.',
-        bestFor: 'Keeping in a purse, diaper bag, or car console for immediate on-the-go shirt and coat spills.',
-        howToUse: 'Blot excess liquid first, spritz the stain thoroughly, gently agitate the fibers, then rinse or launder as usual.',
-        watchOut: 'Works fastest on fresh organic stains; older heat-dried stains from a dryer may need two applications.',
+        desc: 'Compact EPA Safer Choice stain spray that breaks down fresh coffee, wine, berry, and food splashes before they set.',
+        bestFor: 'Purse, desk drawer, diaper bag, or glovebox for fresh on-the-go shirt and coat spills.',
+        howToUse: 'Blot excess liquid first, spritz thoroughly, gently agitate fibers, then rinse or launder.',
+        watchOut: 'Works fastest on fresh organic spills; old heat-set dryer stains may require two treatments.',
         thumb: 'thumbs/05_stain.jpg',
         asin: 'B01EIG6A4Q',
         searchQuery: 'instant+clothes+stain+remover+spray+portable',
@@ -706,13 +975,15 @@
       },
       {
         id: 'mug',
+        owner: 'norasimmons105',
+        priceLabel: '~$24',
         keyword: 'Mug',
         aliases: ['mug', 'coffee', 'vortex', 'stirring', 'protein'],
         title: 'FCSWEET Rechargeable Magnetic Self-Stirring Mug',
-        desc: 'USB-rechargeable stainless steel mug that spins cocoa, matcha, espresso, or collagen powder into a lump-free vortex at one tap.',
-        bestFor: 'Home-office desks and commuters tired of clumpy hot chocolate, electrolytes, or instant coffee.',
-        howToUse: 'Pour hot or warm liquid first, add powder, tap the handle switch for 20 seconds, and rinse out immediately after drinking.',
-        watchOut: 'Hand-wash only—keep the charging port dry and never submerge the base or put it in a dishwasher.',
+        desc: 'USB-rechargeable stainless mug that spins cocoa, matcha, espresso, or collagen powder lump-free at one tap.',
+        bestFor: 'Office desks and commuters mixing powdered electrolytes, cocoa, collagen, or instant coffee.',
+        howToUse: 'Pour warm liquid first, add powder, tap handle button for 20 seconds, and rinse after drinking.',
+        watchOut: 'Hand-wash only—not dishwasher safe, and not meant for thick peanut butter or frozen fruit.',
         thumb: 'thumbs/06_mug.jpg',
         asin: 'B09V7Q7FV3',
         searchQuery: 'rechargeable+magnetic+self+stirring+coffee+mug',
@@ -720,13 +991,15 @@
       },
       {
         id: 'pan',
+        owner: 'norasimmons105',
+        priceLabel: '~$6',
         keyword: 'Pan',
         aliases: ['pan', 'pot', 'cookware', 'stainless', 'burnt', 'paste'],
         title: 'The Pink Stuff Miracle Cookware Cleaning Paste',
-        desc: 'Mild abrasive vegetable-oil paste that cuts through scorched grease, oven glass buildup, and darkened stainless steel pan bottoms.',
-        bestFor: 'Stainless steel cookware exteriors, glass stovetops, baking sheets, and cast-iron grates.',
-        howToUse: 'Scoop a pea-sized dab onto a damp sponge, rub gently along the metal grain, rinse with warm water, and dry with a cloth for shine.',
-        watchOut: 'Because it is mildly abrasive, avoid using heavy pressure on coated non-stick interiors, acrylic, or delicate glossy plastics.',
+        desc: 'Mild abrasive paste that cuts through scorched grease, oven glass buildup, and darkened stainless pan bottoms.',
+        bestFor: 'Uncoated stainless steel pan exteriors, glass stovetops, baking sheets, and ceramic sinks.',
+        howToUse: 'Apply a pea-sized dab with a damp sponge, rub along metal grain, and rinse warm.',
+        watchOut: 'Mildly abrasive—do not scrub fragile non-stick Teflon coatings or glossy acrylic.',
         thumb: 'thumbs/07_pan.jpg',
         asin: 'B00DU5SRIY',
         searchQuery: 'stainless+steel+cookware+burnt+pan+cleaner+paste',
@@ -734,27 +1007,39 @@
       },
       {
         id: 'vac',
+        owner: 'norasimmons105',
+        priceLabel: '~$69',
         keyword: 'Vac',
         aliases: ['vac', 'vacuum', 'cereal', 'crumbs', 'interior', 'fanttik'],
         title: 'Fanttik Slim V8 APEX Cordless Mini Car Vacuum',
-        desc: 'Glovebox-sized 19,000Pa cordless vacuum and air duster that clears spilled cereal, sand, and crumbs out of seat seams.',
-        bestFor: 'Car interiors, seat tracks, cup holders, keyboards, and quick couch-cushion cleanups.',
-        howToUse: 'Snap on the crevice nozzle + brush tip for perforated leather seats, run on Eco for dry crumbs or High for embedded sand, then twist open to empty the HEPA filter.',
-        watchOut: 'Empty and brush the HEPA filter regularly to keep suction at peak strength; dry debris only (not for wet spills).',
+        desc: 'Glovebox-sized 19,000Pa cordless car vacuum & air duster with slim crevice nozzle for seat tracks and cup holders.',
+        bestFor: 'Dry snacks under child car seats, narrow seat-rail gaps (14mm slim tip), cup holders, and desk keyboards.',
+        howToUse: 'Snap on the crevice + slide-brush nozzle, run High mode (~13 min runtime) for seat seams, twist open to empty.',
+        watchOut: 'Built for spot-cleaning dry crumbs & tight gaps—not a replacement for a full shop-vac on wet mud or whole-carpet pet fur.',
         thumb: 'thumbs/08_car_vac.jpg',
         asin: 'B0CQYTNNW7',
         searchQuery: 'portable+cordless+mini+car+vacuum+high+power',
-        altLabel: 'Browse compact cordless car vacuums'
+        altLabel: 'Browse compact cordless car vacuums',
+        tool: {
+          type: 'fitment',
+          title: 'Fit Check: Is a Mini Cordless Vac Right for Your Car?',
+          options: [
+            { label: 'Seat-gap crumbs, kid snacks & cup holders', ok: true, verdict: 'Ideal fit: The 14mm flat crevice tip reaches tight seat-track gaps where bulky car-wash hoses cannot fit (~13–40 min USB-C charge).' },
+            { label: 'Heavy wet mud or full-trunk dog fur', ok: false, verdict: 'Honest limit: Mini dry canisters fill fast on heavy wet mud or deep carpet fur. For wet spills & deep upholstery extraction, check:', altAsin: 'B0016HF5GK', altTitle: 'View BISSELL Little Green Upholstery Cleaner (~$123) →', altSku: 'bissell' }
+          ]
+        }
       },
       {
         id: 'tape',
+        owner: 'norasimmons105',
+        priceLabel: '~$10',
         keyword: 'Tape',
         aliases: ['tape', 'nano', 'mounting', 'clear', 'wall'],
         title: 'EZlifego Heavy-Duty Clear Nano Mounting Tape',
-        desc: 'Washable acrylic gel double-sided tape that secures power strips, organizers, and frames cleanly without drilling holes.',
-        bestFor: 'Renters mounting lightweight organizers on smooth tile, glass, metal, marble, or sealed wood.',
-        howToUse: 'Wipe both surfaces with rubbing alcohol, press firmly for 30 seconds, and let bond before hanging full weight.',
-        watchOut: 'Never apply directly onto thin painted drywall or wallpaper—the strong adhesive can peel paint on removal.',
+        desc: 'Washable acrylic gel double-sided tape that mounts power strips, router boxes, and frames without drilling holes.',
+        bestFor: 'Smooth tile, glass, metal, marble, or sealed wood surfaces in rentals and offices.',
+        howToUse: 'Wipe both surfaces with rubbing alcohol, press firmly for 30 seconds, and wait 20 minutes before loading.',
+        watchOut: 'Do NOT apply onto painted drywall or wallpaper—removing strong gel tape will peel paint right off.',
         thumb: 'thumbs/09_nano_tape.jpg',
         asin: 'B07VNSXY31',
         searchQuery: 'heavy+duty+clear+nano+double+sided+mounting+tape',
@@ -762,13 +1047,15 @@
       },
       {
         id: 'crack',
+        owner: 'norasimmons105',
+        priceLabel: '~$14',
         keyword: 'Crack',
         aliases: ['crack', 'windshield', 'glass', 'chip', 'resin', 'rock'],
         title: 'Rain-X Windshield Crack & Chip Resin Repair Kit',
-        desc: 'DIY resin injector kit that fills highway rock chips and bullseye cracks before they spread across your windshield.',
-        bestFor: 'Small circular bullseye or star rock chips under 1 inch in diameter on laminated windshields.',
-        howToUse: 'Clean out loose glass dust in the shade, center the pedestal directly over the impact point, screw down the pressure driver to force resin in, then move into direct sunlight to cure.',
-        watchOut: 'Not meant for long edge-to-edge cracks or damage directly inside the driver’s primary line of sight; apply while glass is cool.',
+        desc: 'DIY UV-curing resin injector that seals small highway rock chips before temperature swings spread them across the glass.',
+        bestFor: 'Round bullseye or star rock chips under 1 inch wide on outer laminated windshield glass.',
+        howToUse: 'Clean loose glass in the shade, center pedestal over chip, thread pressure driver to inject resin, then park in sunlight to cure.',
+        watchOut: 'Will not make glass 100% invisible on long >12" edge cracks or inner-layer damage; meant to stop spreading early.',
         thumb: 'thumbs/10_crack.jpg',
         asin: 'B00IPS4APU',
         searchQuery: 'windshield+crack+repair+kit+resin',
@@ -776,13 +1063,15 @@
       },
       {
         id: 'scratch',
+        owner: 'norasimmons105',
+        priceLabel: '~$11',
         keyword: 'Scratch',
         aliases: ['scratch', 'paint', 'door', 'compound', 'polish', 'car'],
         title: 'Meguiar’s Ultimate Car Scratch & Swirl Compound',
-        desc: 'Micro-abrasive detailing compound that safely buffs away shopping-cart paint transfer, door-handle fingernail marks, and swirl haze.',
-        bestFor: 'Clear-coat surface scuffs, light key marks, and paint transfer from bumpers or carts.',
-        howToUse: 'Wash and dry the panel, apply a dime-sized dot to a foam pad, work in firm overlapping passes, wipe residue with microfiber, and seal with wax.',
-        watchOut: 'Use the fingernail test first: if your nail catches deeply into bare metal or primer, a compound alone cannot replace missing paint.',
+        desc: 'Micro-abrasive clear-coat compound that buffs away shopping-cart paint transfer, door-handle marks, and swirl haze.',
+        bestFor: 'Surface clear-coat scuffs and bumper paint transfer that pass the fingernail test.',
+        howToUse: 'Wash panel, rub a dime-sized dot in overlapping passes with a foam pad, wipe clean with microfiber, and wax.',
+        watchOut: 'Run your fingernail across the scratch first: if your nail catches deep bare metal, compound cannot replace missing paint.',
         thumb: 'thumbs/11_scratch.jpg',
         asin: 'B001O7PNNM',
         searchQuery: 'car+scratch+remover+polishing+compound',
@@ -790,13 +1079,15 @@
       },
       {
         id: 'mold',
+        owner: 'norasimmons105',
+        priceLabel: '~$15',
         keyword: 'Mold',
         aliases: ['mold', 'caulk', 'grout', 'bathroom', 'shower', 'gel'],
         title: 'ACTIVE No-Scrub Caulk & Grout Mold Remover Gel',
-        desc: 'Thick clinging gel that stays put on vertical shower silicone caulk and washer door gaskets to lift stubborn black mold stains.',
-        bestFor: 'Bathroom tub silicone beads, shower corners, tile grout lines, and front-load washing machine rubber seals.',
-        howToUse: 'Pat the caulk completely dry first so the gel grips, squeeze an even bead along the black stain, leave untouched for 5–8 hours, then wipe and rinse clean.',
-        watchOut: 'Ventilate the bathroom well and wear gloves—contains bleach-based stain lifters that will discolor fabrics.',
+        desc: 'Thick clinging gel that stays put on vertical shower silicone caulk and front-load washer seals to lift dark mold stains.',
+        bestFor: 'Tub silicone seams, shower tile grout, and front-load washing machine rubber door gaskets.',
+        howToUse: 'Dry caulk completely first, squeeze a continuous gel bead, wait 5–8 hours untouched, then rinse clean.',
+        watchOut: 'Ventilate bathroom and wear gloves; bleach-based gel will discolor colored bath mats or towels.',
         thumb: 'thumbs/12_mold.jpg',
         asin: 'B0CTS8VQ85',
         searchQuery: 'mold+stain+remover+gel+bathroom+caulk',
@@ -804,13 +1095,15 @@
       },
       {
         id: 'wood',
+        owner: 'norasimmons105',
+        priceLabel: '~$13',
         keyword: 'Wood',
         aliases: ['wood', 'floor', 'hardwood', 'walnut', 'marker', 'furniture'],
         title: 'REALINN 28-Piece Hardwood Floor & Furniture Repair Kit',
-        desc: 'Multi-shade stain markers and wax filler sticks that blend moving scratches and gouges back into oak, walnut, maple, or espresso wood.',
-        bestFor: 'Apartment move-out floor touch-ups, dining table scuffs, door frames, and kitchen cabinet nicks.',
-        howToUse: 'Start with a marker one shade lighter than your wood, trace cleanly along the scratch, wipe excess off surrounding finish immediately, and use wax filler only for deep dents.',
-        watchOut: 'Always test the marker color on an inconspicuous baseboard edge first—going lighter and layering looks far more natural than going too dark.',
+        desc: 'Multi-shade stain markers and wax filler sticks that blend moving scuffs back into oak, walnut, maple, or espresso wood.',
+        bestFor: 'Move-out hardwood floor scuffs, dining table nicks, cabinet edges, and trim.',
+        howToUse: 'Start one shade lighter than your wood, trace the scratch, wipe excess off surrounding finish immediately.',
+        watchOut: 'Test shade on a hidden baseboard corner first; hides color contrast well, though deep gouges need the wax stick.',
         thumb: 'thumbs/13_wood.jpg',
         asin: 'B08T12BCMW',
         searchQuery: 'wood+furniture+floor+scratch+repair+markers+kit',
@@ -818,13 +1111,15 @@
       },
       {
         id: 'pet',
+        owner: 'norasimmons105',
+        priceLabel: '~$25',
         keyword: 'Pet',
         aliases: ['pet', 'dog', 'cat', 'fur', 'hair', 'roller', 'lint'],
         title: 'ChomChom Reusable Pet Hair Remover Couch Roller',
-        desc: 'Mechanical electrostatic roller that pulls embedded dog and cat fur out of couches, rugs, and bedding with zero sticky tape refills.',
-        bestFor: 'Upholstered fabric sofas, car seats, bed comforters, and flat-weave rugs in shedding-pet homes.',
-        howToUse: 'Use quick, short back-and-forth strokes—not one-way rolling—to generate static charge and trap hair into the rear compartment, then pop the latch to empty.',
-        watchOut: 'Works best on taut fabrics and upholstery; not designed for hard tile floors or loose delicate knit sweaters.',
+        desc: 'Mechanical electrostatic roller that pulls dog and cat fur off couches, rugs, and bedding with zero sticky paper refills.',
+        bestFor: 'Taut fabric sofas, comforters, cat trees, and flat-weave rugs in shedding-pet homes.',
+        howToUse: 'Roll rapidly back-and-forth in short strokes (not one direction) to trap fur inside the rear chamber.',
+        watchOut: 'Works on taut upholstery fabric—not meant for hard tile floors, wet surfaces, or loose knit sweaters.',
         thumb: 'thumbs/14_pet.jpg',
         asin: 'B00BAGTNAQ',
         searchQuery: 'reusable+pet+hair+remover+roller+couch',
@@ -832,13 +1127,15 @@
       },
       {
         id: 'glass',
+        owner: 'norasimmons105',
+        priceLabel: '~$20',
         keyword: 'Glass',
         aliases: ['glass', 'water', 'shower', 'calcium', 'hardwater', 'lime'],
         title: 'Bioclean Heavy-Duty Shower Glass Hard Water Remover',
-        desc: 'Mineral-dissolving cream paste that strips stubborn white calcium buildup, lime scale, and cloudy soap scum off glass shower doors.',
-        bestFor: 'Clear frameless glass shower doors, chrome faucets, ceramic tubs, and exterior car glass with mineral spots.',
-        howToUse: 'Apply onto a damp non-scratch sponge or microfiber cloth, rub in tight circles until the chalky drag disappears, rinse thoroughly, and squeegee dry.',
-        watchOut: 'Avoid unsealed natural stone (marble/travertine) and coated mirrored glass; test a small corner first.',
+        desc: 'Mineral-dissolving paste that strips baked-on white calcium scale and cloudy soap scum off frameless glass shower doors.',
+        bestFor: 'Clear glass shower doors, chrome fixtures, porcelain tubs, and exterior car glass water spots.',
+        howToUse: 'Rub onto glass with a damp non-scratch pad in tight circles until chalky drag disappears, then rinse and squeegee.',
+        watchOut: 'Do not use on unsealed natural marble/travertine stone or tinted/mirrored film coatings.',
         thumb: 'thumbs/15_glass.jpg',
         asin: 'B01M7T3D99',
         searchQuery: 'hard+water+stain+remover+glass+shower+door',
@@ -846,135 +1143,245 @@
       },
       {
         id: 'jump',
+        owner: 'wyattfox901',
+        priceLabel: '~$99',
         keyword: 'Jump',
         aliases: ['jump', 'battery', 'noco', 'starter', 'booster', 'car', 'truck', 'tow'],
         title: 'NOCO Boost Plus GB40 1000A Lithium Car Jump Starter',
-        desc: 'Pocket-sized 1000A lithium booster jump-starts dead V6/V8 car and truck batteries safely in seconds—no second car needed.',
-        bestFor: 'Every glove box in winter, solo commuters, road trips, and trucks up to 6.0L gas engines.',
-        howToUse: 'Clamp red to positive, black to negative, tap the power button until green, and crank the ignition immediately.',
-        watchOut: 'Top up the USB battery every 3–4 months so it stays ready when freezing temperatures hit.',
+        desc: 'Glovebox-sized 1000A spark-proof lithium jump pack rated for 12V gas engines up to 6.0L and diesel up to 3.0L.',
+        bestFor: 'Solo winter commuters, SUVs, crossovers, and pickups up to 6.0L gas without waiting on a tow or second car.',
+        howToUse: 'Clamp red to positive (+), black to negative (-), press power (use Manual Override only if battery is <2V), and start.',
+        watchOut: 'Top up USB-C charge every 3–4 months; oversized >6.0L gas or >3.0L heavy diesel trucks require the 2000A GB70 model.',
         thumb: 'thumbs/b5_jump.jpg',
         asin: 'B015TKUPIC',
         searchQuery: 'NOCO+Boost+Plus+GB40+jump+starter',
-        altLabel: 'Browse portable lithium jump starters'
+        altLabel: 'Compare NOCO GB40 vs GB70 models on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Engine Match Check: GB40 (1000A) vs. GB70 (2000A)?',
+          options: [
+            { label: 'Sedan / SUV / Light Truck (≤6.0L Gas)', ok: true, verdict: 'Confirmed match: NOCO GB40 (1000A, ~$99, 2.4 lbs) fits right in your glovebox and handles up to 6.0L gas / 3.0L diesel.' },
+            { label: 'Heavy Pickup (>6.0L Gas or >3.0L Diesel)', ok: false, verdict: 'Size up recommended: Cold heavy-duty V8/diesel cranks need 2000A peak current. Step up to the NOCO Boost HD GB70:', altAsin: 'B016UG6PWE', altTitle: 'View NOCO Boost HD GB70 (2000A, ~$199) →', altSku: 'gb70' }
+          ]
+        }
       },
       {
         id: 'dash',
+        owner: 'wyattfox901',
+        priceLabel: '~$139',
         keyword: 'Dash',
         aliases: ['dash', 'dashcam', 'cam', 'camera', 'redtiger', '4k', 'driving', 'car'],
         title: 'REDTIGER F7NP 4K Front & Rear Dual Dash Cam',
-        desc: 'True 4K UHD front + 1080P rear dash camera with F1.5 night vision, built-in GPS speed log, and Wi-Fi phone download.',
-        bestFor: 'Highway commuters, night driving, insurance proof against brake-checkers, and 24h parked monitoring.',
-        howToUse: 'Mount high behind the rearview mirror, tuck the power cord along the headliner, and connect via Wi-Fi app.',
-        watchOut: 'Format the microSD card monthly inside the camera menu to keep loop recording rock solid.',
+        desc: '4K UHD front + 1080P rear dash camera with F1.5 night aperture, built-in GPS speed stamp, included 32GB card, and Wi-Fi app.',
+        bestFor: 'Daily commuters who want front + rear plate/lane evidence and GPS speed logs without monthly cloud fees.',
+        howToUse: 'Stick electrostatic mount behind rearview mirror, tuck rear cable along headliner weatherstrip, plug into 12V port.',
+        watchOut: 'Included 12V plug records whenever car runs; 24-hour parked impact monitoring requires a $19 hardwire kit.',
         thumb: 'thumbs/b5_dash.jpg',
         asin: 'B098WVKF19',
         searchQuery: 'REDTIGER+F7NP+4K+dual+dash+cam',
-        altLabel: 'See top-rated 4K dual dash cams'
+        altLabel: 'See REDTIGER F7NP + Hardwire bundles on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Setup Check: Driving-Only vs. 24h Parked Mode?',
+          options: [
+            { label: 'Record automatically while driving', ok: true, verdict: 'Everything included in box: Plugs straight into your 12V cigarette port + includes 32GB microSD card and rear camera cable.' },
+            { label: 'Also record 24h while parked overnight', ok: false, verdict: 'Add-on note: To keep low-power sentry recording on with engine off (with battery voltage cutoff), pair with the REDTIGER hardwire kit on Amazon.' }
+          ]
+        }
       },
       {
         id: 'screen',
+        owner: 'wyattfox901',
+        priceLabel: '~$229',
         keyword: 'Screen',
         aliases: ['screen', 'carplay', 'android auto', 'carpuride', 'dash', 'display', 'radio'],
         title: 'Carpuride W901 Pro 9-Inch Wireless CarPlay & Android Auto Screen',
-        desc: 'Adds instant wireless Apple CarPlay & Android Auto with dual Bluetooth audio to any older car—zero dashboard rewiring.',
-        bestFor: '2008–2020 cars, trucks, and work vans stuck with dated factory radios and tiny phone mounts.',
-        howToUse: 'Lock the heavy-duty suction mount on the dash, plug into the 12V cigarette port, and pair your phone once via Bluetooth.',
-        watchOut: 'Use Dual Bluetooth mode to stream crisp audio straight to your car factory stereo instead of FM.',
+        desc: 'Portable 9.0" × 5.2" HD touchscreen that adds wireless CarPlay & Android Auto with Dual-Bluetooth factory stereo audio.',
+        bestFor: '2006–2021 cars, pickups, and vans without factory CarPlay where an in-dash head-unit swap costs $800+.',
+        howToUse: 'Mount low on flat dash or windshield (clears sightline), plug into 12V port, pair phone + car stereo via Dual Bluetooth.',
+        watchOut: 'Requires a standard 12V–24V cigarette lighter socket; measure 9.0" width on curved dashes before choosing adhesive vs suction base.',
         thumb: 'thumbs/b5_screen.jpg',
         asin: 'B0B87QY29T',
         searchQuery: 'Carpuride+W901+Pro+wireless+CarPlay+screen',
-        altLabel: 'Browse wireless CarPlay dash screens'
+        altLabel: 'Compare 7-inch vs 9-inch CarPlay screens on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Car Compatibility Check (Dimensions: 9.0" W × 5.2" H)',
+          options: [
+            { label: 'Has 12V socket + Bluetooth or AUX stereo', ok: true, verdict: ' Cleanest audio fit: W901 Pro Dual-Bluetooth streams navigation & Spotify directly through your car factory speakers (no fuzzy FM).' },
+            { label: 'Older car (12V socket, FM radio only)', ok: true, verdict: 'Still works: Built-in FM transmitter + built-in speaker included—just tune an empty FM station or plug a 3.5mm AUX cord.' }
+          ]
+        }
       },
       {
         id: 'cafe',
+        owner: 'noahwilliams96677',
+        priceLabel: '~$699',
         keyword: 'Cafe',
         aliases: ['cafe', 'coffee', 'espresso', 'breville', 'latte', 'barista', 'kitchen'],
         title: 'Breville Barista Express Espresso Machine (BES870XL)',
-        desc: 'All-in-one stainless steel espresso machine with built-in conical burr grinder, pressure gauge, and microfoam steam wand.',
-        bestFor: 'Daily latte and iced espresso drinkers who want real café crema at home without paying $7/cup.',
-        howToUse: 'Fill top hopper with fresh whole beans, lock the 54mm portafilter, tamp level, and pull a 25–30 second shot.',
-        watchOut: 'Dial the grind size finer for fresh dark roast beans so the pressure gauge lands right in the espresso sweet spot.',
+        desc: 'Stainless bean-to-espresso machine (12.5" W × 13.8" D × 15.9" H) with integrated conical burr grinder, PID temp control, and steam wand.',
+        bestFor: 'Daily latte/americano households spending $25–$60+/week at coffee shops who enjoy a 90-second hands-on morning ritual.',
+        howToUse: 'Grind fresh whole beans directly into 54mm portafilter, tamp level, pull a 25–30s shot into the espresso gauge zone.',
+        watchOut: 'Not a 1-button pod machine—takes ~3–4 shots to dial grind size on new beans, plus occasional water filter & descale tablets.',
         thumb: 'thumbs/b5_cafe.jpg',
         asin: 'B00CH9QWOU',
         searchQuery: 'Breville+Barista+Express+BES870XL',
-        altLabel: 'Compare home espresso machines on Amazon'
+        altLabel: 'Compare Breville Barista Express vs Bambino on Amazon',
+        tool: {
+          type: 'roi',
+          title: 'Payback Calculator: Café Spend vs. Home Espresso',
+          machineCost: 699,
+          unitCostHome: 1.25,
+          freqLabel: 'Café drinks / week',
+          freqDefault: 5,
+          freqMin: 1,
+          freqMax: 21,
+          priceLabel: 'Avg café drink ($)',
+          priceDefault: 6.5,
+          priceMin: 4.0,
+          priceMax: 10.0,
+          priceStep: 0.5,
+          note: 'Assumes ~$1.25/drink home beans + milk; excludes water filters/descaler.'
+        }
       },
       {
         id: 'creami',
+        owner: 'noahwilliams96677',
+        priceLabel: '~$199',
         keyword: 'Creami',
         aliases: ['creami', 'ice cream', 'gelato', 'ninja', 'protein', 'dessert', 'kitchen'],
         title: 'Ninja CREAMi 7-in-1 Ice Cream, Gelato & Sorbet Maker (NC301)',
-        desc: 'Turns a solid frozen pint of protein shake, fruit, or espresso milk into ultra-creamy scoopable gelato at the push of a button.',
-        bestFor: 'High-protein dessert fans, macro trackers, families, and anyone tired of $8 chalky low-cal pints.',
-        howToUse: 'Freeze your mix flat for 24 hours, lock the pint in the outer bowl, run Lite Ice Cream, and add a splash of milk for Re-Spin.',
-        watchOut: 'Always freeze the surface level (never angled) so the descending shaving blade stays centered.',
+        desc: 'Shaves and creamifies solid frozen pints of protein shake, Greek yogurt, or fruit into thick gelato in 90 seconds (includes 3 pints).',
+        bestFor: 'High-protein macro trackers and families buying $6–$8 specialty low-calorie or dairy-free pints every week.',
+        howToUse: 'Freeze base completely flat for 24h, lock pint into outer bowl, run Lite Ice Cream, add 1 tbsp milk and Re-Spin.',
+        watchOut: 'Requires 24-hour pre-freezing (cannot churn unfrozen liquid on the spot) and sounds as loud as a blender for ~90 seconds.',
         thumb: 'thumbs/b5_creami.jpg',
         asin: 'B09KSWQ15G',
         searchQuery: 'Ninja+CREAMi+NC301+ice+cream+maker',
-        altLabel: 'Browse Ninja CREAMi bundles on Amazon'
+        altLabel: 'See Ninja CREAMi + Extra Pint bundles on Amazon',
+        tool: {
+          type: 'roi',
+          title: 'Pint Cost Check: Store Protein Pints vs. Home Mix',
+          machineCost: 199,
+          unitCostHome: 1.8,
+          freqLabel: 'Pints eaten / week',
+          freqDefault: 3,
+          freqMin: 1,
+          freqMax: 12,
+          priceLabel: 'Store pint price ($)',
+          priceDefault: 7.5,
+          priceMin: 4.5,
+          priceMax: 11.0,
+          priceStep: 0.5,
+          note: 'Assumes ~$1.80/pint homemade protein shake/milk base; requires 24h freezer prep.'
+        }
       },
       {
         id: 'lock',
+        owner: 'noahwilliams96677',
+        priceLabel: '~$229',
         keyword: 'Lock',
         aliases: ['lock', 'smart lock', 'eufy', 'fingerprint', 'doorbell', 'security', 'home'],
         title: 'eufy Security Video Smart Lock E330 (Camera + Doorbell + Fingerprint)',
-        desc: '3-in-1 smart front-door deadbolt combining 0.3-second biometric fingerprint entry, 2K HD video doorbell, and zero monthly fees.',
-        bestFor: 'Homeowners who want keyless entry plus front-porch video security without paying monthly cloud subscriptions.',
-        howToUse: 'Replaces a standard US deadbolt with a screwdriver in 15 minutes; register family fingerprints in the app.',
-        watchOut: 'Works on standard 1-3/8" to 2-1/8" doors; rechargeable removable battery lasts months per charge.',
+        desc: '3-in-1 deadbolt replacement combining 0.3s fingerprint unlock, 2K HD porch camera, video doorbell, and local storage ($0/mo fee).',
+        bestFor: 'Homeowners wanting fingerprint keyless entry + package/visitor camera without paying $10/month doorbell subscriptions.',
+        howToUse: 'Swaps onto standard US single-cylinder deadbolt holes with a Phillips screwdriver in ~15 minutes.',
+        watchOut: 'Fits US doors 1-3/8" to 2-1/8" thick (60mm/70mm backset); not compatible with mortise locks or integrated storm-door handles.',
         thumb: 'thumbs/b5_lock.jpg',
         asin: 'B0BLH9F4TD',
         searchQuery: 'eufy+Security+Video+Smart+Lock+E330',
-        altLabel: 'Browse fingerprint smart locks on Amazon'
+        altLabel: 'Check full door measurements & reviews on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Door Fitment Check (Before Ordering)',
+          options: [
+            { label: 'Standard separate deadbolt (1-3/8"–2-1/8" thick)', ok: true, verdict: 'Direct 15-min screwdriver swap: Fits standard US bore hole (2-1/8") and 2-3/8" or 2-3/4" backset with 10,000mAh USB-C battery.' },
+            { label: 'Mortise lock / connected handle plate', ok: false, verdict: 'Do not buy for mortise doors: E330 requires a standalone single-cylinder deadbolt hole separated from your lower door handle.' }
+          ]
+        }
       },
       {
         id: 'glow',
+        owner: 'zanekelly90',
+        priceLabel: '~$349',
         keyword: 'Glow',
         aliases: ['glow', 'mask', 'led', 'shark', 'cryoglow', 'skincare', 'facial', 'beauty'],
         title: 'Shark CryoGlow Under-Eye Cooling & LED Light Therapy Face Mask',
-        desc: 'Combines red and near-infrared LED skin therapy with built-in chilled under-eye cryo pads for a 6-minute morning reset.',
-        bestFor: 'Morning under-eye puffiness, dull skin, and anyone spending $150–$250 per med-spa LED facial.',
-        howToUse: 'Use on clean dry skin for 6 minutes each morning; activate the under-eye chill pads simultaneously.',
-        watchOut: 'Wipe the silicone interior with a gentle alcohol-free cloth after each session and store charged.',
+        desc: 'FDA-cleared red + infrared + blue LED mask paired with InstaChill Peltier under-eye cooling pads (4–8 min guided sessions).',
+        bestFor: 'Consistent at-home LED routines and chilled morning under-eye depuffing without booking $150+ salon add-ons.',
+        howToUse: 'Place on clean dry skin, use remote clip to choose 6-min Better Aging or Blemish session + 3-level under-eye chill.',
+        watchOut: 'Consistency matters (visible LED results require 4–8 weeks of regular use); avoid if photosensitive or taking light-sensitizing meds.',
         thumb: 'thumbs/b5_glow.jpg',
         asin: 'B0DSGJCS47',
         searchQuery: 'Shark+CryoGlow+LED+face+mask',
-        altLabel: 'Browse LED light therapy masks on Amazon'
+        altLabel: 'View full clinical specs & modes on Amazon',
+        tool: {
+          type: 'roi',
+          title: 'Cost Comparison: Spa LED Add-Ons vs. Own Device',
+          machineCost: 349,
+          unitCostHome: 0,
+          freqLabel: 'Spa sessions / month',
+          freqDefault: 1,
+          freqMin: 1,
+          freqMax: 6,
+          priceLabel: 'Spa LED price ($)',
+          priceDefault: 120,
+          priceMin: 60,
+          priceMax: 250,
+          priceStep: 15,
+          isMonthly: true,
+          note: 'Compares monthly salon LED add-on fees vs. one-time device cost.'
+        }
       },
       {
         id: 'thera',
+        owner: 'zanekelly90',
+        priceLabel: '~$249',
         keyword: 'Thera',
         aliases: ['thera', 'theragun', 'massage', 'massager', 'recovery', 'gym', 'back', 'muscle'],
         title: 'Theragun Prime Deep Tissue Percussive Massage Gun',
-        desc: 'Ergonomic triangular grip delivers 16mm deep percussive therapy without wrist strain—reaches your own upper back easily.',
-        bestFor: 'Post-gym muscle soreness, desk neck & shoulder knots, runners, and anyone skipping $140 massage bills.',
-        howToUse: 'Float the dampener attachment lightly along tight quads, traps, or lower back for 60–90 seconds per muscle group.',
-        watchOut: 'Never press directly onto spine bones or joints; let the 16mm percussive stroke do the work.',
+        desc: '16mm true-amplitude deep muscle percussion massager with patented triangular multi-grip (reaches your own mid-back strain-free).',
+        bestFor: 'Lifters, runners, and desk workers needing deeper stall-force percussion than $40 shallow-vibration guns.',
+        howToUse: 'Pick Dampener head for tender neck/shoulders or Standard Ball for quads, float lightly 60–90s per muscle group.',
+        watchOut: 'Weighs 2.2 lbs with strong 30-lb stall force—never press directly on spine bones, joints, or front of the neck.',
         thumb: 'thumbs/b5_thera.jpg',
         asin: 'B0C42NZ9FR',
         searchQuery: 'Theragun+Prime+percussive+massage+gun',
-        altLabel: 'Compare Theragun models on Amazon'
+        altLabel: 'Compare Theragun Prime vs Relief on Amazon'
       },
       {
         id: 'groom',
+        owner: 'zanekelly90',
+        priceLabel: '~$129',
         keyword: 'Groom',
         aliases: ['groom', 'dog', 'cat', 'fur', 'pet', 'neakasa', 'vacuum', 'shedding', 'golden'],
-        title: 'Neakasa P1 Pro Pet Grooming Vacuum & Shedding Kit',
-        desc: 'Whisper-quiet pet grooming brush and clipper kit that vacuums 99% of loose dog & cat fur straight into a clear canister as you brush.',
-        bestFor: 'Golden retrievers, huskies, German shepherds, and heavy-shedding pets whose owners hate fur storms and $120 groomer visits.',
-        howToUse: 'Start on the lowest quiet suction setting with treats for 2 minutes so your dog relaxes, then glide the slicker brush along the coat.',
-        watchOut: 'Press the quick-release trigger on the brush every few strokes so loose fur pulls smoothly down the hose.',
+        title: 'Neakasa P1 Pro Pet Grooming Vacuum & 5-Tool Shedding Kit',
+        desc: '52dB low-noise vacuum hose connected directly to a slicker brush, deshedding rake, electric clipper (+4 guard combs), and crevice nozzle.',
+        bestFor: 'Golden retrievers, huskies, shepherds, and heavy-shedding indoor pets where brushing usually coats the whole living room.',
+        howToUse: 'Introduce on Eco quiet mode with treats first; brush coat and press thumb release to suck trapped fur straight into the 1L bin.',
+        watchOut: 'Corded AC power + 4.9ft hose; very skittish cats or noise-reactive dogs may need 2–3 slow treat introductions before full suction.',
         thumb: 'thumbs/b5_groom.jpg',
         asin: 'B093KRX2K1',
         searchQuery: 'Neakasa+P1+Pro+pet+grooming+vacuum',
-        altLabel: 'See pet grooming vacuum kits on Amazon'
+        altLabel: 'See all 5 included grooming attachments on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Coat & Attachment Check (5 Tools Included in Box)',
+          options: [
+            { label: 'Double-coat / heavy shedder (Golden, Husky, Lab)', ok: true, verdict: 'Included Deshedding Tool + Slicker Brush capture loose undercoat straight into the 1L clear canister before it hits your floor.' },
+            { label: 'Curly / trim coat (Doodle, Poodle, Spaniel)', ok: true, verdict: 'Includes electric clipper with 3mm, 6mm, 12mm, 18mm & 24mm guard combs—vacuums clipped hair as you trim.' }
+          ]
+        }
       }
     ];
 
     let activeOrder = [...DEFAULT_ORDER];
     let activeTags = { ...DEFAULT_TAGS };
+    let activeByAccount = JSON.parse(JSON.stringify(DEFAULT_BY_ACCOUNT));
     let currentFilter = '';
+    let showAllAcrossChannels = false;
+    const toolState = {};
 
     const container = document.getElementById('productContainer');
     const kwInput = document.getElementById('kwInput');
@@ -982,6 +1389,7 @@
     const emptyState = document.getElementById('emptyState');
     const chipBar = document.getElementById('chipBar');
     const sectionNote = document.getElementById('sectionNote');
+    const sectionLeft = document.getElementById('sectionLeft');
 
     function getOrderedProducts() {
       const rank = new Map(activeOrder.map((id, i) => [id, i]));
@@ -992,103 +1400,158 @@
       });
     }
 
+    function getChannelProducts() {
+      const cfg = activeByAccount[activeAccountKey];
+      const byId = new Map(PRODUCTS.map((p) => [p.id, p]));
+      if (cfg && Array.isArray(cfg.skus) && cfg.skus.length) {
+        return cfg.skus.map((id) => byId.get(id)).filter(Boolean);
+      }
+      return getOrderedProducts().filter((p) => p.owner === activeAccountKey);
+    }
+
     function renderChips() {
-      const ordered = getOrderedProducts();
+      const baseList = isChannelLanding && !showAllAcrossChannels ? getChannelProducts() : getOrderedProducts();
       const clean = currentFilter.trim().toLowerCase();
       chipBar.innerHTML = [
-        `<button class="chip ${!clean || clean === 'all' ? 'active' : ''}" data-kw="all" type="button">All finds</button>`,
-        ...ordered.map(
+        `<button class="chip ${!clean || clean === 'all' ? 'active' : ''}" data-kw="all" type="button">${isChannelLanding && !showAllAcrossChannels ? activeChannel.handle + ' picks' : 'All finds'}</button>`,
+        ...baseList.map(
           (p) =>
             `<button class="chip ${clean === p.id ? 'active' : ''}" data-kw="${p.id}" type="button">${p.keyword}</button>`
         ),
       ].join('');
     }
 
-    function render(filterText = '') {
-      currentFilter = filterText || '';
-      const q = currentFilter.trim().toLowerCase();
-      clearBtn.style.display = q ? 'flex' : 'none';
-      const ordered = getOrderedProducts();
-
-      const matched = ordered.filter((p) => {
-        if (!q || q === 'all') return true;
-        return (
-          p.id === q ||
-          p.keyword.toLowerCase().includes(q) ||
-          p.title.toLowerCase().includes(q) ||
-          p.desc.toLowerCase().includes(q) ||
-          p.aliases.some((a) => a.includes(q))
-        );
-      });
-
-      if (matched.length === 0) {
-        container.innerHTML = '';
-        sectionNote.style.display = 'none';
-        emptyState.style.display = 'block';
-        return;
+    function renderDecisionToolHtml(p) {
+      if (!p.tool) return '';
+      if (p.tool.type === 'fitment') {
+        const idx = toolState[p.id]?.optIdx ?? 0;
+        const opt = p.tool.options[idx] || p.tool.options[0];
+        const altHref = opt.altAsin ? `https://www.amazon.com/dp/${opt.altAsin}?tag=${ACTIVE_TAG}` : '';
+        return `
+          <div class="decision-box" data-tool-sku="${p.id}">
+            <div class="decision-head">
+              <span>${p.tool.title}</span>
+              <span class="decision-tag">Quick Check</span>
+            </div>
+            <div class="opt-btns">
+              ${p.tool.options
+                .map(
+                  (o, i) =>
+                    `<button type="button" class="opt-btn ${i === idx ? 'active' : ''}" data-fit-sku="${p.id}" data-fit-idx="${i}">${o.label}</button>`
+                )
+                .join('')}
+            </div>
+            <div class="verdict-box ${opt.ok ? 'ok' : 'warn'}">
+              <div>${opt.verdict}</div>
+              ${
+                altHref
+                  ? `<a class="verdict-alt-btn" data-sku="${opt.altSku || p.id}" href="${altHref}" target="_blank" rel="noopener sponsored">${opt.altTitle}</a>`
+                  : ''
+              }
+            </div>
+          </div>
+        `;
       }
+      if (p.tool.type === 'roi') {
+        const st = toolState[p.id] || { freq: p.tool.freqDefault, price: p.tool.priceDefault };
+        toolState[p.id] = st;
+        const mult = p.tool.isMonthly ? 12 : 52;
+        const yearlyShop = st.freq * st.price * mult;
+        const yearlyHome = st.freq * (p.tool.unitCostHome || 0) * mult;
+        const yearlyNetSave = Math.max(0, Math.round(yearlyShop - yearlyHome));
+        const paybackMonths = yearlyNetSave > 0 ? ((p.tool.machineCost / yearlyNetSave) * 12).toFixed(1) : '—';
+        return `
+          <div class="decision-box" data-tool-sku="${p.id}">
+            <div class="decision-head">
+              <span>${p.tool.title}</span>
+              <span class="decision-tag">Your Math</span>
+            </div>
+            <div class="calc-grid">
+              <div class="calc-field">
+                <div class="calc-label">${p.tool.freqLabel}</div>
+                <div class="stepper">
+                  <button type="button" class="step-btn" data-roi-sku="${p.id}" data-roi-field="freq" data-roi-dir="-1">−</button>
+                  <span class="step-val">${st.freq}</span>
+                  <button type="button" class="step-btn" data-roi-sku="${p.id}" data-roi-field="freq" data-roi-dir="1">+</button>
+                </div>
+              </div>
+              <div class="calc-field">
+                <div class="calc-label">${p.tool.priceLabel}</div>
+                <div class="stepper">
+                  <button type="button" class="step-btn" data-roi-sku="${p.id}" data-roi-field="price" data-roi-dir="-1">−</button>
+                  <span class="step-val">$${st.price.toFixed(st.price % 1 ? 2 : 0)}</span>
+                  <button type="button" class="step-btn" data-roi-sku="${p.id}" data-roi-field="price" data-roi-dir="1">+</button>
+                </div>
+              </div>
+            </div>
+            <div class="calc-result">
+              <div><strong>Current spend:</strong> ~$${Math.round(yearlyShop).toLocaleString('en-US')}/yr → <strong>Est. savings: ~$${yearlyNetSave.toLocaleString('en-US')}/yr</strong></div>
+              <div><strong>Simple device payback (~$${p.tool.machineCost}):</strong> ${paybackMonths === '—' ? 'Adjust usage above' : `~${paybackMonths} months`}</div>
+            </div>
+            <div class="calc-note">${p.tool.note}</div>
+          </div>
+        `;
+      }
+      return '';
+    }
 
-      emptyState.style.display = 'none';
-      const isFiltered = Boolean(q && q !== 'all');
-      sectionNote.style.display = isFiltered ? 'none' : 'flex';
-
-      let html = '';
-
+    function renderHeroCard(hero, badgePrefix = '') {
       const regionStore = visitorCountry !== 'US' ? REGIONAL_STORES[visitorCountry] || null : null;
+      const dpUrl = `https://www.amazon.com/dp/${hero.asin}?tag=${ACTIVE_TAG}`;
+      const searchUrl = `https://www.amazon.com/s?k=${hero.searchQuery}&tag=${ACTIVE_TAG}`;
+      const regionalUrl = regionStore
+        ? `https://${regionStore.host}/s?k=${hero.searchQuery}${regionStore.tag ? `&tag=${regionStore.tag}` : ''}`
+        : '';
+      const tagLabel = badgePrefix
+        ? `${badgePrefix} · ${hero.keyword}`
+        : activeTags[hero.id]
+          ? `${activeTags[hero.id]} · ${hero.keyword}`
+          : `Keyword: ${hero.keyword}`;
 
-      if (isFiltered) {
-        const hero = matched[0];
-        const dpUrl = `https://www.amazon.com/dp/${hero.asin}?tag=${TAG}`;
-        const searchUrl = `https://www.amazon.com/s?k=${hero.searchQuery}&tag=${TAG}`;
-        const regionalUrl = regionStore
-          ? `https://${regionStore.host}/s?k=${hero.searchQuery}${regionStore.tag ? `&tag=${regionStore.tag}` : ''}`
-          : '';
-        const tagLabel = activeTags[hero.id] ? `${activeTags[hero.id]} · ${hero.keyword}` : `Keyword: ${hero.keyword}`;
-
-        html += `
-          <article class="featured-card">
+      return `
+        <article class="featured-card">
+          <div class="featured-top">
             <a class="thumb-box" data-sku="${hero.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
               <img src="${hero.thumb}" alt="${hero.title}" loading="eager" />
             </a>
-            <div class="card-body">
-              <div>
-                <span class="kw-pill ${activeTags[hero.id] ? 'hot' : ''}">${tagLabel}</span>
-                <h2 class="card-title">${hero.title}</h2>
-                <p class="card-desc">${hero.desc}</p>
-                <div class="featured-notes">
-                  <div><strong>Best for:</strong> ${hero.bestFor}</div>
-                  <div><strong>Quick tip:</strong> ${hero.howToUse}</div>
-                  <div><strong>Watch out:</strong> ${hero.watchOut}</div>
-                </div>
+            <div>
+              <div class="pill-row">
+                <span class="kw-pill hot">${tagLabel}</span>
+                ${hero.priceLabel ? `<span class="price-pill">${hero.priceLabel} ref.</span>` : ''}
               </div>
-              <div class="cta-group">
-                <a class="btn-amazon" data-sku="${hero.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon US →</a>
-                ${regionalUrl ? `<a class="alt-link" data-sku="${hero.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Or shop on ${regionStore.label} →</a>` : `<a class="alt-link" data-sku="${hero.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${hero.altLabel}</a>`}
-              </div>
+              <h2 class="card-title">${hero.title}</h2>
+              <p class="card-desc">${hero.desc}</p>
             </div>
-          </article>
-        `;
-
-        const others = matched.slice(1);
-        if (others.length > 0) {
-          html += `<div class="shop-grid">${others.map((p, i) => renderGridCard(p, i + 1)).join('')}</div>`;
-        } else {
-          html += `<div class="more-bar"><button class="reset-btn" data-reset-all="1" type="button">Browse all ${PRODUCTS.length} tested finds</button></div>`;
-        }
-      } else {
-        html = `<div class="shop-grid">${matched.map((p, i) => renderGridCard(p, i)).join('')}</div>`;
-      }
-
-      container.innerHTML = html;
+          </div>
+          <div class="featured-notes">
+            <div><strong>Best for:</strong> ${hero.bestFor}</div>
+            <div><strong>How to use:</strong> ${hero.howToUse}</div>
+            <div><strong>Honest limit:</strong> ${hero.watchOut}</div>
+          </div>
+          ${renderDecisionToolHtml(hero)}
+          <div class="cta-group">
+            <a class="btn-amazon" data-sku="${hero.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">Check Price &amp; Specs on Amazon US →</a>
+            ${
+              regionalUrl
+                ? `<a class="alt-link" data-sku="${hero.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Or shop on ${regionStore.label} →</a>`
+                : `<a class="alt-link" data-sku="${hero.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${hero.altLabel} (commission link)</a>`
+            }
+          </div>
+        </article>
+      `;
     }
 
     function renderGridCard(p, idx) {
-      const dpUrl = `https://www.amazon.com/dp/${p.asin}?tag=${TAG}`;
+      const dpUrl = `https://www.amazon.com/dp/${p.asin}?tag=${ACTIVE_TAG}`;
       const regionStore = visitorCountry !== 'US' ? REGIONAL_STORES[visitorCountry] || null : null;
       const regionalUrl = regionStore
         ? `https://${regionStore.host}/s?k=${p.searchQuery}${regionStore.tag ? `&tag=${regionStore.tag}` : ''}`
         : '';
-      const tagText = activeTags[p.id] ? `${activeTags[p.id]} · ${p.keyword}` : p.keyword;
+      const tagText = activeTags[p.id]
+        ? `${activeTags[p.id]} · ${p.keyword}`
+        : p.priceLabel
+          ? `${p.keyword} · ${p.priceLabel}`
+          : p.keyword;
       const isHot = idx === 0 || Boolean(activeTags[p.id]);
       return `
         <article class="grid-card ${idx < 2 ? 'rank-top' : ''}">
@@ -1099,20 +1562,94 @@
           <div class="grid-body">
             <h2 class="grid-title">${p.title}</h2>
             <details class="guide-details">
-              <summary>Quick guide &amp; tips</summary>
+              <summary>Specs &amp; honest limits</summary>
               <div class="guide-notes">
                 <div><strong>Best for:</strong> ${p.bestFor}</div>
                 <div><strong>How to use:</strong> ${p.howToUse}</div>
-                <div><strong>Watch out:</strong> ${p.watchOut}</div>
+                <div><strong>Honest limit:</strong> ${p.watchOut}</div>
               </div>
             </details>
             <div class="grid-cta">
-              <a class="btn-amazon" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">Shop on Amazon →</a>
+              <a class="btn-amazon" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon →</a>
               ${regionalUrl ? `<a class="alt-link" data-sku="${p.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Also on ${regionStore.label}</a>` : ''}
             </div>
           </div>
         </article>
       `;
+    }
+
+    function render(filterText = '') {
+      currentFilter = filterText || '';
+      const q = currentFilter.trim().toLowerCase();
+      clearBtn.style.display = q ? 'flex' : 'none';
+      const ordered = getOrderedProducts();
+
+      const isFiltered = Boolean(q && q !== 'all');
+
+      if (isFiltered) {
+        const matched = ordered.filter(
+          (p) =>
+            p.id === q ||
+            p.keyword.toLowerCase().includes(q) ||
+            p.title.toLowerCase().includes(q) ||
+            p.desc.toLowerCase().includes(q) ||
+            p.aliases.some((a) => a.includes(q))
+        );
+        if (matched.length === 0) {
+          container.innerHTML = '';
+          sectionNote.style.display = 'none';
+          emptyState.style.display = 'block';
+          return;
+        }
+        emptyState.style.display = 'none';
+        sectionNote.style.display = 'none';
+        let html = renderHeroCard(matched[0]);
+        const others = matched.slice(1);
+        if (others.length > 0) {
+          html += `<div class="section-note"><span>Related matches</span><span>${others.length} more</span></div>`;
+          html += `<div class="shop-grid">${others.map((p, i) => renderGridCard(p, i + 1)).join('')}</div>`;
+        }
+        html += `<div class="more-bar"><button class="reset-btn" data-reset-all="1" type="button">Back to ${isChannelLanding && !showAllAcrossChannels ? activeChannel.handle + ' picks' : 'all ' + PRODUCTS.length + ' guides'}</button></div>`;
+        container.innerHTML = html;
+        return;
+      }
+
+      emptyState.style.display = 'none';
+
+      // Channel-Focused Bio Landing: show #1 Latest Reel Product as Full Hero Card above the fold!
+      if (isChannelLanding && !showAllAcrossChannels) {
+        const chItems = getChannelProducts();
+        if (chItems.length > 0) {
+          sectionNote.style.display = 'flex';
+          sectionLeft.textContent = `Latest featured on ${activeChannel.handle}`;
+          let html = renderHeroCard(chItems[0], 'Latest Reel');
+          const restOwn = chItems.slice(1);
+          if (restOwn.length > 0) {
+            html += `<div class="section-note"><span>More guides from ${activeChannel.handle}</span><span>${restOwn.length} finds</span></div>`;
+            html += `<div class="shop-grid">${restOwn.map((p, i) => renderGridCard(p, i)).join('')}</div>`;
+          }
+          const otherCount = PRODUCTS.length - chItems.length;
+          if (otherCount > 0) {
+            html += `<div class="more-bar"><button class="reset-btn" data-expand-all="1" type="button">Browse ${otherCount} more home &amp; auto guides across channels</button></div>`;
+          }
+          container.innerHTML = html;
+          return;
+        }
+      }
+
+      // Default full-network view: still highlights #1 rising product as Hero Card + 2-column grid
+      sectionNote.style.display = 'flex';
+      sectionLeft.textContent = 'Featured trending Reel';
+      let html = '';
+      if (ordered.length > 0) {
+        html += renderHeroCard(ordered[0], activeTags[ordered[0].id] || 'Featured');
+        const rest = ordered.slice(1);
+        if (rest.length > 0) {
+          html += `<div class="section-note"><span>All ${PRODUCTS.length} product guides</span><span>Sorted by recent Reels</span></div>`;
+          html += `<div class="shop-grid">${rest.map((p, i) => renderGridCard(p, i)).join('')}</div>`;
+        }
+      }
+      container.innerHTML = html;
     }
 
     function setFilter(val) {
@@ -1135,13 +1672,6 @@
       setFilter('');
     });
 
-    container.addEventListener('click', (e) => {
-      if (e.target.closest('[data-reset-all]')) {
-        kwInput.value = '';
-        setFilter('');
-      }
-    });
-
     chipBar.addEventListener('click', (e) => {
       const btn = e.target.closest('.chip');
       if (!btn) return;
@@ -1150,7 +1680,6 @@
       setFilter(kw === 'all' ? '' : kw);
     });
 
-    const params = new URLSearchParams(window.location.search);
     const initialKw = params.get('k') || params.get('kw') || window.location.hash.replace('#', '');
     if (initialKw) {
       kwInput.value = initialKw;
@@ -1159,14 +1688,17 @@
       setFilter('');
     }
 
-    // Live order refresh from order.json (auto-updated by latest Reel view-growth ranking)
+    // Live order refresh from order.json (auto-updated by latest Reel view-growth & publish ranking)
     fetch('order.json', { cache: 'no-cache' })
       .then((r) => (r.ok ? r.json() : null))
       .then((cfg) => {
         if (!cfg || !Array.isArray(cfg.order) || !cfg.order.length) return;
-        const changed = cfg.order.join(',') !== activeOrder.join(',');
+        const changed =
+          cfg.order.join(',') !== activeOrder.join(',') ||
+          JSON.stringify(cfg.byAccount || {}) !== JSON.stringify(activeByAccount);
         activeOrder = cfg.order;
         if (cfg.tags && typeof cfg.tags === 'object') activeTags = cfg.tags;
+        if (cfg.byAccount && typeof cfg.byAccount === 'object') activeByAccount = cfg.byAccount;
         if (changed) {
           renderChips();
           render(currentFilter);
@@ -1174,7 +1706,7 @@
       })
       .catch(() => {});
 
-    // Privacy-safe visit & outbound click telemetry (bot-filtered, country + Bio/DM source attributed, mobile zero-drop, skips ?notrack=1)
+    // Privacy-safe visit, micro-tool & outbound click telemetry (bot-filtered, account + Tag + Exp + Geo + Bio/DM attributed)
     const METRIC_BASE = 'https://abacus.jasoncameron.dev/hit/norafinds0d8_live';
     const noTrack = params.get('notrack') === '1';
     const BOT_UA_RE = /bot|crawl|spider|slurp|facebookexternalhit|facebot|meta-external|whatsapp|telegrambot|twitterbot|linkedinbot|discordbot|headless|phantom|puppeteer|playwright|lighthouse|pagespeed|curl|wget|python|go-http|axios|node-fetch|ahrefs|semrush|bingpreview|applebot/i;
@@ -1188,6 +1720,7 @@
     function resolveTrafficSource() {
       const rawSrc = (params.get('src') || params.get('utm_source') || '').trim().toLowerCase();
       if (rawSrc === 'dm' || rawSrc === 'comment' || rawSrc === 'autodm') return 'dm';
+      if (rawSrc === 'story' || rawSrc === 'ig_story') return 'story';
       if (rawSrc === 'bio' || rawSrc === 'ig' || rawSrc === 'profile') return 'bio';
       if (rawSrc === 'tk' || rawSrc === 'tiktok') return 'tk';
       const ref = (document.referrer || '').toLowerCase();
@@ -1196,8 +1729,8 @@
       return initialKw ? 'dm' : 'bio';
     }
     const trafficSource = resolveTrafficSource();
-    const rawAcc = (params.get('acc') || '').trim().toLowerCase().replace(/[^a-z0-9_]/g, '').slice(0, 24);
-    const trafficAccount = rawAcc || 'norasimmons105';
+    const trafficAccount = activeAccountKey;
+    const cleanTagKey = ACTIVE_TAG.replace(/[^a-z0-9]/gi, '').toLowerCase();
 
     function isLikelyBot() {
       if (noTrack) return true;
@@ -1212,6 +1745,7 @@
     }
 
     function hitMetric(key) {
+      if (isLikelyBot()) return Promise.resolve();
       return fetch(`${METRIC_BASE}/${key}`, {
         method: 'GET',
         mode: 'cors',
@@ -1219,6 +1753,59 @@
         cache: 'no-store',
       }).catch(() => {});
     }
+
+    const recordedTools = new Set();
+    function recordToolInteract(sku) {
+      if (!sku || recordedTools.has(sku)) return;
+      recordedTools.add(sku);
+      hitMetric('tool_use_' + sku);
+      hitMetric('tool_use_total');
+      hitMetric('tool_acc_' + trafficAccount);
+    }
+
+    // Interactive Decision Tool & Navigation event delegation
+    container.addEventListener('click', (e) => {
+      if (e.target.closest('[data-reset-all]')) {
+        kwInput.value = '';
+        setFilter('');
+        return;
+      }
+      if (e.target.closest('[data-expand-all]')) {
+        showAllAcrossChannels = true;
+        renderChips();
+        render(currentFilter);
+        return;
+      }
+      const fitBtn = e.target.closest('[data-fit-sku]');
+      if (fitBtn) {
+        const sku = fitBtn.getAttribute('data-fit-sku');
+        const idx = Number(fitBtn.getAttribute('data-fit-idx')) || 0;
+        toolState[sku] = { ...(toolState[sku] || {}), optIdx: idx };
+        recordToolInteract(sku);
+        render(currentFilter);
+        return;
+      }
+      const roiBtn = e.target.closest('[data-roi-sku]');
+      if (roiBtn) {
+        const sku = roiBtn.getAttribute('data-roi-sku');
+        const field = roiBtn.getAttribute('data-roi-field');
+        const dir = Number(roiBtn.getAttribute('data-roi-dir')) || 0;
+        const prod = PRODUCTS.find((x) => x.id === sku);
+        if (prod && prod.tool && prod.tool.type === 'roi') {
+          const cur = toolState[sku] || { freq: prod.tool.freqDefault, price: prod.tool.priceDefault };
+          if (field === 'freq') {
+            cur.freq = Math.min(prod.tool.freqMax, Math.max(prod.tool.freqMin, cur.freq + dir));
+          } else if (field === 'price') {
+            const step = prod.tool.priceStep || 0.5;
+            cur.price = Math.min(prod.tool.priceMax, Math.max(prod.tool.priceMin, Number((cur.price + dir * step).toFixed(2))));
+          }
+          toolState[sku] = cur;
+          recordToolInteract(sku);
+          render(currentFilter);
+        }
+        return;
+      }
+    });
 
     let countryResolved = false;
     const countryPromise = (async () => {
@@ -1245,7 +1832,7 @@
             if (cc !== 'US' && REGIONAL_STORES[cc]) {
               const bar = document.getElementById('regionBar');
               if (bar) {
-                bar.innerHTML = `Shopping outside the US? Direct links open <strong>Amazon US</strong>, and each card also includes a local <strong>${REGIONAL_STORES[cc].label}</strong> option.`;
+                bar.innerHTML = `Shopping outside the US? Direct buttons open <strong>Amazon US</strong>, plus a local <strong>${REGIONAL_STORES[cc].label}</strong> link on each card.`;
                 bar.style.display = 'block';
               }
               render(currentFilter);
@@ -1260,20 +1847,24 @@
     async function recordPageview() {
       if (isLikelyBot() || document.visibilityState !== 'visible') return;
       const dayKey = getShanghaiDayKey();
+      const pvGuardKey = 'nf_pv_' + dayKey + '_' + trafficAccount;
       try {
-        if (sessionStorage.getItem('nf_pv_' + dayKey)) return;
-        sessionStorage.setItem('nf_pv_' + dayKey, '1');
+        if (sessionStorage.getItem(pvGuardKey)) return;
+        sessionStorage.setItem(pvGuardKey, '1');
       } catch {}
       hitMetric('pageview');
       hitMetric('pv_' + dayKey);
       hitMetric('pv_src_' + trafficSource);
       hitMetric('pv_acc_' + trafficAccount);
+      hitMetric('pv_tag_' + cleanTagKey);
+      if (expGroup) hitMetric('pv_exp_' + expGroup);
       const cc = await Promise.race([
         countryPromise,
         new Promise((resolve) => setTimeout(() => resolve(countryResolved ? visitorCountry : 'UNK'), 1700)),
       ]);
       if (cc === 'US') {
         hitMetric('pv_us');
+        hitMetric('pv_us_acc_' + trafficAccount);
       } else if (cc && cc !== 'UNK') {
         hitMetric('pv_non_us');
         if (['CA', 'GB', 'AU', 'IN', 'IR', 'TR', 'DE'].includes(cc)) {
@@ -1327,7 +1918,10 @@
                   hitMetric('clicks_' + dayKey),
                   hitMetric('clicks_src_' + trafficSource),
                   hitMetric('clicks_acc_' + trafficAccount),
+                  hitMetric('clicks_tag_' + cleanTagKey),
+                  expGroup ? hitMetric('clicks_exp_' + expGroup) : null,
                   geoClickKey ? hitMetric(geoClickKey) : null,
+                  countryResolved && visitorCountry === 'US' ? hitMetric('clicks_us_acc_' + trafficAccount) : null,
                 ].filter(Boolean)
               );
 
@@ -1336,7 +1930,6 @@
         const isMobileWebView = MOBILE_OR_INAPP_RE.test(navigator.userAgent || '');
 
         if (isPlainClick && isMobileWebView) {
-          // Ensure Abacus GET finishes before IG/TK WebView suspends or hands off to Amazon App
           e.preventDefault();
           Promise.race([
             fireClicks(),

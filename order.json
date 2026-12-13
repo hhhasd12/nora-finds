@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-13 18:22（沪）",
+  "updatedAt": "2026-12-13 19:19（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "vac",
     "spray",
     "pan",
-    "clean",
     "light",
+    "clean",
     "stain",
     "mug",
     "balm",
@@ -31,45 +31,91 @@
     "vac": "Trending #1",
     "spray": "Viral Reel"
   },
+  "byAccount": {
+    "norasimmons105": {
+      "heroSku": "vac",
+      "skus": [
+        "vac",
+        "pan",
+        "light",
+        "spray",
+        "clean",
+        "stain",
+        "mug",
+        "balm",
+        "tape",
+        "crack",
+        "scratch",
+        "mold",
+        "wood",
+        "pet",
+        "glass"
+      ]
+    },
+    "wyattfox901": {
+      "heroSku": "jump",
+      "skus": [
+        "jump",
+        "dash",
+        "screen"
+      ]
+    },
+    "noahwilliams96677": {
+      "heroSku": "cafe",
+      "skus": [
+        "cafe",
+        "creami",
+        "lock"
+      ]
+    },
+    "zanekelly90": {
+      "heroSku": "glow",
+      "skus": [
+        "glow",
+        "thera",
+        "groom"
+      ]
+    }
+  },
   "topMomentum": [
     {
       "id": "vac",
-      "d2h": 8673,
-      "d6h": 17415,
-      "d24h": 17415,
-      "views": 17415
+      "d2h": 635,
+      "d6h": 17694,
+      "d24h": 17694,
+      "views": 17694
     },
     {
       "id": "spray",
-      "d2h": 306,
-      "d6h": 1601,
-      "d24h": 26736,
-      "views": 26736
+      "d2h": 135,
+      "d6h": 1362,
+      "d24h": 26756,
+      "views": 26756
     },
     {
       "id": "pan",
       "d2h": 14,
-      "d6h": 1362,
-      "d24h": 1514,
-      "views": 1514
-    },
-    {
-      "id": "clean",
-      "d2h": 10,
-      "d6h": 23,
-      "d24h": 1232,
-      "views": 1406
+      "d6h": 851,
+      "d24h": 1523,
+      "views": 1523
     },
     {
       "id": "light",
-      "d2h": 6,
+      "d2h": 5,
       "d6h": 30,
-      "d24h": 1338,
-      "views": 1338
+      "d24h": 1341,
+      "views": 1341
+    },
+    {
+      "id": "clean",
+      "d2h": 5,
+      "d6h": 24,
+      "d24h": 1233,
+      "views": 1407
     },
     {
       "id": "stain",
-      "d2h": 6,
+      "d2h": 0,
       "d6h": 19,
       "d24h": 31,
       "views": 1345
