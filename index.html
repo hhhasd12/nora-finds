@@ -135,6 +135,91 @@
       font-weight: 700;
     }
 
+    .iab-tip {
+      display: none;
+      font-size: 11px;
+      color: #78350F;
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-radius: 7px;
+      padding: 6px 10px;
+      margin-bottom: 10px;
+    }
+
+    .guide-details {
+      margin-top: 6px;
+      border-top: 1px solid var(--border);
+      padding-top: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .guide-details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--ink);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .guide-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .guide-details summary::after {
+      content: '+';
+      font-size: 13px;
+      color: var(--ink-soft);
+    }
+
+    .guide-details[open] summary::after {
+      content: '−';
+    }
+
+    .guide-notes {
+      margin-top: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      line-height: 1.45;
+    }
+
+    .guide-notes strong {
+      color: var(--ink);
+    }
+
+    .featured-notes {
+      margin: 6px 0 10px;
+      padding: 8px 10px;
+      background: #F6F7F9;
+      border-radius: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .featured-notes strong {
+      color: var(--ink);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .footer-links a {
+      color: var(--ink-muted);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
     .search-wrap {
       position: relative;
       margin-bottom: 8px;
@@ -489,6 +574,7 @@
         </div>
       </div>
       <p class="disclosure-bar">As an Amazon Associate I earn from qualifying purchases.</p>
+      <p id="iabTip" class="iab-tip">Tip: Tap <strong>⋯</strong> at the top right and choose <strong>Open in Browser</strong> to jump straight into your signed-in Amazon App.</p>
       <p id="regionBar" class="region-bar"></p>
     </header>
 
@@ -518,8 +604,13 @@
     </div>
 
     <footer>
-      <p>As an Amazon Associate I earn from qualifying purchases. Product availability is managed directly on Amazon.com.</p>
-      <p>&copy; 2026 Nora Simmons (@norasimmons105)</p>
+      <p>As an Amazon Associate I earn from qualifying purchases. Product pricing and availability are managed directly on Amazon.com.</p>
+      <p>&copy; 2026 Nora Simmons (@norasimmons105) · Independent Home &amp; Auto Maintenance Guides</p>
+      <nav class="footer-links" aria-label="Site policies">
+        <a href="/about.html">About &amp; How We Test</a>
+        <a href="/privacy.html">Privacy Policy &amp; Disclosure</a>
+        <a href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">Instagram @norasimmons105</a>
+      </nav>
     </footer>
   </main>
 
@@ -547,8 +638,11 @@
         id: 'spray',
         keyword: 'Spray',
         aliases: ['spray', 'wine', 'sofa', 'couch', 'waterproof', 'linen'],
-        title: 'Hydrophobic Fabric & Upholstery Water Shield',
-        desc: 'Repels red wine, iced coffee, and spills on light linen sofas so liquids bead up and roll right off.',
+        title: 'Scotchgard Fabric & Upholstery Water Shield',
+        desc: 'Repels red wine, iced coffee, and spills on light linen sofas so liquids bead up instead of soaking in.',
+        bestFor: 'Light-colored linen, polyester, or cotton couches, dining chairs, and accent pillows.',
+        howToUse: 'Vacuum fabric first, spray two light overlapping coats from 6 inches away in a ventilated room, and let dry fully before use.',
+        watchOut: 'Always spot-test delicate silk or velvet on a hidden seam; reapply every 6–12 months or after steam cleaning.',
         thumb: 'thumbs/01_sofa_spray.jpg',
         asin: 'B085JZ2SNS',
         searchQuery: 'waterproof+fabric+protector+spray+couch+upholstery',
@@ -558,30 +652,39 @@
         id: 'light',
         keyword: 'Light',
         aliases: ['light', 'headlight', 'car', 'yellow', 'foggy'],
-        title: 'Ceramic Headlight Restoration Kit',
-        desc: 'Clears oxidized, yellow headlights back to factory clarity in minutes without an $800 shop visit.',
+        title: 'CERAKOTE Ceramic Headlight Restoration Kit',
+        desc: 'Clears oxidized, yellow headlights back to factory clarity with a UV-blocking ceramic clear coat—no drill required.',
+        bestFor: 'Hazy, yellowed polycarbonate headlights that fail inspection or reduce nighttime visibility.',
+        howToUse: 'Wash lenses first, wipe with oxidation pads until residue turns clear, wet-sand evenly with the included discs, dry completely, then apply the ceramic coat in one single pass.',
+        watchOut: 'Work in the shade on a dry day and avoid getting the final ceramic wipe onto surrounding car paint.',
         thumb: 'thumbs/02_headlight.jpg',
         asin: 'B084RQKLV8',
         searchQuery: 'headlight+restoration+spray+kit+clear',
-        altLabel: 'See more headlight restoration sprays'
+        altLabel: 'See more headlight restoration kits'
       },
       {
         id: 'clean',
         keyword: 'Clean',
         aliases: ['clean', 'sneaker', 'shoe', 'white', 'foam', 'mud'],
-        title: 'White Sneaker Cleaner & Brush Kit',
-        desc: 'Lifts black mud and scuffs off leather, mesh, and rubber soles without soaking your shoes.',
+        title: 'Pink Miracle White Sneaker Cleaner & Brush Kit',
+        desc: 'Concentrated cleanser and bristle brush that lifts mud, grass, and scuffs off white leather, mesh, and rubber midsoles.',
+        bestFor: 'Everyday white leather sneakers, canvas shoes, and rubber toe caps without tossing them in the washer.',
+        howToUse: 'Add a few drops of concentrate to a wet brush, scrub in small circles to build lather, then blot dry with a clean microfiber towel.',
+        watchOut: 'Use minimal water on suede or nubuck and test colorfastness on dyed panels first.',
         thumb: 'thumbs/03_sneaker.jpg',
         asin: 'B00A7NDT3A',
         searchQuery: 'white+sneaker+foam+cleaner+with+brush',
-        altLabel: 'See pocket foam brush bottles'
+        altLabel: 'See sneaker cleaning kits on Amazon'
       },
       {
         id: 'balm',
         keyword: 'Balm',
         aliases: ['balm', 'leather', 'link', 'seat', 'scratch', 'cognac'],
-        title: 'Leather Recoloring & Scratch Repair Balm',
-        desc: 'Blends away key scratches and worn spots on cognac, tan, brown, or black leather seats and couches.',
+        title: 'Furniture Clinic Leather Recoloring & Repair Balm',
+        desc: 'Pigmented conditioning balm that blends away dry scuffs, pet scratches, and sun-faded bolsters on leather seats and sofas.',
+        bestFor: 'Absorbent aniline, semi-aniline, or lightly worn automotive and sofa leather.',
+        howToUse: 'Clean and degrease the leather, rub a thin coat of balm into the scratch using circular strokes, let soak for 10 minutes, then buff off excess with a dry cloth.',
+        watchOut: 'Pick the closest shade on the listing chart and test on an unseen corner; sealed glossy vinyl will not absorb pigment.',
         thumb: 'thumbs/04_leather.jpg',
         asin: 'B00FOKONJ0',
         searchQuery: 'leather+recoloring+balm+scratch+repair',
@@ -591,8 +694,11 @@
         id: 'stain',
         keyword: 'Stain',
         aliases: ['stain', 'link', 'coffee', 'coat', 'shirt', 'pocket'],
-        title: 'Instant Portable Clothes Stain Treater Spray',
-        desc: 'Erases fresh iced coffee, wine, and food splashes from white coats and shirts on the go.',
+        title: 'Miss Mouth’s Messy Eater Instant Stain Treater Spray',
+        desc: 'Compact EPA Safer Choice stain spray that breaks down fresh iced coffee, wine, berry, and food splashes before they set.',
+        bestFor: 'Keeping in a purse, diaper bag, or car console for immediate on-the-go shirt and coat spills.',
+        howToUse: 'Blot excess liquid first, spritz the stain thoroughly, gently agitate the fibers, then rinse or launder as usual.',
+        watchOut: 'Works fastest on fresh organic stains; older heat-dried stains from a dryer may need two applications.',
         thumb: 'thumbs/05_stain.jpg',
         asin: 'B01EIG6A4Q',
         searchQuery: 'instant+clothes+stain+remover+spray+portable',
@@ -602,8 +708,11 @@
         id: 'mug',
         keyword: 'Mug',
         aliases: ['mug', 'coffee', 'vortex', 'stirring', 'protein'],
-        title: 'Rechargeable Magnetic Self-Stirring Mug',
-        desc: 'One tap spins espresso, cocoa, or protein coffee into a smooth vortex with zero clumps.',
+        title: 'FCSWEET Rechargeable Magnetic Self-Stirring Mug',
+        desc: 'USB-rechargeable stainless steel mug that spins cocoa, matcha, espresso, or collagen powder into a lump-free vortex at one tap.',
+        bestFor: 'Home-office desks and commuters tired of clumpy hot chocolate, electrolytes, or instant coffee.',
+        howToUse: 'Pour hot or warm liquid first, add powder, tap the handle switch for 20 seconds, and rinse out immediately after drinking.',
+        watchOut: 'Hand-wash only—keep the charging port dry and never submerge the base or put it in a dishwasher.',
         thumb: 'thumbs/06_mug.jpg',
         asin: 'B09V7Q7FV3',
         searchQuery: 'rechargeable+magnetic+self+stirring+coffee+mug',
@@ -613,8 +722,11 @@
         id: 'pan',
         keyword: 'Pan',
         aliases: ['pan', 'pot', 'cookware', 'stainless', 'burnt', 'paste'],
-        title: 'Miracle Cookware & Stainless Steel Cleaning Paste',
-        desc: 'Cuts through baked-on black grease and scorched pan bottoms back to a clean mirror shine.',
+        title: 'The Pink Stuff Miracle Cookware Cleaning Paste',
+        desc: 'Mild abrasive vegetable-oil paste that cuts through scorched grease, oven glass buildup, and darkened stainless steel pan bottoms.',
+        bestFor: 'Stainless steel cookware exteriors, glass stovetops, baking sheets, and cast-iron grates.',
+        howToUse: 'Scoop a pea-sized dab onto a damp sponge, rub gently along the metal grain, rinse with warm water, and dry with a cloth for shine.',
+        watchOut: 'Because it is mildly abrasive, avoid using heavy pressure on coated non-stick interiors, acrylic, or delicate glossy plastics.',
         thumb: 'thumbs/07_pan.jpg',
         asin: 'B00DU5SRIY',
         searchQuery: 'stainless+steel+cookware+burnt+pan+cleaner+paste',
@@ -623,11 +735,14 @@
       {
         id: 'vac',
         keyword: 'Vac',
-        aliases: ['vac', 'vacuum', 'cereal', 'crumbs', 'interior'],
-        title: 'Cordless High-Power Mini Car Vacuum',
-        desc: 'Glovebox-sized turbo suction clears spilled cereal, crumbs, and pet hair out of seat seams.',
+        aliases: ['vac', 'vacuum', 'cereal', 'crumbs', 'interior', 'fanttik'],
+        title: 'Fanttik Slim V8 APEX Cordless Mini Car Vacuum',
+        desc: 'Glovebox-sized 19,000Pa cordless vacuum and air duster that clears spilled cereal, sand, and crumbs out of seat seams.',
+        bestFor: 'Car interiors, seat tracks, cup holders, keyboards, and quick couch-cushion cleanups.',
+        howToUse: 'Snap on the crevice nozzle + brush tip for perforated leather seats, run on Eco for dry crumbs or High for embedded sand, then twist open to empty the HEPA filter.',
+        watchOut: 'Empty and brush the HEPA filter regularly to keep suction at peak strength; dry debris only (not for wet spills).',
         thumb: 'thumbs/08_car_vac.jpg',
-        asin: 'B0B596Q91H',
+        asin: 'B0CQYTNNW7',
         searchQuery: 'portable+cordless+mini+car+vacuum+high+power',
         altLabel: 'Browse compact cordless car vacuums'
       },
@@ -635,8 +750,11 @@
         id: 'tape',
         keyword: 'Tape',
         aliases: ['tape', 'nano', 'mounting', 'clear', 'wall'],
-        title: 'Heavy-Duty Clear Nano Mounting Tape',
-        desc: 'Holds heavy organizers, frames, and tools firmly on smooth walls and peels off cleanly without residue.',
+        title: 'EZlifego Heavy-Duty Clear Nano Mounting Tape',
+        desc: 'Washable acrylic gel double-sided tape that secures power strips, organizers, and frames cleanly without drilling holes.',
+        bestFor: 'Renters mounting lightweight organizers on smooth tile, glass, metal, marble, or sealed wood.',
+        howToUse: 'Wipe both surfaces with rubbing alcohol, press firmly for 30 seconds, and let bond before hanging full weight.',
+        watchOut: 'Never apply directly onto thin painted drywall or wallpaper—the strong adhesive can peel paint on removal.',
         thumb: 'thumbs/09_nano_tape.jpg',
         asin: 'B07VNSXY31',
         searchQuery: 'heavy+duty+clear+nano+double+sided+mounting+tape',
@@ -646,8 +764,11 @@
         id: 'crack',
         keyword: 'Crack',
         aliases: ['crack', 'windshield', 'glass', 'chip', 'resin', 'rock'],
-        title: 'Windshield Crack & Chip Nano Resin Repair Kit',
-        desc: 'Fills star chips and cracks on car windshields in minutes under sunlight without a $600 glass replacement.',
+        title: 'Rain-X Windshield Crack & Chip Resin Repair Kit',
+        desc: 'DIY resin injector kit that fills highway rock chips and bullseye cracks before they spread across your windshield.',
+        bestFor: 'Small circular bullseye or star rock chips under 1 inch in diameter on laminated windshields.',
+        howToUse: 'Clean out loose glass dust in the shade, center the pedestal directly over the impact point, screw down the pressure driver to force resin in, then move into direct sunlight to cure.',
+        watchOut: 'Not meant for long edge-to-edge cracks or damage directly inside the driver’s primary line of sight; apply while glass is cool.',
         thumb: 'thumbs/10_crack.jpg',
         asin: 'B00IPS4APU',
         searchQuery: 'windshield+crack+repair+kit+resin',
@@ -657,8 +778,11 @@
         id: 'scratch',
         keyword: 'Scratch',
         aliases: ['scratch', 'paint', 'door', 'compound', 'polish', 'car'],
-        title: 'Pro Car Scratch & Swirl Remover Compound',
-        desc: 'Buffs away white shopping-cart scratches and scuffs on glossy car doors without a $1,200 body shop repaint.',
+        title: 'Meguiar’s Ultimate Car Scratch & Swirl Compound',
+        desc: 'Micro-abrasive detailing compound that safely buffs away shopping-cart paint transfer, door-handle fingernail marks, and swirl haze.',
+        bestFor: 'Clear-coat surface scuffs, light key marks, and paint transfer from bumpers or carts.',
+        howToUse: 'Wash and dry the panel, apply a dime-sized dot to a foam pad, work in firm overlapping passes, wipe residue with microfiber, and seal with wax.',
+        watchOut: 'Use the fingernail test first: if your nail catches deeply into bare metal or primer, a compound alone cannot replace missing paint.',
         thumb: 'thumbs/11_scratch.jpg',
         asin: 'B001O7PNNM',
         searchQuery: 'car+scratch+remover+polishing+compound',
@@ -668,8 +792,11 @@
         id: 'mold',
         keyword: 'Mold',
         aliases: ['mold', 'caulk', 'grout', 'bathroom', 'shower', 'gel'],
-        title: 'No-Scrub Bathroom Caulk & Grout Mold Remover Gel',
-        desc: 'Thick clinging gel dissolves stubborn black mold stains off shower silicone caulk and washing machine seals.',
+        title: 'ACTIVE No-Scrub Caulk & Grout Mold Remover Gel',
+        desc: 'Thick clinging gel that stays put on vertical shower silicone caulk and washer door gaskets to lift stubborn black mold stains.',
+        bestFor: 'Bathroom tub silicone beads, shower corners, tile grout lines, and front-load washing machine rubber seals.',
+        howToUse: 'Pat the caulk completely dry first so the gel grips, squeeze an even bead along the black stain, leave untouched for 5–8 hours, then wipe and rinse clean.',
+        watchOut: 'Ventilate the bathroom well and wear gloves—contains bleach-based stain lifters that will discolor fabrics.',
         thumb: 'thumbs/12_mold.jpg',
         asin: 'B0CTS8VQ85',
         searchQuery: 'mold+stain+remover+gel+bathroom+caulk',
@@ -679,8 +806,11 @@
         id: 'wood',
         keyword: 'Wood',
         aliases: ['wood', 'floor', 'hardwood', 'walnut', 'marker', 'furniture'],
-        title: 'Hardwood Floor & Furniture Scratch Touch-Up Marker Kit',
-        desc: 'Blends away raw scratches and moving gouges on walnut, oak, cherry, and espresso wood floors in one stroke.',
+        title: 'REALINN 28-Piece Hardwood Floor & Furniture Repair Kit',
+        desc: 'Multi-shade stain markers and wax filler sticks that blend moving scratches and gouges back into oak, walnut, maple, or espresso wood.',
+        bestFor: 'Apartment move-out floor touch-ups, dining table scuffs, door frames, and kitchen cabinet nicks.',
+        howToUse: 'Start with a marker one shade lighter than your wood, trace cleanly along the scratch, wipe excess off surrounding finish immediately, and use wax filler only for deep dents.',
+        watchOut: 'Always test the marker color on an inconspicuous baseboard edge first—going lighter and layering looks far more natural than going too dark.',
         thumb: 'thumbs/13_wood.jpg',
         asin: 'B08T12BCMW',
         searchQuery: 'wood+furniture+floor+scratch+repair+markers+kit',
@@ -690,8 +820,11 @@
         id: 'pet',
         keyword: 'Pet',
         aliases: ['pet', 'dog', 'cat', 'fur', 'hair', 'roller', 'lint'],
-        title: 'Reusable Tape-Free Pet Hair Remover Couch Roller',
-        desc: 'Lifts embedded dog and cat fur off dark velvet couches, rugs, and car seats with zero sticky tape refills.',
+        title: 'ChomChom Reusable Pet Hair Remover Couch Roller',
+        desc: 'Mechanical electrostatic roller that pulls embedded dog and cat fur out of couches, rugs, and bedding with zero sticky tape refills.',
+        bestFor: 'Upholstered fabric sofas, car seats, bed comforters, and flat-weave rugs in shedding-pet homes.',
+        howToUse: 'Use quick, short back-and-forth strokes—not one-way rolling—to generate static charge and trap hair into the rear compartment, then pop the latch to empty.',
+        watchOut: 'Works best on taut fabrics and upholstery; not designed for hard tile floors or loose delicate knit sweaters.',
         thumb: 'thumbs/14_pet.jpg',
         asin: 'B00BAGTNAQ',
         searchQuery: 'reusable+pet+hair+remover+roller+couch',
@@ -701,8 +834,11 @@
         id: 'glass',
         keyword: 'Glass',
         aliases: ['glass', 'water', 'shower', 'calcium', 'hardwater', 'lime'],
-        title: 'Heavy-Duty Glass Shower Door Hard Water Stain Remover',
-        desc: 'Dissolves cloudy white calcium and hard water buildup off glass shower doors and chrome fixtures in seconds.',
+        title: 'Bioclean Heavy-Duty Shower Glass Hard Water Remover',
+        desc: 'Mineral-dissolving cream paste that strips stubborn white calcium buildup, lime scale, and cloudy soap scum off glass shower doors.',
+        bestFor: 'Clear frameless glass shower doors, chrome faucets, ceramic tubs, and exterior car glass with mineral spots.',
+        howToUse: 'Apply onto a damp non-scratch sponge or microfiber cloth, rub in tight circles until the chalky drag disappears, rinse thoroughly, and squeegee dry.',
+        watchOut: 'Avoid unsealed natural stone (marble/travertine) and coated mirrored glass; test a small corner first.',
         thumb: 'thumbs/15_glass.jpg',
         asin: 'B01M7T3D99',
         searchQuery: 'hard+water+stain+remover+glass+shower+door',
@@ -793,6 +929,11 @@
                 <span class="kw-pill ${activeTags[hero.id] ? 'hot' : ''}">${tagLabel}</span>
                 <h2 class="card-title">${hero.title}</h2>
                 <p class="card-desc">${hero.desc}</p>
+                <div class="featured-notes">
+                  <div><strong>Best for:</strong> ${hero.bestFor}</div>
+                  <div><strong>Quick tip:</strong> ${hero.howToUse}</div>
+                  <div><strong>Watch out:</strong> ${hero.watchOut}</div>
+                </div>
               </div>
               <div class="cta-group">
                 <a class="btn-amazon" data-sku="${hero.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">View on Amazon US →</a>
@@ -831,6 +972,14 @@
           </a>
           <div class="grid-body">
             <h2 class="grid-title">${p.title}</h2>
+            <details class="guide-details">
+              <summary>Quick guide &amp; tips</summary>
+              <div class="guide-notes">
+                <div><strong>Best for:</strong> ${p.bestFor}</div>
+                <div><strong>How to use:</strong> ${p.howToUse}</div>
+                <div><strong>Watch out:</strong> ${p.watchOut}</div>
+              </div>
+            </details>
             <div class="grid-cta">
               <a class="btn-amazon" data-sku="${p.id}" href="${dpUrl}" target="_blank" rel="noopener sponsored">Shop on Amazon →</a>
               ${regionalUrl ? `<a class="alt-link" data-sku="${p.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Also on ${regionStore.label}</a>` : ''}
@@ -904,6 +1053,11 @@
     const noTrack = params.get('notrack') === '1';
     const BOT_UA_RE = /bot|crawl|spider|slurp|facebookexternalhit|facebot|meta-external|whatsapp|telegrambot|twitterbot|linkedinbot|discordbot|headless|phantom|puppeteer|playwright|lighthouse|pagespeed|curl|wget|python|go-http|axios|node-fetch|ahrefs|semrush|bingpreview|applebot/i;
     const MOBILE_OR_INAPP_RE = /iPhone|iPad|iPod|Android|Instagram|FBAN|FBAV|Musical_ly|ByteLocale|TikTok/i;
+    const SOCIAL_IAB_RE = /Instagram|FBAN|FBAV|Musical_ly|ByteLocale|TikTok/i;
+    if (SOCIAL_IAB_RE.test(navigator.userAgent || '')) {
+      const tipEl = document.getElementById('iabTip');
+      if (tipEl) tipEl.style.display = 'block';
+    }
 
     function resolveTrafficSource() {
       const rawSrc = (params.get('src') || params.get('utm_source') || '').trim().toLowerCase();
