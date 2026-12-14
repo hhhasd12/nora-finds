@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 16:12（沪）",
+  "updatedAt": "2026-12-14 18:17（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "spray",
@@ -7,8 +7,8 @@
     "dash",
     "jump",
     "groom",
-    "bissell",
     "pump",
+    "bissell",
     "pan",
     "balm",
     "clean",
@@ -19,15 +19,15 @@
     "scratch",
     "tape",
     "mold",
+    "steam",
     "wood",
     "pet",
-    "steam",
     "foam",
+    "chop",
+    "scan",
     "glass",
     "rust",
     "drain",
-    "scan",
-    "chop",
     "thera",
     "tineco",
     "gb70",
@@ -62,9 +62,9 @@
         "scratch",
         "tape",
         "mold",
+        "steam",
         "wood",
         "pet",
-        "steam",
         "foam",
         "glass",
         "rust",
@@ -108,26 +108,26 @@
       "id": "spray",
       "keyword": "SPRAY",
       "tier": "A_IMPULSE_COOKIE",
-      "d2h": 0,
-      "d6h": 2,
-      "d24h": 613,
-      "views": 26906
+      "d2h": 9,
+      "d6h": 18,
+      "d24h": 188,
+      "views": 26924
     },
     {
       "id": "vac",
       "keyword": "VAC",
       "tier": "S_CASH_COW",
-      "d2h": 10,
-      "d6h": 15,
-      "d24h": 13917,
-      "views": 18673
+      "d2h": 20,
+      "d6h": 52,
+      "d24h": 1300,
+      "views": 18715
     },
     {
       "id": "dash",
       "keyword": "DASH",
       "tier": "S_CASH_COW",
       "d2h": 0,
-      "d6h": 131,
+      "d6h": 0,
       "d24h": 131,
       "views": 131
     },
@@ -150,8 +150,8 @@
       "views": 0
     },
     {
-      "id": "bissell",
-      "keyword": "SPOT",
+      "id": "pump",
+      "keyword": "PUMP",
       "tier": "S_CASH_COW",
       "d2h": 0,
       "d6h": 0,
@@ -159,8 +159,8 @@
       "views": 0
     },
     {
-      "id": "pump",
-      "keyword": "PUMP",
+      "id": "bissell",
+      "keyword": "SPOT",
       "tier": "S_CASH_COW",
       "d2h": 0,
       "d6h": 0,
@@ -171,10 +171,10 @@
       "id": "pan",
       "keyword": "PAN",
       "tier": "A_IMPULSE_COOKIE",
-      "d2h": 0,
+      "d2h": 1,
       "d6h": 2,
-      "d24h": 103,
-      "views": 1599
+      "d24h": 87,
+      "views": 1601
     }
   ]
 }
