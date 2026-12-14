@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-14 11:16（沪）",
+  "updatedAt": "2026-12-14 12:46（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "scratch",
-    "dash",
-    "crack",
-    "vac",
     "glow",
-    "spray",
-    "pan",
     "tape",
-    "jump",
     "light",
     "clean",
-    "stain",
-    "balm",
     "mug",
+    "dash",
+    "crack",
+    "jump",
+    "vac",
+    "pan",
+    "spray",
+    "balm",
+    "stain",
     "mold",
     "wood",
     "thera",
@@ -28,9 +28,7 @@
     "lock"
   ],
   "tags": {
-    "scratch": "Trending #1",
-    "dash": "Just Posted",
-    "vac": "Viral Reel"
+    "scratch": "Trending #1"
   },
   "byAccount": {
     "norasimmons105": {
@@ -40,9 +38,9 @@
         "crack",
         "tape",
         "vac",
-        "spray",
         "pan",
         "light",
+        "spray",
         "clean",
         "balm",
         "mug",
@@ -81,45 +79,45 @@
   "topMomentum": [
     {
       "id": "scratch",
-      "d2h": 168,
-      "d6h": 288,
-      "d24h": 288,
-      "views": 288
-    },
-    {
-      "id": "dash",
-      "d2h": 131,
-      "d6h": 131,
-      "d24h": 131,
-      "views": 131
-    },
-    {
-      "id": "crack",
-      "d2h": 98,
-      "d6h": 666,
-      "d24h": 666,
-      "views": 666
-    },
-    {
-      "id": "vac",
-      "d2h": 5,
-      "d6h": 75,
-      "d24h": 18663,
-      "views": 18663
+      "d2h": 28,
+      "d6h": 305,
+      "d24h": 305,
+      "views": 305
     },
     {
       "id": "glow",
-      "d2h": 3,
+      "d2h": 0,
       "d6h": 10,
       "d24h": 10,
       "views": 10
     },
     {
-      "id": "spray",
-      "d2h": 2,
-      "d6h": 14,
-      "d24h": 2278,
-      "views": 26906
+      "id": "tape",
+      "d2h": 0,
+      "d6h": 1,
+      "d24h": 134,
+      "views": 134
+    },
+    {
+      "id": "light",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 50,
+      "views": 1358
+    },
+    {
+      "id": "clean",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 25,
+      "views": 1408
+    },
+    {
+      "id": "mug",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 18,
+      "views": 345
     }
   ]
 }
