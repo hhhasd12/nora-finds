@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-14 07:44（沪）",
+  "updatedAt": "2026-12-14 09:16（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "crack",
+    "scratch",
     "vac",
+    "glow",
     "spray",
-    "pan",
     "tape",
     "jump",
+    "pan",
     "light",
     "clean",
     "stain",
     "balm",
     "mug",
-    "scratch",
-    "glow",
     "dash",
     "mold",
     "wood",
@@ -29,8 +29,9 @@
   ],
   "tags": {
     "crack": "Trending #1",
+    "scratch": "Just Posted",
     "vac": "Viral Reel",
-    "spray": "Viral Reel"
+    "glow": "Just Posted"
   },
   "byAccount": {
     "norasimmons105": {
@@ -81,45 +82,45 @@
   "topMomentum": [
     {
       "id": "crack",
-      "d2h": 495,
-      "d6h": 495,
-      "d24h": 495,
-      "views": 495
+      "d2h": 214,
+      "d6h": 568,
+      "d24h": 568,
+      "views": 568
+    },
+    {
+      "id": "scratch",
+      "d2h": 120,
+      "d6h": 120,
+      "d24h": 120,
+      "views": 120
     },
     {
       "id": "vac",
-      "d2h": 62,
-      "d6h": 276,
-      "d24h": 18650,
-      "views": 18650
+      "d2h": 21,
+      "d6h": 153,
+      "d24h": 18658,
+      "views": 18658
+    },
+    {
+      "id": "glow",
+      "d2h": 7,
+      "d6h": 7,
+      "d24h": 7,
+      "views": 7
     },
     {
       "id": "spray",
-      "d2h": 12,
-      "d6h": 50,
+      "d2h": 5,
+      "d6h": 35,
       "d24h": 7504,
       "views": 26904
     },
     {
-      "id": "pan",
-      "d2h": 3,
-      "d6h": 25,
-      "d24h": 1597,
-      "views": 1597
-    },
-    {
       "id": "tape",
-      "d2h": 2,
-      "d6h": 134,
+      "d2h": 1,
+      "d6h": 20,
       "d24h": 134,
       "views": 134
-    },
-    {
-      "id": "jump",
-      "d2h": 0,
-      "d6h": 126,
-      "d24h": 126,
-      "views": 126
     }
   ]
 }
