@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 13:16（沪）",
+  "updatedAt": "2026-12-14 13:46（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "scratch",
@@ -39,8 +39,8 @@
         "crack",
         "tape",
         "vac",
-        "spray",
         "pan",
+        "spray",
         "light",
         "clean",
         "balm",
@@ -88,7 +88,7 @@
     {
       "id": "crack",
       "d2h": 0,
-      "d6h": 312,
+      "d6h": 171,
       "d24h": 666,
       "views": 666
     },
@@ -102,8 +102,8 @@
     {
       "id": "vac",
       "d2h": 0,
-      "d6h": 26,
-      "d24h": 18663,
+      "d6h": 13,
+      "d24h": 18629,
       "views": 18663
     },
     {
@@ -116,8 +116,8 @@
     {
       "id": "spray",
       "d2h": 0,
-      "d6h": 7,
-      "d24h": 1512,
+      "d6h": 2,
+      "d24h": 1376,
       "views": 26906
     }
   ]
