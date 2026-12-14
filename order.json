@@ -1,21 +1,20 @@
 {
-  "updatedAt": "2026-12-14 09:16（沪）",
+  "updatedAt": "2026-12-14 09:46（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
-    "crack",
     "scratch",
+    "crack",
     "vac",
     "glow",
+    "jump",
     "spray",
     "tape",
-    "jump",
     "pan",
     "light",
     "clean",
     "stain",
     "balm",
     "mug",
-    "dash",
     "mold",
     "wood",
     "thera",
@@ -23,13 +22,13 @@
     "screen",
     "groom",
     "glass",
+    "dash",
     "cafe",
     "creami",
     "lock"
   ],
   "tags": {
-    "crack": "Trending #1",
-    "scratch": "Just Posted",
+    "scratch": "Trending #1",
     "vac": "Viral Reel",
     "glow": "Just Posted"
   },
@@ -58,8 +57,8 @@
       "heroSku": "jump",
       "skus": [
         "jump",
-        "dash",
-        "screen"
+        "screen",
+        "dash"
       ]
     },
     "ella02548": {
@@ -81,13 +80,6 @@
   },
   "topMomentum": [
     {
-      "id": "crack",
-      "d2h": 214,
-      "d6h": 568,
-      "d24h": 568,
-      "views": 568
-    },
-    {
       "id": "scratch",
       "d2h": 120,
       "d6h": 120,
@@ -95,8 +87,15 @@
       "views": 120
     },
     {
+      "id": "crack",
+      "d2h": 73,
+      "d6h": 568,
+      "d24h": 568,
+      "views": 568
+    },
+    {
       "id": "vac",
-      "d2h": 21,
+      "d2h": 8,
       "d6h": 153,
       "d24h": 18658,
       "views": 18658
@@ -109,18 +108,18 @@
       "views": 7
     },
     {
-      "id": "spray",
-      "d2h": 5,
-      "d6h": 35,
-      "d24h": 7504,
-      "views": 26904
+      "id": "jump",
+      "d2h": 0,
+      "d6h": 122,
+      "d24h": 126,
+      "views": 126
     },
     {
-      "id": "tape",
-      "d2h": 1,
-      "d6h": 20,
-      "d24h": 134,
-      "views": 134
+      "id": "spray",
+      "d2h": 0,
+      "d6h": 35,
+      "d24h": 2564,
+      "views": 26904
     }
   ]
 }
