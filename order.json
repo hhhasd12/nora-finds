@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-14 09:46（沪）",
+  "updatedAt": "2026-12-14 10:46（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "scratch",
+    "dash",
     "crack",
-    "vac",
     "glow",
-    "jump",
+    "vac",
     "spray",
-    "tape",
     "pan",
+    "tape",
+    "jump",
     "light",
     "clean",
     "stain",
@@ -22,15 +23,13 @@
     "screen",
     "groom",
     "glass",
-    "dash",
     "cafe",
     "creami",
     "lock"
   ],
   "tags": {
     "scratch": "Trending #1",
-    "vac": "Viral Reel",
-    "glow": "Just Posted"
+    "dash": "Just Posted"
   },
   "byAccount": {
     "norasimmons105": {
@@ -54,11 +53,11 @@
       ]
     },
     "wyattfox901": {
-      "heroSku": "jump",
+      "heroSku": "dash",
       "skus": [
+        "dash",
         "jump",
-        "screen",
-        "dash"
+        "screen"
       ]
     },
     "ella02548": {
@@ -81,45 +80,45 @@
   "topMomentum": [
     {
       "id": "scratch",
-      "d2h": 120,
-      "d6h": 120,
-      "d24h": 120,
-      "views": 120
+      "d2h": 157,
+      "d6h": 277,
+      "d24h": 277,
+      "views": 277
+    },
+    {
+      "id": "dash",
+      "d2h": 129,
+      "d6h": 129,
+      "d24h": 129,
+      "views": 129
     },
     {
       "id": "crack",
-      "d2h": 73,
-      "d6h": 568,
-      "d24h": 568,
-      "views": 568
-    },
-    {
-      "id": "vac",
-      "d2h": 8,
-      "d6h": 153,
-      "d24h": 18658,
-      "views": 18658
+      "d2h": 87,
+      "d6h": 655,
+      "d24h": 655,
+      "views": 655
     },
     {
       "id": "glow",
-      "d2h": 7,
-      "d6h": 7,
-      "d24h": 7,
-      "views": 7
+      "d2h": 3,
+      "d6h": 10,
+      "d24h": 10,
+      "views": 10
     },
     {
-      "id": "jump",
-      "d2h": 0,
-      "d6h": 122,
-      "d24h": 126,
-      "views": 126
+      "id": "vac",
+      "d2h": 2,
+      "d6h": 72,
+      "d24h": 18660,
+      "views": 18660
     },
     {
       "id": "spray",
-      "d2h": 0,
-      "d6h": 35,
-      "d24h": 2564,
-      "views": 26904
+      "d2h": 2,
+      "d6h": 14,
+      "d24h": 2278,
+      "views": 26906
     }
   ]
 }
