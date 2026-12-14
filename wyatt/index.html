@@ -838,6 +838,7 @@
         igUrl: 'https://www.instagram.com/norasimmons105/',
         avatar: 'thumbs/s_spot.jpg',
         tag: 'norafinds0d8-20',
+        pipelineTrack: 'creative_us',
       },
       wyattfox901: {
         key: 'wyattfox901',
@@ -846,14 +847,16 @@
         igUrl: 'https://www.instagram.com/wyattfox901/',
         avatar: 'thumbs/s_pump.jpg',
         tag: 'wyattauto-20',
+        pipelineTrack: 'creative_us',
       },
-      ella02548: {
-        key: 'ella02548',
-        name: 'Ella · Smart Kitchen & Home',
-        handle: '@ella02548',
-        igUrl: 'https://www.instagram.com/ella02548/',
+      sharon348279: {
+        key: 'sharon348279',
+        name: 'Sharon · Smart Kitchen & Home Picks',
+        handle: '@sharon348279',
+        igUrl: 'https://www.instagram.com/sharon348279/',
         avatar: 'thumbs/b5_creami.jpg',
         tag: 'noahhome08-20',
+        pipelineTrack: 'commerce_us',
       },
       zanekelly90: {
         key: 'zanekelly90',
@@ -862,6 +865,7 @@
         igUrl: 'https://www.instagram.com/zanekelly90/',
         avatar: 'thumbs/b5_groom.jpg',
         tag: 'zanewell-20',
+        pipelineTrack: 'creative_us',
       },
     };
 
@@ -888,7 +892,20 @@
     function normalizeAccountParam(raw) {
       const s = String(raw || '').trim().toLowerCase().replace(/^@/, '').replace(/[^a-z0-9_]/g, '');
       if (s === 'wyatt' || s.startsWith('wyattfox')) return 'wyattfox901';
-      if (s === 'ella' || s.startsWith('ella025') || s === 'claire' || s.startsWith('clairewoods') || s === 'noah' || s.startsWith('noahwilliams')) return 'ella02548';
+      if (
+        s === 'sharon' ||
+        s.startsWith('sharon348') ||
+        s === 'commerce' ||
+        s === 'commerce_us' ||
+        s === 'ella' ||
+        s.startsWith('ella025') ||
+        s === 'claire' ||
+        s.startsWith('clairewoods') ||
+        s === 'noah' ||
+        s.startsWith('noahwilliams')
+      ) {
+        return 'sharon348279';
+      }
       if (s === 'zane' || s.startsWith('zanekelly')) return 'zanekelly90';
       if (s === 'nora' || s.startsWith('norasimmons')) return 'norasimmons105';
       return '';
@@ -913,6 +930,7 @@
       const rawExp = String(qParams.get('exp') || '').trim().toLowerCase();
       const expGroup = EXP_TAGS[rawExp] ? (EXP_TAGS[rawExp] === 'expactrl-20' ? 'a' : 'b') : '';
       const tag = EXP_TAGS[rawExp] || channel.tag || 'norafinds0d8-20';
+      const pipelineTrack = channel.pipelineTrack || (accountKey === 'sharon348279' ? 'commerce_us' : 'creative_us');
       return {
         explicitAcc,
         accountKey,
@@ -921,6 +939,7 @@
         channel,
         expGroup,
         tag,
+        pipelineTrack,
       };
     }
     window.resolveActiveRouting = resolveActiveRouting;
@@ -987,7 +1006,7 @@
     // AUTO_ORDER_START
     const DEFAULT_ORDER = ["spray","vac","dash","jump","groom","bissell","pump","pan","balm","clean","light","stain","crack","mug","scratch","tape","mold","wood","pet","steam","foam","glass","rust","drain","scan","chop","thera","tineco","gb70","creami","lock","glow","screen","opal","cafe","style"];
     const DEFAULT_TAGS = {"spray":"Viral Reel","vac":"Viral Reel","dash":"Top Pick","jump":"Top Pick"};
-    const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"spray","skus":["spray","vac","bissell","pan","balm","clean","light","stain","crack","mug","scratch","tape","mold","wood","pet","steam","foam","glass","rust","drain","tineco"]},"wyattfox901":{"heroSku":"dash","skus":["dash","jump","pump","scan","gb70","screen"]},"ella02548":{"heroSku":"chop","skus":["chop","creami","lock","opal","cafe"]},"zanekelly90":{"heroSku":"groom","skus":["groom","thera","glow","style"]}};
+    const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"spray","skus":["spray","vac","bissell","pan","balm","clean","light","stain","crack","mug","scratch","tape","mold","wood","pet","steam","foam","glass","rust","drain","tineco"]},"wyattfox901":{"heroSku":"dash","skus":["dash","jump","pump","scan","gb70","screen"]},"sharon348279":{"heroSku":"chop","skus":["chop","creami","lock","opal","cafe"]},"zanekelly90":{"heroSku":"groom","skus":["groom","thera","glow","style"]}};
     // AUTO_ORDER_END
 
     const PRODUCTS = [
@@ -1534,10 +1553,10 @@
         }
       },
 
-      // --- @ella02548 (5 SKUs) ---
+      // --- @sharon348279 (commerce_us isolated channel · 5 SKUs · tag: noahhome08-20) ---
       {
         id: 'chop',
-        owner: 'ella02548',
+        owner: 'sharon348279',
         tier: 'A_IMPULSE_COOKIE',
         keyword: 'CHOP',
         keywordAliases: ['chop', 'chopper', 'dicer', 'fullstar', 'veggie'],
@@ -1562,7 +1581,7 @@
       },
       {
         id: 'creami',
-        owner: 'ella02548',
+        owner: 'sharon348279',
         tier: 'B_NICHE_ANCHOR',
         keyword: 'PINT',
         keywordAliases: ['pint', 'scoop', 'creami', 'cream', 'creamy', 'nc301'],
@@ -1589,7 +1608,7 @@
       },
       {
         id: 'lock',
-        owner: 'ella02548',
+        owner: 'sharon348279',
         tier: 'B_NICHE_ANCHOR',
         keyword: 'LOCK',
         keywordAliases: ['lock', 'smartlock', 'e330', 'deadbolt'],
@@ -1614,7 +1633,7 @@
       },
       {
         id: 'opal',
-        owner: 'ella02548',
+        owner: 'sharon348279',
         tier: 'RETIRED_COLD_SCROLL',
         keyword: 'ICE',
         keywordAliases: ['ice', 'opal', 'nugget', 'icemaker'],
@@ -1631,7 +1650,7 @@
       },
       {
         id: 'cafe',
-        owner: 'ella02548',
+        owner: 'sharon348279',
         tier: 'RETIRED_COLD_SCROLL',
         keyword: 'CAFE',
         keywordAliases: ['cafe', 'espresso', 'breville', 'bes870'],
@@ -2183,6 +2202,7 @@
     }
     const trafficSource = resolveTrafficSource();
     const trafficAccount = activeAccountKey;
+    const trafficTrack = routing.pipelineTrack || 'creative_us';
     const cleanTagKey = ACTIVE_TAG.replace(/[^a-z0-9]/gi, '').toLowerCase();
 
     function isLikelyBot() {
@@ -2222,6 +2242,7 @@
       hitMetricSync('tool_use_' + sku);
       hitMetricSync('tool_use_total');
       hitMetricSync('tool_acc_' + trafficAccount);
+      hitMetricSync('tool_track_' + trafficTrack);
     }
 
     function handleInteractiveControls(e) {
@@ -2290,6 +2311,7 @@
         hitMetricSync('clicks_' + dayKey);
         hitMetricSync('clicks_src_' + trafficSource);
         hitMetricSync('clicks_acc_' + trafficAccount);
+        hitMetricSync('clicks_track_' + trafficTrack);
         hitMetricSync('clicks_tag_' + cleanTagKey);
         if (expGroup) hitMetricSync('clicks_exp_' + expGroup);
         if (countryResolved) {
@@ -2389,6 +2411,7 @@
       hitMetricSync('pv_' + dayKey);
       hitMetricSync('pv_src_' + trafficSource);
       hitMetricSync('pv_acc_' + trafficAccount);
+      hitMetricSync('pv_track_' + trafficTrack);
       hitMetricSync('pv_tag_' + cleanTagKey);
       if (expGroup) hitMetricSync('pv_exp_' + expGroup);
       const cc = await Promise.race([

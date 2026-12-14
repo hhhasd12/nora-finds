@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 15:22（沪）",
+  "updatedAt": "2026-12-14 16:12（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "spray",
@@ -83,7 +83,7 @@
         "screen"
       ]
     },
-    "ella02548": {
+    "sharon348279": {
       "heroSku": "chop",
       "skus": [
         "chop",
@@ -110,7 +110,7 @@
       "tier": "A_IMPULSE_COOKIE",
       "d2h": 0,
       "d6h": 2,
-      "d24h": 845,
+      "d24h": 613,
       "views": 26906
     },
     {
@@ -119,7 +119,7 @@
       "tier": "S_CASH_COW",
       "d2h": 10,
       "d6h": 15,
-      "d24h": 16971,
+      "d24h": 13917,
       "views": 18673
     },
     {
@@ -173,7 +173,7 @@
       "tier": "A_IMPULSE_COOKIE",
       "d2h": 0,
       "d6h": 2,
-      "d24h": 117,
+      "d24h": 103,
       "views": 1599
     }
   ]
