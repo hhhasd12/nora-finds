@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 14:47（沪）",
+  "updatedAt": "2026-12-14 15:17（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "crack",
@@ -20,12 +20,12 @@
     "groom",
     "wood",
     "pet",
-    "thera",
     "screen",
     "glass",
     "cafe",
     "creami",
-    "lock"
+    "lock",
+    "thera"
   ],
   "tags": {
     "crack": "Trending #1",
@@ -89,7 +89,7 @@
       "id": "vac",
       "d2h": 10,
       "d6h": 15,
-      "d24h": 17924,
+      "d24h": 16971,
       "views": 18673
     },
     {
@@ -117,7 +117,7 @@
       "id": "spray",
       "d2h": 0,
       "d6h": 2,
-      "d24h": 1105,
+      "d24h": 845,
       "views": 26906
     }
   ]
