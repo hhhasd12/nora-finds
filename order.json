@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14 14:16（沪）",
+  "updatedAt": "2026-12-14 14:47（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
-    "scratch",
     "crack",
-    "dash",
     "vac",
+    "scratch",
+    "dash",
     "glow",
     "spray",
     "pan",
@@ -28,7 +28,7 @@
     "lock"
   ],
   "tags": {
-    "scratch": "Trending #1",
+    "crack": "Trending #1",
     "vac": "Viral Reel"
   },
   "byAccount": {
@@ -79,18 +79,25 @@
   },
   "topMomentum": [
     {
-      "id": "scratch",
-      "d2h": 17,
-      "d6h": 305,
-      "d24h": 305,
-      "views": 305
+      "id": "crack",
+      "d2h": 21,
+      "d6h": 119,
+      "d24h": 687,
+      "views": 687
     },
     {
-      "id": "crack",
+      "id": "vac",
+      "d2h": 10,
+      "d6h": 15,
+      "d24h": 17924,
+      "views": 18673
+    },
+    {
+      "id": "scratch",
       "d2h": 0,
-      "d6h": 171,
-      "d24h": 666,
-      "views": 666
+      "d6h": 185,
+      "d24h": 305,
+      "views": 305
     },
     {
       "id": "dash",
@@ -100,16 +107,9 @@
       "views": 131
     },
     {
-      "id": "vac",
-      "d2h": 0,
-      "d6h": 13,
-      "d24h": 18209,
-      "views": 18663
-    },
-    {
       "id": "glow",
       "d2h": 0,
-      "d6h": 10,
+      "d6h": 3,
       "d24h": 10,
       "views": 10
     },
@@ -117,7 +117,7 @@
       "id": "spray",
       "d2h": 0,
       "d6h": 2,
-      "d24h": 1175,
+      "d24h": 1105,
       "views": 26906
     }
   ]
