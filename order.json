@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 18:17（沪）",
+  "updatedAt": "2026-12-14 19:13（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "spray",
@@ -12,11 +12,11 @@
     "pan",
     "balm",
     "clean",
+    "crack",
     "light",
     "stain",
-    "crack",
-    "mug",
     "scratch",
+    "mug",
     "tape",
     "mold",
     "steam",
@@ -47,19 +47,19 @@
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "spray",
+      "heroSku": "scratch",
       "skus": [
+        "scratch",
         "spray",
         "vac",
         "bissell",
         "pan",
         "balm",
         "clean",
+        "crack",
         "light",
         "stain",
-        "crack",
         "mug",
-        "scratch",
         "tape",
         "mold",
         "steam",
@@ -108,19 +108,19 @@
       "id": "spray",
       "keyword": "SPRAY",
       "tier": "A_IMPULSE_COOKIE",
-      "d2h": 9,
-      "d6h": 18,
-      "d24h": 188,
-      "views": 26924
+      "d2h": 12,
+      "d6h": 30,
+      "d24h": 180,
+      "views": 26936
     },
     {
       "id": "vac",
       "keyword": "VAC",
       "tier": "S_CASH_COW",
-      "d2h": 20,
-      "d6h": 52,
-      "d24h": 1300,
-      "views": 18715
+      "d2h": 93,
+      "d6h": 145,
+      "d24h": 1114,
+      "views": 18808
     },
     {
       "id": "dash",
@@ -171,10 +171,10 @@
       "id": "pan",
       "keyword": "PAN",
       "tier": "A_IMPULSE_COOKIE",
-      "d2h": 1,
-      "d6h": 2,
-      "d24h": 87,
-      "views": 1601
+      "d2h": 2,
+      "d6h": 4,
+      "d24h": 80,
+      "views": 1603
     }
   ]
 }
