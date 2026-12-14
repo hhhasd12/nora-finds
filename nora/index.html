@@ -2,25 +2,2423 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nora Simmons · Home &amp; Car Fixes | Nora Finds</title>
-  <meta name="robots" content="noindex" />
-  <link rel="canonical" href="https://nora.mzygzyg.com/?acc=norasimmons105" />
-  <script>
-    (function () {
-      var incoming = new URLSearchParams(window.location.search);
-      var out = new URLSearchParams();
-      out.set('acc', incoming.get('acc') || 'norasimmons105');
-      out.set('src', incoming.get('src') || incoming.get('utm_source') || 'bio');
-      incoming.forEach(function (v, k) {
-        if (k !== 'acc' && k !== 'src') out.append(k, v);
-      });
-      window.location.replace('/?' + out.toString() + (window.location.hash || ''));
-    })();
-  </script>
-  <meta http-equiv="refresh" content="0; url=/?acc=norasimmons105&amp;src=bio" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Nora Simmons · Home & Auto Picks | Nora Finds</title>
+  <meta name="description" content="Exact Amazon picks, quick fitment checks, and practical buying guides featured on our Instagram Reels channels." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F6F7F9;
+      --surface: #FFFFFF;
+      --surface-subtle: #F2F4F8;
+      --border: #E2E5EC;
+      --border-strong: #CBD0DC;
+      --ink: #13161E;
+      --ink-muted: #555D6E;
+      --ink-soft: #7A8294;
+      --amazon-gold: #F5A51C;
+      --amazon-gold-hover: #E6950A;
+      --hot-bg: #BE123C;
+      --hot-soft-bg: #FFF1F3;
+      --hot-soft-ink: #9F1239;
+      --hot-soft-border: #FECDD3;
+      --prime-bg: #EFF6FF;
+      --prime-ink: #1D4ED8;
+      --prime-border: #BFDBFE;
+      --ok-bg: #ECFDF5;
+      --ok-ink: #065F46;
+      --ok-border: #A7F3D0;
+      --tip-bg: #F8FAFC;
+      --tip-ink: #334155;
+      --tip-border: #CBD5E1;
+      --focus-ring: #13161E;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.38;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 40px;
+    }
+
+    .shell {
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 8px 10px 0;
+    }
+
+    .profile-head {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 5px;
+    }
+
+    .avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #13161E;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 13px;
+      flex-shrink: 0;
+      overflow: hidden;
+      border: 1.5px solid var(--surface);
+      box-shadow: 0 1px 2px rgba(19, 22, 30, 0.12);
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-meta {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .profile-title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .profile-meta h1 {
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .profile-handle {
+      font-size: 12px;
+      color: var(--ink-muted);
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .profile-handle:hover {
+      text-decoration: underline;
+    }
+
+    .disclosure-bar {
+      font-size: 10.5px;
+      line-height: 1.25;
+      color: var(--ink-muted);
+      background: #ECEEF3;
+      border-radius: 6px;
+      padding: 4px 8px;
+      margin-bottom: 6px;
+    }
+
+    .region-bar {
+      display: none;
+      font-size: 11px;
+      color: #1E3A5F;
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      border-radius: 6px;
+      padding: 4px 8px;
+      margin-bottom: 6px;
+    }
+
+    .search-wrap {
+      position: relative;
+      margin-bottom: 7px;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 36px;
+      padding: 0 32px 0 34px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 16px;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .search-input::placeholder {
+      color: var(--ink-soft);
+      font-size: 13.5px;
+    }
+
+    .search-input:focus {
+      border-color: var(--focus-ring);
+      box-shadow: 0 0 0 1px var(--focus-ring);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 15px;
+      height: 15px;
+      color: var(--ink-soft);
+      pointer-events: none;
+    }
+
+    .clear-btn {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: #ECEEF3;
+      color: var(--ink-muted);
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      font-size: 13px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Full-width Featured Hero Conversion Card (CTA Bottom <= 360px on 390x640!) */
+    .featured-card {
+      background: var(--surface);
+      border: 1.5px solid var(--ink);
+      border-radius: 13px;
+      padding: 10px;
+      margin-bottom: 10px;
+      box-shadow: 0 3px 10px rgba(19, 22, 30, 0.06);
+    }
+
+    .featured-top {
+      display: grid;
+      grid-template-columns: 78px 1fr;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .thumb-box {
+      position: relative;
+      width: 78px;
+      height: 88px;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #E6E8EE;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .thumb-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .pill-row {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+      margin-bottom: 3px;
+    }
+
+    .kw-pill {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #EFF1F5;
+      color: var(--ink);
+    }
+
+    .kw-pill.hot {
+      background: var(--hot-soft-bg);
+      color: var(--hot-soft-ink);
+      border: 1px solid var(--hot-soft-border);
+    }
+
+    .live-pill {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--prime-bg);
+      color: var(--prime-ink);
+      border: 1px solid var(--prime-border);
+    }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.24;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin-bottom: 2px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-desc {
+      font-size: 11.5px;
+      line-height: 1.28;
+      color: var(--ink-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .cta-group {
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .btn-amazon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 36px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      background: var(--amazon-gold);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 1px 2px rgba(19, 22, 30, 0.08);
+    }
+
+    .btn-amazon:hover {
+      background: var(--amazon-gold-hover);
+    }
+
+    .featured-card .btn-amazon {
+      min-height: 43px;
+      padding: 9px 12px;
+      font-size: 13.5px;
+      border-radius: 9px;
+    }
+
+    .alt-link {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-align: center;
+    }
+
+    /* Optional Collapsed Accordion Below Hero Buy Button */
+    .specs-accordion {
+      margin-top: 8px;
+      border-top: 1px solid var(--border);
+      padding-top: 7px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .specs-accordion summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 11.5px;
+      color: var(--ink);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+
+    .specs-accordion summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .specs-accordion summary::after {
+      content: 'Show +';
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    .specs-accordion[open] summary::after {
+      content: 'Hide −';
+    }
+
+    .featured-notes {
+      margin: 7px 0 0;
+      padding: 8px 9px;
+      background: var(--surface-subtle);
+      border-radius: 8px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      line-height: 1.38;
+    }
+
+    .featured-notes strong {
+      color: var(--ink);
+    }
+
+    /* Positive Selection & Prep Micro-Tools */
+    .decision-box {
+      margin-top: 8px;
+      padding: 9px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: #FAFBFD;
+    }
+
+    .decision-head {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .decision-tag {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: #ECEEF3;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    .opt-btns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      margin-bottom: 7px;
+    }
+
+    .opt-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 6px 7px;
+      border-radius: 7px;
+      cursor: pointer;
+      text-align: left;
+      line-height: 1.28;
+    }
+
+    .opt-btn.active {
+      border-color: var(--ink);
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .verdict-box {
+      padding: 7px 8px;
+      border-radius: 7px;
+      font-size: 11.5px;
+      line-height: 1.38;
+    }
+
+    .verdict-box.ok {
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+      border: 1px solid var(--ok-border);
+    }
+
+    .verdict-box.tip {
+      background: var(--tip-bg);
+      color: var(--tip-ink);
+      border: 1px solid var(--tip-border);
+    }
+
+    .verdict-alt-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 6px;
+      width: 100%;
+      padding: 6px 9px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .calc-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 6px 9px;
+      margin-bottom: 7px;
+    }
+
+    .calc-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .step-btn {
+      width: 25px;
+      height: 25px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .step-val {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+      min-width: 22px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .calc-result {
+      padding: 7px 8px;
+      border-radius: 7px;
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      color: var(--ok-ink);
+      font-size: 11.5px;
+      line-height: 1.38;
+    }
+
+    .chips {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 3px;
+      margin: 4px 0 9px;
+      scrollbar-width: none;
+    }
+
+    .chips::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .chip.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .section-note {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin: 6px 0 8px;
+      padding: 0 2px;
+    }
+
+    /* 2-Column Shop Grid */
+    .shop-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+    }
+
+    .grid-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 1px 2px rgba(19, 22, 30, 0.04);
+    }
+
+    .grid-card.rank-top {
+      border-color: #13161E;
+      box-shadow: 0 2px 8px rgba(19, 22, 30, 0.07);
+    }
+
+    .grid-thumb {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 4.2;
+      background: #E6E8EE;
+      overflow: hidden;
+    }
+
+    .grid-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-tag {
+      position: absolute;
+      left: 6px;
+      top: 6px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      padding: 2.5px 6.5px;
+      border-radius: 5px;
+      background: rgba(19, 22, 30, 0.84);
+      color: #FFFFFF;
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+    }
+
+    .thumb-tag.hot {
+      background: var(--hot-bg);
+    }
+
+    .grid-body {
+      padding: 8px 8px 9px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 6px;
+    }
+
+    .grid-live-badge {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--prime-ink);
+    }
+
+    .grid-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      line-height: 1.28;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .guide-details {
+      margin-top: 1px;
+      border-top: 1px solid var(--border);
+      padding-top: 5px;
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .guide-details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--ink);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .guide-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .guide-details summary::after {
+      content: '+';
+      font-size: 12.5px;
+      color: var(--ink-soft);
+    }
+
+    .guide-details[open] summary::after {
+      content: '−';
+    }
+
+    .guide-notes {
+      margin-top: 5px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      line-height: 1.4;
+    }
+
+    .guide-notes strong {
+      color: var(--ink);
+    }
+
+    .grid-cta {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .more-bar {
+      margin-top: 12px;
+      text-align: center;
+    }
+
+    .empty-state {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 14px;
+      text-align: center;
+    }
+
+    .empty-state p {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 11px;
+    }
+
+    .reset-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 22px;
+      padding-top: 13px;
+      border-top: 1px solid var(--border);
+      font-size: 11px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+
+    footer p + p {
+      margin-top: 4px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 13px;
+      flex-wrap: wrap;
+      margin-top: 7px;
+    }
+
+    .footer-links a {
+      color: var(--ink-muted);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+  </style>
 </head>
 <body>
-  <p><a href="/?acc=norasimmons105&amp;src=bio">Continue to Nora Simmons · Home &amp; Car Fixes →</a></p>
+  <main class="shell">
+    <header>
+      <div class="profile-head">
+        <div class="avatar">
+          <img id="channelAvatar" src="../thumbs/s_spot.jpg" alt="Channel avatar" />
+        </div>
+        <div class="profile-meta">
+          <div class="profile-title-row">
+            <h1 id="channelName">Nora Simmons · Home &amp; Auto Picks</h1>
+            <a id="channelHandle" class="profile-handle" href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">@norasimmons105</a>
+          </div>
+        </div>
+      </div>
+      <p class="disclosure-bar">As an Amazon Associate I earn from qualifying purchases.</p>
+      <p id="regionBar" class="region-bar"></p>
+    </header>
+
+    <section aria-label="Search products">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="kwInput" class="search-input" type="search" placeholder="Enter Reel code (SPOT, PUMP, PINT, VAC, RELIEF...)" autocomplete="off" />
+        <button id="clearBtn" class="clear-btn" type="button" aria-label="Clear search">&times;</button>
+      </div>
+    </section>
+
+    <section id="heroContainer" aria-label="Featured Amazon product"></section>
+
+    <div class="chips" id="chipBar"></div>
+
+    <div class="section-note" id="sectionNote">
+      <span id="sectionLeft">More Reels picks</span>
+      <span>Live pricing on Amazon</span>
+    </div>
+
+    <section id="gridContainer" aria-label="More recommended Amazon products"></section>
+
+    <div id="emptyState" class="empty-state">
+      <p>No guide matched that code. Try SPOT, PUMP, PINT, RELIEF, GROOM, JUMP, VAC, or SPRAY.</p>
+      <button id="resetSearch" class="reset-btn" type="button">Show all product guides</button>
+    </div>
+
+    <footer>
+      <p>As an Amazon Associate I earn from qualifying purchases. Live pricing, Prime eligibility, and stock are shown directly on Amazon.com.</p>
+      <p>&copy; 2026 Nora Finds Network · Practical Home, Kitchen &amp; Auto Guides</p>
+      <nav class="footer-links" aria-label="Site policies">
+        <a id="aboutLink" href="/about.html">About &amp; How We Research</a>
+        <a id="privacyLink" href="/privacy.html">Privacy Policy &amp; Disclosure</a>
+        <a id="footerIgLink" href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">Instagram @norasimmons105</a>
+      </nav>
+    </footer>
+  </main>
+
+  <script>
+    window.__NF_ASSET_PREFIX = '../';
+    const CHANNEL_PROFILES = {
+      norasimmons105: {
+        key: 'norasimmons105',
+        name: 'Nora Simmons · Home & Auto Picks',
+        handle: '@norasimmons105',
+        igUrl: 'https://www.instagram.com/norasimmons105/',
+        avatar: 'thumbs/s_spot.jpg',
+        tag: 'norafinds0d8-20',
+      },
+      wyattfox901: {
+        key: 'wyattfox901',
+        name: 'Wyatt Fox · Roadside & Auto Tech',
+        handle: '@wyattfox901',
+        igUrl: 'https://www.instagram.com/wyattfox901/',
+        avatar: 'thumbs/s_pump.jpg',
+        tag: 'wyattauto-20',
+      },
+      ella02548: {
+        key: 'ella02548',
+        name: 'Ella · Smart Kitchen & Home',
+        handle: '@ella02548',
+        igUrl: 'https://www.instagram.com/ella02548/',
+        avatar: 'thumbs/b5_creami.jpg',
+        tag: 'noahhome08-20',
+      },
+      zanekelly90: {
+        key: 'zanekelly90',
+        name: 'Zane Kelly · Pet & Recovery Gear',
+        handle: '@zanekelly90',
+        igUrl: 'https://www.instagram.com/zanekelly90/',
+        avatar: 'thumbs/b5_groom.jpg',
+        tag: 'zanewell-20',
+      },
+    };
+
+    const EXP_TAGS = {
+      a: 'expactrl-20',
+      ctrl: 'expactrl-20',
+      expa: 'expactrl-20',
+      b: 'expbreas-20',
+      reason: 'expbreas-20',
+      expb: 'expbreas-20',
+    };
+
+    const REGIONAL_STORES = {
+      CA: { label: 'Amazon.ca', host: 'www.amazon.ca', tag: '' },
+      GB: { label: 'Amazon.co.uk', host: 'www.amazon.co.uk', tag: '' },
+      AU: { label: 'Amazon.com.au', host: 'www.amazon.com.au', tag: '' },
+      DE: { label: 'Amazon.de', host: 'www.amazon.de', tag: '' },
+      FR: { label: 'Amazon.fr', host: 'www.amazon.fr', tag: '' },
+      IT: { label: 'Amazon.it', host: 'www.amazon.it', tag: '' },
+      ES: { label: 'Amazon.es', host: 'www.amazon.es', tag: '' },
+      JP: { label: 'Amazon.co.jp', host: 'www.amazon.co.jp', tag: '' },
+    };
+
+    function normalizeAccountParam(raw) {
+      const s = String(raw || '').trim().toLowerCase().replace(/^@/, '').replace(/[^a-z0-9_]/g, '');
+      if (s === 'wyatt' || s.startsWith('wyattfox')) return 'wyattfox901';
+      if (s === 'ella' || s.startsWith('ella025') || s === 'claire' || s.startsWith('clairewoods') || s === 'noah' || s.startsWith('noahwilliams')) return 'ella02548';
+      if (s === 'zane' || s.startsWith('zanekelly')) return 'zanekelly90';
+      if (s === 'nora' || s.startsWith('norasimmons')) return 'norasimmons105';
+      return '';
+    }
+
+    function detectPathnameChannel(pathname) {
+      const segs = String(pathname || '').split('/').filter(Boolean);
+      for (let i = segs.length - 1; i >= 0; i--) {
+        if (segs[i].endsWith('.html')) continue;
+        const hit = normalizeAccountParam(segs[i]);
+        if (hit) return { channel: hit, isSubdir: true };
+      }
+      return { channel: '', isSubdir: false };
+    }
+
+    function resolveActiveRouting(searchStr, pathname) {
+      const qParams = new URLSearchParams(searchStr || '');
+      const pathInfo = detectPathnameChannel(pathname);
+      const explicitAcc = normalizeAccountParam(qParams.get('acc') || qParams.get('channel')) || pathInfo.channel;
+      const accountKey = explicitAcc || 'norasimmons105';
+      const channel = CHANNEL_PROFILES[accountKey] || CHANNEL_PROFILES.norasimmons105;
+      const rawExp = String(qParams.get('exp') || '').trim().toLowerCase();
+      const expGroup = EXP_TAGS[rawExp] ? (EXP_TAGS[rawExp] === 'expactrl-20' ? 'a' : 'b') : '';
+      const tag = EXP_TAGS[rawExp] || channel.tag || 'norafinds0d8-20';
+      return {
+        explicitAcc,
+        accountKey,
+        isChannelLanding: Boolean(explicitAcc),
+        isSubdir: pathInfo.isSubdir,
+        channel,
+        expGroup,
+        tag,
+      };
+    }
+    window.resolveActiveRouting = resolveActiveRouting;
+
+    function detectPlatformFromUA(ua, maxTouchPoints) {
+      const s = String(ua || '');
+      if (/\bAndroid\b/i.test(s)) return 'android';
+      if (/\b(?:iPhone|iPad|iPod)\b/i.test(s)) return 'ios';
+      if (/\bMacintosh\b/i.test(s) && Number(maxTouchPoints || 0) > 1) return 'ios';
+      return 'desktop';
+    }
+
+    function buildAmazonJumpTargets(asin, tag, ua, maxTouchPoints) {
+      const cleanAsin = String(asin || '').trim();
+      const cleanTag = String(tag || 'norafinds0d8-20').trim();
+      const webUrl = `https://www.amazon.com/dp/${cleanAsin}?tag=${encodeURIComponent(cleanTag)}&linkCode=ll1`;
+      const platform = detectPlatformFromUA(ua, maxTouchPoints);
+      if (platform === 'android') {
+        const intentUri =
+          `intent://www.amazon.com/dp/${cleanAsin}?tag=${encodeURIComponent(cleanTag)}&linkCode=ll1` +
+          `#Intent;scheme=com.amazon.mobile.shopping.web;package=com.amazon.mShop.android.shopping;` +
+          `S.browser_fallback_url=${encodeURIComponent(webUrl)};end`;
+        return { platform, primaryUri: intentUri, fallbackUri: webUrl, webUrl };
+      }
+      if (platform === 'ios') {
+        const iosSchemeUri = `com.amazon.mobile.shopping.web://www.amazon.com/dp/${cleanAsin}?tag=${encodeURIComponent(cleanTag)}&linkCode=ll1`;
+        return { platform, primaryUri: iosSchemeUri, fallbackUri: webUrl, webUrl };
+      }
+      return { platform: 'desktop', primaryUri: webUrl, fallbackUri: webUrl, webUrl };
+    }
+    window.buildAmazonJumpTargets = buildAmazonJumpTargets;
+
+    const params = new URLSearchParams(window.location.search);
+    const routing = resolveActiveRouting(window.location.search, window.location.pathname);
+    const ASSET_PREFIX = window.__NF_ASSET_PREFIX || (routing.isSubdir ? '../' : '');
+    const activeAccountKey = routing.accountKey;
+    const isChannelLanding = routing.isChannelLanding;
+    const activeChannel = routing.channel;
+    const expGroup = routing.expGroup;
+    const ACTIVE_TAG = routing.tag;
+    const clientPlatform = detectPlatformFromUA(navigator.userAgent, navigator.maxTouchPoints);
+    const isMobileClient = clientPlatform === 'ios' || clientPlatform === 'android';
+
+    function assetUrl(rel) {
+      if (!rel || /^https?:\/\//i.test(rel) || rel.startsWith('/') || rel.startsWith('../')) return rel;
+      return ASSET_PREFIX + rel;
+    }
+
+    // Apply channel header branding immediately
+    document.getElementById('channelAvatar').src = assetUrl(activeChannel.avatar);
+    document.getElementById('channelName').textContent = activeChannel.name;
+    const chHandleEl = document.getElementById('channelHandle');
+    chHandleEl.textContent = activeChannel.handle;
+    chHandleEl.href = activeChannel.igUrl;
+    const footerIg = document.getElementById('footerIgLink');
+    footerIg.textContent = 'Instagram ' + activeChannel.handle;
+    footerIg.href = activeChannel.igUrl;
+    if (ASSET_PREFIX) {
+      document.getElementById('aboutLink').href = ASSET_PREFIX + 'about.html';
+      document.getElementById('privacyLink').href = ASSET_PREFIX + 'privacy.html';
+    }
+
+    let visitorCountry = 'US';
+    // AUTO_ORDER_START
+    const DEFAULT_ORDER = ["spray","vac","dash","jump","groom","bissell","pump","pan","balm","clean","light","stain","crack","mug","scratch","tape","mold","wood","pet","steam","foam","glass","rust","drain","scan","chop","thera","tineco","gb70","creami","lock","glow","screen","opal","cafe","style"];
+    const DEFAULT_TAGS = {"spray":"Viral Reel","vac":"Viral Reel","dash":"Top Pick","jump":"Top Pick"};
+    const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"spray","skus":["spray","vac","bissell","pan","balm","clean","light","stain","crack","mug","scratch","tape","mold","wood","pet","steam","foam","glass","rust","drain","tineco"]},"wyattfox901":{"heroSku":"dash","skus":["dash","jump","pump","scan","gb70","screen"]},"ella02548":{"heroSku":"chop","skus":["chop","creami","lock","opal","cafe"]},"zanekelly90":{"heroSku":"groom","skus":["groom","thera","glow","style"]}};
+    // AUTO_ORDER_END
+
+    const PRODUCTS = [
+      // --- @norasimmons105 (21 SKUs) ---
+      {
+        id: 'bissell',
+        owner: 'norasimmons105',
+        tier: 'S_CASH_COW',
+        keyword: 'SPOT',
+        keywordAliases: ['spot', 'bissell', 'extractor', 'littlegreen'],
+        aliases: ['spot', 'bissell', 'little green', 'carpet', 'upholstery', 'couch', 'extractor', 'spill', 'coffee'],
+        title: 'BISSELL Little Green Portable Carpet & Upholstery Deep Extractor',
+        desc: 'Sprays cleaning solution and vacuums deep coffee, wine, and pet messes out of couches and cloth car seats into a separate dirty tank.',
+        bestFor: 'Soaked liquid spills, muddy paw prints, cloth car seats, stairs, and area rugs.',
+        howToUse: 'Fill clean tank with warm tap water + formula, spray stained fabric, and pull suction nozzle slowly to extract dark water.',
+        buyingNote: 'Check fabric care tag for W or WS (water-safe upholstery) and allow 2–3 hours to air-dry after deep extraction.',
+        thumb: 'thumbs/s_spot.jpg',
+        asin: 'B0016HF5GK',
+        searchQuery: 'portable+carpet+and+upholstery+deep+spot+cleaner+extractor',
+        altLabel: 'Compare portable carpet & sofa extractors on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Upholstery Care-Tag Match Check',
+          options: [
+            { label: 'Cloth car seats, rugs & W/WS sofas', ok: true, verdict: 'Great fit: Dual 48-oz tanks flush and extract deep liquid stains out of water-safe upholstery fibers.' },
+            { label: 'Pre-protecting a brand-new dry sofa', ok: true, verdict: 'Tip: Once clean and dry, you can also mist a hydrophobic fabric shield so future spills bead up on top:', altAsin: 'B085JZ2SNS', altTitle: 'Also view Fabric Water Shield Spray →', altSku: 'spray' }
+          ]
+        }
+      },
+      {
+        id: 'vac',
+        owner: 'norasimmons105',
+        tier: 'S_CASH_COW',
+        keyword: 'VAC',
+        keywordAliases: ['vac', 'vacuum', 'carvac', 'v8'],
+        aliases: ['vac', 'vacuum', 'cereal', 'crumbs', 'interior', 'fanttik', 'duster', 'crevice'],
+        title: 'Fanttik Slim V8 APEX 19,000Pa Cordless Mini Car Vacuum',
+        desc: 'Glovebox-sized brushless cordless car vacuum & air duster with a 14mm flat crevice tip for tight seat rails and cup holders.',
+        bestFor: 'Dry cereal, sand, seat-track crumbs, child car seats, cup holders, and desk keyboards.',
+        howToUse: 'Snap on the crevice + slide-brush tip, pull snacks out on High mode, and click open the dust cup to empty.',
+        buyingNote: 'Designed for fast dry crumb & crevice cleanups; pair with a wet spot extractor for soaked liquid stains.',
+        thumb: 'thumbs/08_car_vac.jpg',
+        asin: 'B0CQYTNNW7',
+        searchQuery: '19000Pa+cordless+mini+car+vacuum+crevice+air+duster',
+        altLabel: 'Browse compact cordless car vacuums on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Car Cleanup Match Check',
+          options: [
+            { label: 'Seat-rail crumbs, dry snacks & vents', ok: true, verdict: 'Exact match: 14mm slim nozzle reaches between console and seat tracks where bulky car-wash hoses cannot fit.' },
+            { label: 'Soaked coffee or wet upholstery stains', ok: true, verdict: 'Pairing tip: Use this cordless vac for dry crumbs first, or use a wet upholstery extractor for soaked liquid stains:', altAsin: 'B0016HF5GK', altTitle: 'View Portable Wet Upholstery Extractor →', altSku: 'bissell' }
+          ]
+        }
+      },
+      {
+        id: 'steam',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'STEAM',
+        keywordAliases: ['steam', 'steamer', 'steamshot'],
+        aliases: ['steam', 'steamer', 'grout', 'tile', 'grease', 'sanitizer', 'pressurized', 'stovetop'],
+        title: 'Pressurized Handheld Multi-Surface High-Heat Steam Cleaner (12-Tool Kit)',
+        desc: '1050W pressurized handheld steamer blasts 230°F tap-water steam to melt baked kitchen grease, sticky grime, and dark shower grout.',
+        bestFor: 'Tile grout lines, stovetop hinges, oven racks, shower tracks, window seals, and car cup holders without harsh fumes.',
+        howToUse: 'Fill with up to 280ml tap water, heat 3–5 minutes, aim precision jet or round nylon brush, and wipe melted grime with microfiber.',
+        buyingNote: 'Uses plain water only; let steam pressure release before opening the safety cap to refill.',
+        thumb: 'thumbs/a_steam.jpg',
+        asin: 'B098HZDKXW',
+        searchQuery: 'pressurized+handheld+steam+cleaner+for+grout+tile+kitchen',
+        altLabel: 'See all handheld pressurized steam cleaners on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Nozzle & Surface Guide (12 Attachments Included)',
+          options: [
+            { label: 'Shower tile grout & sliding door tracks', ok: true, verdict: 'Use the bent precision jet + round nylon brush to blast soap scum and grime out of narrow corners.' },
+            { label: 'Stovetop grease, sinks & car consoles', ok: true, verdict: 'Attach the flexible extension hose + microfiber sleeve or scraper nozzle for chemical-free degreasing.' }
+          ]
+        }
+      },
+      {
+        id: 'tineco',
+        owner: 'norasimmons105',
+        tier: 'B_NICHE_ANCHOR',
+        keyword: 'FLOOR',
+        keywordAliases: ['floor', 'tineco', 'wetdry', 'mop'],
+        aliases: ['floor', 'tineco', 'wet dry', 'mop', 'washer', 'hardwood', 'tile', 'cereal', 'milk'],
+        title: 'Tineco Floor ONE S5 Cordless Wet-Dry Hard Floor Vacuum & Washer',
+        desc: 'Vacuums and fresh-water washes wet milk, cereal, pet prints, and kitchen spills off sealed hard floors in one cordless pass.',
+        bestFor: 'Homes with sealed hardwood, tile, laminate, or luxury vinyl floors wanting zero bucket wringing.',
+        howToUse: 'Glide across wet + dry messes in Auto mode, then place on dock and tap Self-Clean to flush the roller.',
+        buyingNote: 'Built specifically for sealed hard floors (keep separate from plush carpets) and rinse dirty recovery tank after food spills.',
+        thumb: 'thumbs/b_floor.jpg',
+        asin: 'B09P2RKRWX',
+        searchQuery: 'cordless+wet+dry+vacuum+and+hard+floor+washer+mop',
+        altLabel: 'Compare cordless wet-dry floor washers on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Flooring Type Compatibility Check',
+          options: [
+            { label: 'Sealed hardwood, tile, vinyl or laminate', ok: true, verdict: 'Ideal match: Dual clean/dirty water tanks wash with fresh water continuously and leave floors streak-free.' },
+            { label: 'Plush area rugs & fabric sofa cushions', ok: true, verdict: 'Selection tip: Wet-roller washers glide on hard floors; for plush rugs and sofas, pick the portable fabric extractor:', altAsin: 'B0016HF5GK', altTitle: 'View Carpet & Sofa Spot Extractor →', altSku: 'bissell' }
+          ]
+        }
+      },
+      {
+        id: 'spray',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'SPRAY',
+        keywordAliases: ['spray', 'shield', 'scotchgard'],
+        aliases: ['spray', 'wine', 'sofa', 'couch', 'waterproof', 'linen', 'shield', 'scotchgard'],
+        title: 'Scotchgard Fabric & Upholstery Water Shield Spray',
+        desc: 'Hydrophobic pre-treatment fabric barrier that helps liquids bead up on clean linen and cotton couches before spills soak in.',
+        bestFor: 'Pre-treating clean, new, or freshly cleaned linen, cotton, canvas, and polyester upholstery.',
+        howToUse: 'Spray two light overlapping coats 6 inches away onto clean dry fabric in a ventilated room and let cure fully.',
+        buyingNote: 'Apply onto clean fabric ahead of time as a preventive barrier; spot-test delicate silk or velvet on a hidden seam.',
+        thumb: 'thumbs/01_sofa_spray.jpg',
+        asin: 'B085JZ2SNS',
+        searchQuery: 'waterproof+fabric+protector+spray+couch+upholstery',
+        altLabel: 'Browse fabric water-shield sprays on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Quick Goal Check: Pre-Protect vs. Extract Existing Spill',
+          options: [
+            { label: 'Protecting a clean / new sofa ahead of spills', ok: true, verdict: 'Exact match: Pre-treats clean dry upholstery so accidental splashes bead on top long enough to blot dry.' },
+            { label: 'Extracting wine or coffee already soaked in', ok: true, verdict: 'Selection tip: Pull existing liquid stains out of the cushion first with a portable wet upholstery extractor:', altAsin: 'B0016HF5GK', altTitle: 'View Portable Upholstery Spot Extractor →', altSku: 'bissell' }
+          ]
+        }
+      },
+      {
+        id: 'light',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'LIGHT',
+        keywordAliases: ['light', 'headlight', 'cerakote'],
+        aliases: ['light', 'headlight', 'headlights', 'yellow', 'foggy', 'cerakote', 'lens', 'oxidation'],
+        title: 'CERAKOTE Ceramic Headlight Oxidation Restoration Kit',
+        desc: '3-step wipe and hand-pad kit clears yellow UV oxidation haze back to crystal clarity with a ceramic coat—zero drill needed.',
+        bestFor: 'Cloudy, yellowed polycarbonate headlights dimming night visibility or due for inspection.',
+        howToUse: 'Wipe with oxidation pads, wet-sand evenly with included hand discs, dry completely, and seal with ceramic wipe in one pass.',
+        buyingNote: 'Treats exterior lens UV oxidation across both front headlights; mask painted bumper edges first.',
+        thumb: 'thumbs/02_headlight.jpg',
+        asin: 'B084RQKLV8',
+        searchQuery: 'ceramic+headlight+restoration+kit+no+drill',
+        altLabel: 'See headlight restoration kits on Amazon'
+      },
+      {
+        id: 'clean',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'CLEAN',
+        keywordAliases: ['clean', 'shoe', 'sneaker', 'shoes'],
+        aliases: ['clean', 'shoe', 'shoes', 'sneaker', 'sneakers', 'white', 'mud', 'pink miracle'],
+        title: 'Pink Miracle White Sneaker Cleaner & Scrub Brush Kit',
+        desc: 'Concentrated shoe cleanser and brush lifts street mud, grass, and dark scuffs off white leather, canvas, and rubber midsoles.',
+        bestFor: 'White leather sneakers, rubber midsoles, vinyl, and canvas without tossing shoes in a washing machine.',
+        howToUse: 'Dip wet brush, add a few drops of concentrate, scrub in small circles to lather, and wipe clean with microfiber.',
+        buyingNote: 'A few drops go a long way; use minimal water and gentle pressure when spot-testing dyed suede.',
+        thumb: 'thumbs/03_sneaker.jpg',
+        asin: 'B00A7NDT3A',
+        searchQuery: 'white+sneaker+cleaner+concentrate+with+brush',
+        altLabel: 'Browse sneaker cleaning kits on Amazon'
+      },
+      {
+        id: 'balm',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'BALM',
+        keywordAliases: ['balm', 'leather', 'recolor'],
+        aliases: ['balm', 'leather', 'seat', 'cognac', 'couch', 'bolster', 'furniture clinic'],
+        title: 'Furniture Clinic Leather Recoloring & Scuff Repair Balm',
+        desc: 'Pigmented conditioning balm restores faded color, cat scratches, and dry scuffs across absorbent genuine leather cushions and car seats.',
+        bestFor: 'Absorbent aniline, semi-aniline, or worn genuine leather sofas, armchairs, and car seat bolsters.',
+        howToUse: 'Clean surface, rub a thin coat into worn areas in circular strokes, let penetrate 10 minutes, and buff dry.',
+        buyingNote: 'Test with a water drop—if it absorbs into worn leather, pigment bonds cleanly (choose from 16 color shades on Amazon).',
+        thumb: 'thumbs/04_leather.jpg',
+        asin: 'B00FOKONJ0',
+        searchQuery: 'leather+recoloring+balm+scratch+repair',
+        altLabel: 'Pick your exact leather color shade on Amazon'
+      },
+      {
+        id: 'stain',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'STAIN',
+        keywordAliases: ['stain', 'messyeater'],
+        aliases: ['stain', 'foam', 'coffee', 'coat', 'shirt', 'pocket', 'laundry', 'berry'],
+        title: 'Miss Mouth’s Messy Eater Instant Clothes Stain Treater Spray',
+        desc: 'Compact EPA Safer Choice spray breaks down fresh coffee, wine, berry, and sauce splashes on shirts before stains set.',
+        bestFor: 'Tossing in a work bag, glovebox, desk drawer, or travel tote for on-the-spot clothing spills.',
+        howToUse: 'Blot excess spill, spritz directly onto fabric fibers, gently rub, and rinse or toss in regular laundry.',
+        buyingNote: 'Works fastest right after a spill before heat-drying; stubborn set-in spots can be sprayed twice before washing.',
+        thumb: 'thumbs/05_stain.jpg',
+        asin: 'B01EIG6A4Q',
+        searchQuery: 'instant+clothes+stain+remover+spray+portable',
+        altLabel: 'See single & multi-pack stain sprays on Amazon'
+      },
+      {
+        id: 'foam',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'FOAM',
+        keywordAliases: ['foam', 'tuffstuff', 'degreaser'],
+        aliases: ['foam', 'stain', 'tuff stuff', 'upholstery foam', 'car seat', 'floor mat', 'degreaser'],
+        title: 'Tuff Stuff Multi-Purpose Foaming Upholstery & Carpet Cleaner',
+        desc: 'Thick clinging white aerosol foam lifts surface dirt, shoe scuffs, and grease from cloth car seats, floor mats, and vinyl trim.',
+        bestFor: 'Quick surface refreshes on fabric auto seats, floor mats, vinyl doors, and washable household surfaces.',
+        howToUse: 'Shake can, spray clinging foam evenly, let lift dirt for 30–40 seconds, scrub lightly, and wipe with a damp cloth.',
+        buyingNote: 'Ideal for surface grime and scuffs; for deep liquid spills soaked into seat foam, pair with the SPOT wet extractor.',
+        thumb: 'thumbs/a_foam.jpg',
+        asin: 'B0009PCPNQ',
+        searchQuery: 'multi+purpose+foam+cleaner+upholstery+car+carpet',
+        altLabel: 'Browse foaming upholstery cleaners on Amazon'
+      },
+      {
+        id: 'mug',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'MUG',
+        keywordAliases: ['mug', 'vortex', 'selfstirring'],
+        aliases: ['mug', 'vortex', 'stirring', 'collagen', 'matcha', 'cocoa', 'powder'],
+        title: 'Rechargeable Magnetic Self-Stirring Stainless Coffee Mug',
+        desc: 'USB-rechargeable 304 stainless mug spins collagen, cocoa, matcha, electrolytes, and instant coffee lump-free at one tap.',
+        bestFor: 'Office desks and morning routines mixing powdered supplements, cocoa, or instant espresso without spoons.',
+        howToUse: 'Add warm or cold liquid first, pour powder, tap handle button for 15–20 seconds, and hand-rinse clean after drinking.',
+        buyingNote: 'Quick hand-wash interior keeps the USB handle sealed dry; magnetic rotor detaches easily for rinsing.',
+        thumb: 'thumbs/06_mug.jpg',
+        asin: 'B09V7Q7FV3',
+        searchQuery: 'rechargeable+magnetic+self+stirring+coffee+mug',
+        altLabel: 'See color options for self-stirring mugs on Amazon'
+      },
+      {
+        id: 'pan',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'PAN',
+        keywordAliases: ['pan', 'pinkstuff', 'cookware'],
+        aliases: ['pan', 'pot', 'cookware', 'stainless', 'burnt', 'paste', 'pink stuff', 'oven'],
+        title: 'The Pink Stuff Miracle Stainless Cookware & Oven Cleaning Paste',
+        desc: 'Natural mineral cleaning paste cuts through baked-on brown grease on stainless pan bottoms, glass stovetops, and oven doors.',
+        bestFor: 'Uncoated stainless steel cookware exteriors, baking sheets, ceramic sinks, and glass oven windows.',
+        howToUse: 'Scoop a small dab onto a damp sponge, rub gently along the metal grain, and rinse clean with warm water.',
+        buyingNote: 'Great for bare stainless steel, ceramic, and oven glass (keep gentle paste off delicate non-stick Teflon coatings).',
+        thumb: 'thumbs/07_pan.jpg',
+        asin: 'B00DU5SRIY',
+        searchQuery: 'miracle+cleaning+paste+stainless+cookware+oven+glass',
+        altLabel: 'Browse cookware cleaning pastes on Amazon'
+      },
+      {
+        id: 'tape',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'TAPE',
+        keywordAliases: ['tape', 'nanotape'],
+        aliases: ['tape', 'nano', 'mounting', 'clear', 'double sided', 'gel tape'],
+        title: 'EZlifego Heavy-Duty Clear Acrylic Nano Double-Sided Mounting Tape',
+        desc: 'Washable clear acrylic gel tape mounts power strips, under-cabinet lights, router boxes, and rug corners without drilling holes.',
+        bestFor: 'Smooth tile, glass, metal, marble, and finished wood surfaces in apartments, kitchens, and desks.',
+        howToUse: 'Wipe surface with rubbing alcohol, press strip firmly for 30 seconds, and twist gently to remove later.',
+        buyingNote: 'Use on hard non-porous tile, glass, metal, or sealed wood so delicate painted drywall stays untouched.',
+        thumb: 'thumbs/09_nano_tape.jpg',
+        asin: 'B07VNSXY31',
+        searchQuery: 'heavy+duty+clear+nano+double+sided+mounting+tape',
+        altLabel: 'See nano mounting tape roll sizes on Amazon'
+      },
+      {
+        id: 'crack',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'CRACK',
+        keywordAliases: ['crack', 'windshield', 'rainx', 'chip'],
+        aliases: ['crack', 'windshield', 'chip', 'resin', 'rock chip', 'rain-x'],
+        title: 'Rain-X Windshield Crack & Rock Chip UV Resin Repair Kit',
+        desc: 'Pressurized UV-curing resin injector fills fresh highway rock chips and star nicks before temperature swings spread them.',
+        bestFor: 'Round bullseye chips, star dings under 1 inch, and short outer-layer windshield cracks caught early.',
+        howToUse: 'Center pedestal over clean dry chip in the shade, thread driver to push resin deep, then cure in direct sunlight.',
+        buyingNote: 'Sealing a fresh rock chip early stabilizes the laminated outer glass and noticeably clears the dark impact spot.',
+        thumb: 'thumbs/10_crack.jpg',
+        asin: 'B00IPS4APU',
+        searchQuery: 'windshield+crack+and+chip+resin+repair+kit',
+        altLabel: 'Browse windshield resin repair kits on Amazon'
+      },
+      {
+        id: 'scratch',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'SCRATCH',
+        keywordAliases: ['scratch', 'meguiars', 'swirl'],
+        aliases: ['scratch', 'paint', 'door', 'compound', 'polish', 'swirl', 'meguiars'],
+        title: 'Meguiar’s Ultimate Clear-Coat Car Scratch & Swirl Compound',
+        desc: 'Micro-abrasive clear-coat compound buffs out shopping-cart paint transfer, door-handle fingernail marks, and light swirl haze.',
+        bestFor: 'Surface clear-coat scuffs and bumper paint transfer without needing an orbital machine polisher.',
+        howToUse: 'Wash panel first, work a dime-sized dab across the scuff with a foam applicator pad, and buff clean with microfiber.',
+        buyingNote: 'Works wonders on clear-coat scuffs that do not catch your fingernail down into bare primer.',
+        thumb: 'thumbs/11_scratch.jpg',
+        asin: 'B001O7PNNM',
+        searchQuery: 'car+scratch+remover+clear+coat+polishing+compound',
+        altLabel: 'Browse car scratch polishing compounds on Amazon'
+      },
+      {
+        id: 'mold',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'MOLD',
+        keywordAliases: ['mold', 'caulkgel', 'groutgel'],
+        aliases: ['mold', 'caulk', 'grout', 'bathroom', 'shower', 'gel', 'washer seal', 'mildew'],
+        title: 'ACTIVE No-Scrub Silicone Caulk & Tile Grout Mold Stain Gel',
+        desc: 'Thick clinging gel stays put on vertical shower silicone seams and front-load washer rubber seals to lift dark mildew stains.',
+        bestFor: 'Tub silicone caulk edges, shower grout corners, and front-load washing machine rubber gaskets.',
+        howToUse: 'Wipe seam completely dry, squeeze a thick gel line along stained caulk, wait 5–8 hours, and rinse with water.',
+        buyingNote: 'Apply on dry caulk with bathroom fan running and move colored fabric bath mats aside before rinsing.',
+        thumb: 'thumbs/12_mold.jpg',
+        asin: 'B0CTS8VQ85',
+        searchQuery: 'mold+stain+remover+gel+bathroom+caulk+washer+seal',
+        altLabel: 'See caulk & washer mold gels on Amazon'
+      },
+      {
+        id: 'wood',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'WOOD',
+        keywordAliases: ['wood', 'woodmarkers', 'floorrepair'],
+        aliases: ['wood', 'floor', 'hardwood', 'walnut', 'oak', 'marker', 'furniture', 'move out'],
+        title: 'REALINN 28-Piece Hardwood Floor & Furniture Scratch Repair Kit',
+        desc: 'Multi-tone wood stain markers and wax filler crayons blend moving scuffs and pet scratches on oak, walnut, maple, and espresso wood.',
+        bestFor: 'Hardwood floor move-out touch-ups, dining table corners, cabinet edges, and wood trim.',
+        howToUse: 'Pick one shade lighter than your wood first, trace along the scratch grain, and buff off excess right away.',
+        buyingNote: 'Includes stain markers for shallow color scuffs plus wax sticks to level deeper nicks.',
+        thumb: 'thumbs/13_wood.jpg',
+        asin: 'B08T12BCMW',
+        searchQuery: 'wood+furniture+floor+scratch+repair+markers+wax+kit',
+        altLabel: 'See wood scratch marker & wax kits on Amazon'
+      },
+      {
+        id: 'pet',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'PET',
+        keywordAliases: ['pet', 'chomchom', 'furroller'],
+        aliases: ['pet', 'dog', 'cat', 'fur', 'hair', 'roller', 'lint', 'chomchom'],
+        title: 'ChomChom Reusable Electrostatic Couch & Bedding Pet Hair Roller',
+        desc: 'Mechanical electrostatic roller sweeps dog and cat fur off couches, comforters, and cat trees with zero sticky tape refills.',
+        bestFor: 'Taut woven sofas, bedspreads, car trunks, and carpeted cat condos in shedding-pet homes.',
+        howToUse: 'Roll briskly back-and-forth in short strokes across taut fabric, then press button to dump collected fur.',
+        buyingNote: 'Shines on taut upholstery and bedding; to vacuum loose coat directly off your pet while brushing, see code GROOM.',
+        thumb: 'thumbs/14_pet.jpg',
+        asin: 'B00BAGTNAQ',
+        searchQuery: 'reusable+pet+hair+remover+roller+couch',
+        altLabel: 'See reusable pet hair rollers on Amazon'
+      },
+      {
+        id: 'glass',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'GLASS',
+        keywordAliases: ['glass', 'hardwater', 'bioclean'],
+        aliases: ['glass', 'water', 'shower', 'calcium', 'hardwater', 'hard water', 'lime', 'bioclean'],
+        title: 'Bioclean Heavy-Duty Shower Glass Hard Water Stain Remover',
+        desc: 'Concentrated mineral-dissolving cream strips baked-on white calcium scale and cloudy soap scum off clear glass shower doors.',
+        bestFor: 'Frameless glass shower enclosures, chrome faucets, porcelain tubs, and hard-water spotted exterior glass.',
+        howToUse: 'Buff onto damp glass in small circles with a non-scratch pad until rough mineral drag feels slick, then rinse.',
+        buyingNote: 'Formulated for clear glass, chrome, tile, and porcelain (keep off unsealed natural marble or aftermarket window tint).',
+        thumb: 'thumbs/15_glass.jpg',
+        asin: 'B01M7T3D99',
+        searchQuery: 'hard+water+stain+remover+glass+shower+door',
+        altLabel: 'Browse shower glass hard-water removers on Amazon'
+      },
+      {
+        id: 'rust',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'RUST',
+        keywordAliases: ['rust', 'ironout'],
+        aliases: ['rust', 'iron', 'iron out', 'well water', 'porcelain', 'sink', 'tub'],
+        title: 'Iron Out Clinging Bathroom & Porcelain Rust Stain Remover Spray Gel',
+        desc: 'Clinging spray gel chemically dissolves orange well-water iron deposits on porcelain sinks, tubs, showers, and toilets without scrubbing.',
+        bestFor: 'Well-water homes fighting orange iron streaks around bathroom drains, shower walls, and toilet bowls.',
+        howToUse: 'Spray gel onto orange mineral stain, let dwell 1–3 minutes as color dissolves clear, and rinse thoroughly.',
+        buyingNote: 'Turn on the bathroom exhaust fan while treating and rinse chrome fixtures promptly with clean water.',
+        thumb: 'thumbs/a_rust.jpg',
+        asin: 'B008G60RQ2',
+        searchQuery: 'rust+stain+remover+spray+gel+bathroom+sink+tub',
+        altLabel: 'Browse bathroom rust stain removers on Amazon'
+      },
+      {
+        id: 'drain',
+        owner: 'norasimmons105',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'DRAIN',
+        keywordAliases: ['drain', 'pipesnake', 'clog'],
+        aliases: ['drain', 'clog', 'sink', 'pipe', 'foaming', 'liquid plumr', 'slow drain'],
+        title: 'Liquid-Plumr Foaming Clog Fighter & Sink Pipe Cleaner',
+        desc: 'Dual-chamber expanding foam coats full inner pipe walls to dissolve hair, soap scum, and slow-drain buildup in bathroom sinks and tubs.',
+        bestFor: 'Slow-draining bathroom vanity sinks and shower/tub drains where soap film coats upper pipe walls.',
+        howToUse: 'Pour slowly down slow drain so both chambers mix into expanding foam, wait 1 hour, and flush with hot tap water.',
+        buyingNote: 'Safe for septic systems, PVC, and metal bathroom pipes (made for sink & tub drains rather than toilets or disposals).',
+        thumb: 'thumbs/a_drain.jpg',
+        asin: 'B0064HQ78W',
+        searchQuery: 'foaming+clog+fighter+bathroom+sink+drain+cleaner',
+        altLabel: 'See foaming drain cleaners on Amazon'
+      },
+
+      // --- @wyattfox901 (6 SKUs) ---
+      {
+        id: 'pump',
+        owner: 'wyattfox901',
+        tier: 'S_CASH_COW',
+        keyword: 'PUMP',
+        keywordAliases: ['pump', 'inflator', 'airpump', 'tirepump'],
+        aliases: ['pump', 'tire', 'inflator', 'compressor', 'psi', 'air', 'flat tire', 'fanttik'],
+        title: 'Fanttik X8 APEX 150 PSI Cordless Digital Tire Inflator',
+        desc: 'Cordless digital air compressor tops off low car, SUV, bike, and ball tires in seconds and auto-stops at your exact preset PSI.',
+        bestFor: 'Cold-morning low-tire dashboard alerts, driveway top-offs, road trips, bicycles, and glovebox emergency kits.',
+        howToUse: 'Thread hose onto valve stem, tap +/− to set target door-jamb PSI, press Start, and let auto-shutoff stop precisely.',
+        buyingNote: 'Sized for cars, crossovers, SUVs, motorcycles, and bikes, plus doubles as an LED flashlight and USB phone power bank.',
+        thumb: 'thumbs/s_pump.jpg',
+        asin: 'B09YD2D96V',
+        searchQuery: 'cordless+digital+portable+tire+inflator+150+psi',
+        altLabel: 'Compare cordless digital tire inflators on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Tire & Valve Compatibility Check',
+          options: [
+            { label: 'Sedan, Crossover, SUV & Light Truck Tires', ok: true, verdict: 'Direct fit: Standard Schrader lock hose tops off car/SUV tires (28→35 PSI in under a minute) with automatic PSI shutoff.' },
+            { label: 'Road Bikes (Presta), E-Bikes & Sports Balls', ok: true, verdict: 'Adapters included: Comes with Presta bicycle valve adapter + ball needle right in the accessory pouch.' }
+          ]
+        }
+      },
+      {
+        id: 'jump',
+        owner: 'wyattfox901',
+        tier: 'S_CASH_COW',
+        keyword: 'JUMP',
+        keywordAliases: ['jump', 'gb40', 'booster'],
+        aliases: ['jump', 'battery', 'noco', 'starter', 'booster', 'car', 'dead battery', 'tow'],
+        title: 'NOCO Boost Plus GB40 1000A Lithium Car Jump Starter',
+        desc: 'Glovebox-sized 1000A spark-proof lithium jump pack starts dead 12V gas engines up to 6.0L and diesel up to 3.0L in 30 seconds.',
+        bestFor: 'Solo commuters, sedans, crossovers, SUVs, and pickups up to 6.0L gas without waiting on a tow truck or stranger.',
+        howToUse: 'Clip red to positive (+), black to negative (−), press Power, start engine, and unclip—reverse-polarity protected.',
+        buyingNote: 'Top up USB charge every 3–4 months; for oversized >6.0L gas or >3.0L heavy diesel trucks, see the 2000A TRUCK model.',
+        thumb: 'thumbs/b5_jump.jpg',
+        asin: 'B015TKUPIC',
+        searchQuery: '1000A+lithium+car+jump+starter+portable+battery+booster',
+        altLabel: 'Compare 1000A vs 2000A jump starters on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Engine Size Match: 1000A Compact vs. 2000A Heavy-Duty',
+          options: [
+            { label: 'Sedan / SUV / Light Truck (≤6.0L Gas)', ok: true, verdict: 'Ideal glovebox match: 1000A peak rating (2.4 lbs) starts gas engines up to 6.0L and diesel up to 3.0L.' },
+            { label: 'Heavy Pickup (>6.0L Gas or >3.0L Diesel)', ok: true, verdict: 'Step-up option: Heavy V8 and up-to-6.0L diesel trucks pair best with the 2000A heavy-duty booster:', altAsin: 'B016UG6PWE', altTitle: 'Open 2000A Heavy-Duty Truck Booster →', altSku: 'gb70' }
+          ]
+        }
+      },
+      {
+        id: 'dash',
+        owner: 'wyattfox901',
+        tier: 'S_CASH_COW',
+        keyword: 'DASH',
+        keywordAliases: ['dash', 'dashcam', 'f7np'],
+        aliases: ['dash', 'dashcam', 'cam', 'camera', 'redtiger', '4k', 'driving'],
+        title: 'REDTIGER F7NP 4K Front & Rear Dual Dash Cam',
+        desc: '4K UHD front + 1080P rear dual camera with night plate WDR, built-in GPS speed log, included 32GB card, and Wi-Fi phone app.',
+        bestFor: 'Drivers wanting timestamped front + rear video and GPS evidence with zero monthly cloud subscription.',
+        howToUse: 'Mount behind rearview mirror on electrostatic film, tuck rear cable along door trim, and plug into 12V port.',
+        buyingNote: 'Includes 12V power plug + 32GB card for automatic driving recording; add optional hardwire kit for 24h parked mode.',
+        thumb: 'thumbs/b5_dash.jpg',
+        asin: 'B098WVKF19',
+        searchQuery: '4K+front+and+rear+dual+dash+cam+GPS+WiFi',
+        altLabel: 'See 4K dual dash cam & hardwire bundles on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Recording Mode Setup Check',
+          options: [
+            { label: 'Automatic loop recording while driving', ok: true, verdict: 'Ready out of the box: Includes 12V car adapter, 32GB microSD card, electrostatic windshield film, and 21.3-ft rear cable.' },
+            { label: 'Add 24-hour parked G-sensor sentry mode', ok: true, verdict: 'Bundle tip: Check the optional plug-in fuse hardwire kit option on the Amazon page for parked voltage-cutoff protection.' }
+          ]
+        }
+      },
+      {
+        id: 'scan',
+        owner: 'wyattfox901',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'SCAN',
+        keywordAliases: ['scan', 'scanner', 'obd', 'obd2', 'obdii', 'ad310', 'codes'],
+        aliases: ['scan', 'scanner', 'obd', 'obd2', 'check engine', 'engine code', 'diagnostic', 'ancel', 'smog'],
+        title: 'ANCEL AD310 Universal OBD2 Car Engine Fault Code Scanner',
+        desc: 'Plug-and-play diagnostic scanner reads plain-English check-engine fault codes, smog readiness, and clears codes with zero app fees.',
+        bestFor: 'Checking whether a sudden check-engine light is a simple loose gas cap or sensor before visiting a repair shop.',
+        howToUse: 'Plug connector into the OBD2 port under your steering wheel, turn ignition on, and read plain-English fault definitions.',
+        buyingNote: 'Powered directly by the car port (zero batteries or phone pairing needed); compatible with 1996+ US cars, SUVs, and light trucks.',
+        thumb: 'thumbs/a_scan.jpg',
+        asin: 'B01G5EA74I',
+        searchQuery: 'universal+OBD2+scanner+check+engine+code+reader',
+        altLabel: 'Browse OBD2 car code scanners on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Vehicle Year & Port Compatibility Check',
+          options: [
+            { label: '1996 or Newer US Car, SUV, or Light Pickup', ok: true, verdict: 'Universal standard fit: Every 1996+ US gas/light-duty vehicle has the standard 16-pin OBD2 port under the dash.' },
+            { label: 'Pre-smog emission readiness check', ok: true, verdict: 'Built-in I/M Readiness check shows whether catalytic & O2 monitors are ready before state emissions testing.' }
+          ]
+        }
+      },
+      {
+        id: 'gb70',
+        owner: 'wyattfox901',
+        tier: 'B_NICHE_ANCHOR',
+        keyword: 'TRUCK',
+        keywordAliases: ['truck', 'gb70', 'heavy'],
+        aliases: ['truck', 'gb70', '2000a', 'diesel', 'v8', 'pickup', 'heavy duty'],
+        title: 'NOCO Boost HD GB70 2000A Heavy-Duty Truck Jump Starter',
+        desc: 'Heavy-duty 2000A portable lithium booster jumps 12V V8 gas pickups up to 8.0L and diesel work trucks up to 6.0L in sub-zero weather.',
+        bestFor: 'Full-size V8 pickups, 3/4-ton trucks, vans, boats, and diesel engines up to 6.0L stored under the rear seat.',
+        howToUse: 'Connect heavy-duty spark-proof copper clamps to 12V battery posts, power on, crank engine, and disconnect.',
+        buyingNote: 'Built for 12V heavy-duty gas/diesel vehicles; compact sedan drivers under 6.0L gas can pick the smaller JUMP model.',
+        thumb: 'thumbs/b_gb70.jpg',
+        asin: 'B016UG6PWE',
+        searchQuery: '2000A+heavy+duty+lithium+truck+jump+starter+8L+gas+6L+diesel',
+        altLabel: 'Compare heavy-duty 2000A & 3000A boosters on Amazon'
+      },
+      {
+        id: 'screen',
+        owner: 'wyattfox901',
+        tier: 'RETIRED_COLD_SCROLL',
+        keyword: 'SCREEN',
+        keywordAliases: ['screen', 'carplay', 'w901'],
+        aliases: ['screen', 'carplay', 'android auto', 'carpuride', 'display', 'radio'],
+        title: 'Carpuride W901 Pro 9-Inch Wireless CarPlay & Android Auto Screen',
+        desc: 'Portable 9.0" HD touchscreen adds wireless CarPlay & Android Auto to older vehicles with Dual-Bluetooth factory speaker routing.',
+        bestFor: 'Older cars, trucks, and vans without factory CarPlay that have a standard 12V power socket.',
+        howToUse: 'Mount low on dash to keep clear sightline, plug into 12V port, and pair phone + car stereo via Dual Bluetooth or AUX.',
+        buyingNote: 'Check ~9.0" W × 5.2" H dash placement; includes both adhesive dash mount and suction bracket in the box.',
+        thumb: 'thumbs/b5_screen.jpg',
+        asin: 'B0B87QY29T',
+        searchQuery: '9+inch+portable+wireless+CarPlay+Android+Auto+screen',
+        altLabel: 'Compare 7-inch & 9-inch CarPlay screens on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Car Stereo Audio Connection Check',
+          options: [
+            { label: 'Car has 12V socket + Bluetooth or AUX port', ok: true, verdict: 'Cleanest audio match: Dual-Bluetooth routes maps and music straight through your car speakers.' },
+            { label: 'Older car (12V socket + FM radio only)', ok: true, verdict: 'Compatible: Built-in FM transmitter and onboard speaker work even on classic FM-only stereos.' }
+          ]
+        }
+      },
+
+      // --- @ella02548 (5 SKUs) ---
+      {
+        id: 'chop',
+        owner: 'ella02548',
+        tier: 'A_IMPULSE_COOKIE',
+        keyword: 'CHOP',
+        keywordAliases: ['chop', 'chopper', 'dicer', 'fullstar', 'veggie'],
+        aliases: ['chop', 'chopper', 'dicer', 'slicer', 'onion', 'vegetable', 'veggie', 'fullstar', 'mandoline', 'prep'],
+        title: 'Fullstar 4-in-1 Vegetable Chopper & Mandoline Dicer with Tray',
+        desc: 'One crisp press dices whole onions, peppers, tomatoes, and potatoes straight into a 1.2L clear catch tray with zero counter mess.',
+        bestFor: 'Fast weeknight meal prep, salsa, salads, soup mirepoix, and tear-free onion dicing.',
+        howToUse: 'Snap in fine or medium stainless dicing grid, place halved onion flat-side down, press lid firmly, and pour from catch tray.',
+        buyingNote: 'Top-rack dishwasher safe; always use the included scraper fork to clear food from the sharp stainless blades.',
+        thumb: 'thumbs/a_chop.jpg',
+        asin: 'B0764HS4SL',
+        searchQuery: '4+in+1+vegetable+chopper+onion+dicer+with+container',
+        altLabel: 'See 4-in-1 & 7-in-1 chopper sets on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Included Blade Guide (4 Interchangeable Inserts)',
+          options: [
+            { label: 'Salsa, onions, garlic & fine dicing', ok: true, verdict: 'Snap in the Fine Dicing stainless grid for uniform pico de gallo, mirepoix, and taco toppings in seconds.' },
+            { label: 'Chunky stews, salads & veggie ribbons', ok: true, verdict: 'Includes Medium Dicer grid plus Spiralizer and Ribbon inserts with protective finger guard.' }
+          ]
+        }
+      },
+      {
+        id: 'creami',
+        owner: 'ella02548',
+        tier: 'B_NICHE_ANCHOR',
+        keyword: 'PINT',
+        keywordAliases: ['pint', 'scoop', 'creami', 'cream', 'creamy', 'nc301'],
+        aliases: ['pint', 'scoop', 'creami', 'cream', 'creamy', 'ice cream', 'gelato', 'ninja', 'protein', 'sorbet', 'dessert'],
+        title: 'Ninja CREAMi 7-in-1 Protein Ice Cream & Gelato Maker (NC301)',
+        desc: 'Dual-Drive paddle shaves solid 24h-frozen protein shakes, Greek yogurt, or fruit into thick Italian-style gelato in 90 seconds.',
+        bestFor: 'Macro trackers and dessert lovers turning everyday protein shakes or fruit into thick high-protein pints at home.',
+        howToUse: 'Freeze your shake or base flat in the pint tub for 24 hours, lock into outer bowl, tap Lite Ice Cream, and Re-Spin with a splash of milk.',
+        buyingNote: 'Pre-freezing 2–3 pint tubs ahead of time keeps instant 90-second protein gelato ready in your freezer every night.',
+        thumb: 'thumbs/b5_creami.jpg',
+        asin: 'B09KSWQ15G',
+        searchQuery: '7+in+1+protein+ice+cream+gelato+sorbet+maker+pint+machine',
+        altLabel: 'See extra pint tub bundles on Amazon',
+        tool: {
+          type: 'roi',
+          title: 'Weekly Pint Prep Planner',
+          freqLabel: 'Pints enjoyed / week',
+          freqDefault: 4,
+          freqMin: 1,
+          freqMax: 14,
+          unitLabel: 'homemade pints/yr',
+          note: 'Tip: Grabbing a 4-pack of extra pint tubs lets you freeze a full week of flavors in one batch.'
+        }
+      },
+      {
+        id: 'lock',
+        owner: 'ella02548',
+        tier: 'B_NICHE_ANCHOR',
+        keyword: 'LOCK',
+        keywordAliases: ['lock', 'smartlock', 'e330', 'deadbolt'],
+        aliases: ['lock', 'smart lock', 'eufy', 'fingerprint', 'doorbell', 'deadbolt', 'camera lock'],
+        title: 'eufy Security Video Smart Lock E330 (Camera + Doorbell + Fingerprint)',
+        desc: '3-in-1 deadbolt upgrade combining 0.3s fingerprint entry, 2K HD porch camera, video doorbell, and local chime storage (zero monthly fee).',
+        bestFor: 'Front doors wanting keyless fingerprint unlock + package/visitor camera with local encrypted storage.',
+        howToUse: 'Installs onto standard US single-cylinder deadbolt holes in ~15 minutes using just a Phillips screwdriver.',
+        buyingNote: 'Fits standard US doors 1-3/8" to 2-1/8" thick with a standalone deadbolt hole separated from the lower handle.',
+        thumb: 'thumbs/b5_lock.jpg',
+        asin: 'B0BLH9F4TD',
+        searchQuery: '3+in+1+fingerprint+video+smart+lock+camera+doorbell+no+subscription',
+        altLabel: 'Check full door fitment diagram & reviews on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Front Door Deadbolt Fitment Check',
+          options: [
+            { label: 'Separate round deadbolt above handle', ok: true, verdict: 'Direct 15-min screwdriver fit: Matches standard US 2-1/8" bore hole and 2-3/8" or 2-3/4" backset.' },
+            { label: 'One-piece mortise plate / storm door', ok: true, verdict: 'Measurement tip: Verify bore-hole spacing and storm-door glass view on Amazon’s dimension chart before ordering.' }
+          ]
+        }
+      },
+      {
+        id: 'opal',
+        owner: 'ella02548',
+        tier: 'RETIRED_COLD_SCROLL',
+        keyword: 'ICE',
+        keywordAliases: ['ice', 'opal', 'nugget', 'icemaker'],
+        aliases: ['ice', 'opal', 'nugget ice', 'pellet ice', 'chewable ice', 'ge profile'],
+        title: 'GE Profile Opal 2.0 Countertop Nugget Ice Maker',
+        desc: 'Makes soft, crunchable drive-thru style pellet nugget ice on your countertop in ~15 minutes with automatic melt recirculation.',
+        bestFor: 'Iced coffee, sparkling water, and cold-drink households wanting soft chewable pellet ice on demand.',
+        howToUse: 'Place on counter with 3 inches of side airflow clearance, fill reservoir with filtered water, and scoop fresh pellet ice.',
+        buyingNote: 'Measures 16.5" H × 13.4" W × 17.5" D; using filtered water keeps descaling maintenance minimal.',
+        thumb: 'thumbs/r_opal.jpg',
+        asin: 'B09649DDTN',
+        searchQuery: 'countertop+chewable+nugget+pellet+ice+maker',
+        altLabel: 'Compare standalone vs side-tank models on Amazon'
+      },
+      {
+        id: 'cafe',
+        owner: 'ella02548',
+        tier: 'RETIRED_COLD_SCROLL',
+        keyword: 'CAFE',
+        keywordAliases: ['cafe', 'espresso', 'breville', 'bes870'],
+        aliases: ['cafe', 'coffee', 'espresso', 'breville', 'latte', 'barista'],
+        title: 'Breville Barista Express Espresso Machine (BES870XL)',
+        desc: 'All-in-one stainless bean-to-espresso station with integrated conical burr grinder, digital PID temperature control, and microfoam steam wand.',
+        bestFor: 'Daily latte and americano drinkers who enjoy grinding fresh whole beans at home in ~90 seconds.',
+        howToUse: 'Grind fresh beans directly into the 54mm portafilter, tamp level, extract a 25–30s shot, and texture milk.',
+        buyingNote: 'Check 15.9" height clearance under upper kitchen cabinets for top bean-hopper refills.',
+        thumb: 'thumbs/b5_cafe.jpg',
+        asin: 'B00CH9QWOU',
+        searchQuery: 'stainless+espresso+machine+with+built+in+burr+grinder',
+        altLabel: 'Compare home espresso machines on Amazon',
+        tool: {
+          type: 'roi',
+          title: 'Weekly Home Latte Routine Planner',
+          freqLabel: 'Café drinks replaced / week',
+          freqDefault: 7,
+          freqMin: 1,
+          freqMax: 21,
+          unitLabel: 'fresh-ground home lattes/yr',
+          note: 'Tip: Freshly roasted whole espresso beans dial in cleanest around grind settings 4–8.'
+        }
+      },
+
+      // --- @zanekelly90 (4 SKUs) ---
+      {
+        id: 'groom',
+        owner: 'zanekelly90',
+        tier: 'S_CASH_COW',
+        keyword: 'GROOM',
+        keywordAliases: ['groom', 'shed', 'neakasa', 'petvac'],
+        aliases: ['groom', 'shed', 'dog', 'cat', 'fur', 'neakasa', 'shedding', 'golden', 'husky'],
+        title: 'Neakasa P1 Pro Low-Noise Pet Grooming Vacuum & 5-Tool Kit',
+        desc: '52dB quiet vacuum hose connects straight to a deshedding rake, slicker brush, and electric clipper (+4 guard combs) so zero fur flies.',
+        bestFor: 'Golden retrievers, huskies, labs, doodles, and indoor cats where brushing normally coats the sofa in fur.',
+        howToUse: 'Start on quiet Eco mode with treats, brush coat, and press thumb release to pull loose fur straight into the 1L clear bin.',
+        buyingNote: '4.9-ft flexible hose keeps the motor away from shy pets; use on dry coats and click bin open over trash.',
+        thumb: 'thumbs/b5_groom.jpg',
+        asin: 'B093KRX2K1',
+        searchQuery: 'low+noise+pet+grooming+vacuum+deshedding+clipper+kit',
+        altLabel: 'See all 5 included grooming heads on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Coat & Attachment Match (5 Tools Included)',
+          options: [
+            { label: 'Double-coat shedder (Golden, Husky, Lab, Cat)', ok: true, verdict: 'Use the Deshedding Rake + Slicker Brush heads to pull loose undercoat straight into the sealed 1L canister.' },
+            { label: 'Trim / curly coat (Doodle, Poodle, Spaniel)', ok: true, verdict: 'Snap on the Electric Clipper with 6mm, 12mm, 18mm, or 24mm guard combs—vacuums clipped hair as you trim.' }
+          ]
+        }
+      },
+      {
+        id: 'thera',
+        owner: 'zanekelly90',
+        tier: 'B_NICHE_ANCHOR',
+        keyword: 'RELIEF',
+        keywordAliases: ['relief', 'gun', 'thera', 'there', 'theragun'],
+        aliases: ['relief', 'gun', 'thera', 'there', 'theragun', 'massage', 'massager', 'recovery', 'gym', 'back', 'muscle'],
+        title: 'Theragun Prime Deep Tissue Percussive Muscle Massage Gun',
+        desc: '16mm deep-amplitude muscle percussion massager with ergonomic triangle multi-grip that reaches your own mid-back strain-free.',
+        bestFor: 'Post-workout leg recovery, tight upper traps, runners, lifters, and long-hour desk workers.',
+        howToUse: 'Snap on Dampener head for neck/shoulders or Standard Ball for quads, and float lightly for 60–90 seconds per muscle group.',
+        buyingNote: '4 closed-cell wipe-clean foam heads + 120-min USB-C battery included; glide over muscle bellies rather than bone.',
+        thumb: 'thumbs/b5_thera.jpg',
+        asin: 'B0C42NZ9FR',
+        searchQuery: 'triangle+grip+16mm+deep+tissue+percussive+massage+gun',
+        altLabel: 'Compare percussive recovery massagers on Amazon',
+        tool: {
+          type: 'fitment',
+          title: 'Foam Attachment Selector (4 Heads Included)',
+          options: [
+            { label: 'Neck traps, shoulders & lower back', ok: true, verdict: 'Use the soft Dampener head + inverted triangle grip to reach mid-back knots without twisting your wrist.' },
+            { label: 'Post-leg-day quads, glutes & calves', ok: true, verdict: 'Use the Standard Ball or Thumb head across large muscle groups at 1750–2100 PPM.' }
+          ]
+        }
+      },
+      {
+        id: 'style',
+        owner: 'zanekelly90',
+        tier: 'RETIRED_COLD_SCROLL',
+        keyword: 'STYLE',
+        keywordAliases: ['style', 'flexstyle', 'hairstyler', 'hd430'],
+        aliases: ['style', 'flexstyle', 'hair dryer', 'curler', 'blowout', 'styler', 'coanda'],
+        title: 'Shark FlexStyle Air Styling & Drying Multi-Styler System',
+        desc: 'Lightweight 1400W dryer twists 90 degrees into a temperature-regulated multi-styler wand with auto-wrap curlers and blowout brushes.',
+        bestFor: 'Fast rough-drying plus bouncy blowout volume or air-wrapped curls without extreme flat-iron plates.',
+        howToUse: 'Dry hair to ~80% damp in dryer mode, twist wand straight, let airflow wrap sections, and hold Cool Shot 10 seconds.',
+        buyingNote: 'Check straight/wavy vs. curly/coily diffuser bundle options directly on the Amazon product page.',
+        thumb: 'thumbs/r_style.jpg',
+        asin: 'B0B89P16MC',
+        searchQuery: 'air+multi+styler+hair+dryer+auto+wrap+curlers+system',
+        altLabel: 'See attachment bundles by hair type on Amazon'
+      },
+      {
+        id: 'glow',
+        owner: 'zanekelly90',
+        tier: 'RETIRED_COLD_SCROLL',
+        keyword: 'GLOW',
+        keywordAliases: ['glow', 'cryoglow', 'ledmask'],
+        aliases: ['glow', 'mask', 'led', 'cryoglow', 'skincare', 'under eye', 'cooling'],
+        title: 'Shark CryoGlow Under-Eye Cooling & LED Light Face Mask',
+        desc: 'Combines 3-level chilled metal under-eye cooling pads with timed 4-to-8-minute red, infrared, and blue LED skincare sessions.',
+        bestFor: 'Morning chilled under-eye refresh and consistent hands-free evening at-home LED routines.',
+        howToUse: 'Rest comfortably on clean dry skin and use the tethered remote to pick a timed 6-minute LED + under-eye chill session.',
+        buyingNote: 'Includes soft silicone eye-comfort shields and USB-C charging for consistent daily 6-minute routines.',
+        thumb: 'thumbs/b5_glow.jpg',
+        asin: 'B0DSGJCS47',
+        searchQuery: 'under+eye+cooling+LED+light+face+mask+skincare',
+        altLabel: 'View modes & full details on Amazon',
+        tool: {
+          type: 'roi',
+          title: 'At-Home Skincare Routine Planner',
+          freqLabel: '6-min sessions / week',
+          freqDefault: 5,
+          freqMin: 1,
+          freqMax: 7,
+          unitLabel: 'guided home sessions/yr',
+          note: 'Tip: Morning Under-Eye Chill mode can also be run standalone in 5 minutes before makeup.'
+        }
+      }
+    ];
+    window.PRODUCTS = PRODUCTS;
+
+    let activeOrder = [...DEFAULT_ORDER];
+    let activeTags = { ...DEFAULT_TAGS };
+    let activeByAccount = JSON.parse(JSON.stringify(DEFAULT_BY_ACCOUNT));
+    let currentFilter = '';
+    let showAllAcrossChannels = false;
+    const toolState = {};
+    const openAccordions = new Set();
+
+    const heroContainer = document.getElementById('heroContainer');
+    const gridContainer = document.getElementById('gridContainer');
+    const kwInput = document.getElementById('kwInput');
+    const clearBtn = document.getElementById('clearBtn');
+    const emptyState = document.getElementById('emptyState');
+    const chipBar = document.getElementById('chipBar');
+    const sectionNote = document.getElementById('sectionNote');
+    const sectionLeft = document.getElementById('sectionLeft');
+
+    const TIER_DEFAULT_PRIORITY = {
+      S_CASH_COW: 0,
+      A_IMPULSE_COOKIE: 1,
+      B_NICHE_ANCHOR: 2,
+      RETIRED_COLD_SCROLL: 9,
+    };
+
+    function getOrderedProducts() {
+      const rank = new Map(activeOrder.map((id, i) => [id, i]));
+      return [...PRODUCTS].sort((a, b) => {
+        const aRetired = a.tier === 'RETIRED_COLD_SCROLL' ? 1 : 0;
+        const bRetired = b.tier === 'RETIRED_COLD_SCROLL' ? 1 : 0;
+        if (aRetired !== bRetired) return aRetired - bRetired;
+        const ra = rank.has(a.id) ? rank.get(a.id) : 500 + (TIER_DEFAULT_PRIORITY[a.tier] || 3);
+        const rb = rank.has(b.id) ? rank.get(b.id) : 500 + (TIER_DEFAULT_PRIORITY[b.tier] || 3);
+        return ra - rb;
+      });
+    }
+
+    function getChannelProducts() {
+      const cfg = activeByAccount[activeAccountKey];
+      const byId = new Map(PRODUCTS.map((p) => [p.id, p]));
+      const ownAll = getOrderedProducts().filter((p) => p.owner === activeAccountKey);
+      if (cfg && Array.isArray(cfg.skus) && cfg.skus.length) {
+        const seen = new Set();
+        const list = [];
+        for (const id of cfg.skus) {
+          const item = byId.get(id);
+          if (item && !seen.has(item.id)) {
+            seen.add(item.id);
+            list.push(item);
+          }
+        }
+        for (const item of ownAll) {
+          if (!seen.has(item.id)) {
+            seen.add(item.id);
+            list.push(item);
+          }
+        }
+        return list.sort((a, b) => {
+          const aRet = a.tier === 'RETIRED_COLD_SCROLL' ? 1 : 0;
+          const bRet = b.tier === 'RETIRED_COLD_SCROLL' ? 1 : 0;
+          return aRet - bRet;
+        });
+      }
+      return ownAll;
+    }
+
+    function normalizeSearchToken(raw) {
+      return String(raw || '')
+        .trim()
+        .toLowerCase()
+        .replace(/^["'“”‘’#@?]+|["'“”‘’!?.,;:]+$/g, '')
+        .replace(/\s+/g, ' ');
+    }
+
+    function scoreProductsByQuery(orderedList, rawQuery) {
+      const q = normalizeSearchToken(rawQuery);
+      if (!q || q === 'all') return orderedList;
+      const qCompact = q.replace(/[\s_-]+/g, '');
+      const scored = [];
+      for (let i = 0; i < orderedList.length; i++) {
+        const p = orderedList[i];
+        const idLc = p.id.toLowerCase();
+        const kwLc = p.keyword.toLowerCase();
+        const kwAliases = (p.keywordAliases || []).map((x) => x.toLowerCase());
+        const aliases = (p.aliases || []).map((x) => x.toLowerCase());
+        const titleLc = p.title.toLowerCase();
+        const descLc = p.desc.toLowerCase();
+        let score = 0;
+
+        if (kwLc === q || kwLc === qCompact || idLc === q || idLc === qCompact) {
+          score = 100;
+        } else if (kwAliases.includes(q) || kwAliases.includes(qCompact)) {
+          score = 92;
+        } else if (aliases.includes(q) || aliases.includes(qCompact)) {
+          score = 78;
+        } else if (qCompact.length >= 3 && (kwLc.startsWith(qCompact) || kwAliases.some((k) => k.startsWith(qCompact)))) {
+          score = 60;
+        } else if (q.length >= 3 && aliases.some((a) => a.startsWith(q) || a.includes(q))) {
+          score = 42;
+        } else if (q.length >= 3 && (titleLc.includes(q) || descLc.includes(q))) {
+          score = 25;
+        }
+
+        if (score > 0) {
+          scored.push({ p, score, rankIdx: i });
+        }
+      }
+      scored.sort((a, b) => b.score - a.score || a.rankIdx - b.rankIdx);
+      return scored.map((x) => x.p);
+    }
+    window.matchProductsByQuery = (rawQuery) => scoreProductsByQuery(getOrderedProducts(), rawQuery);
+
+    function renderChips() {
+      const baseList = (isChannelLanding && !showAllAcrossChannels ? getChannelProducts() : getOrderedProducts()).filter(
+        (p) => p.tier !== 'RETIRED_COLD_SCROLL'
+      );
+      const clean = normalizeSearchToken(currentFilter);
+      chipBar.innerHTML = [
+        `<button class="chip ${!clean || clean === 'all' ? 'active' : ''}" data-kw="all" type="button">${isChannelLanding && !showAllAcrossChannels ? activeChannel.handle + ' picks' : 'All picks'}</button>`,
+        ...baseList.map((p) => {
+          const isAct = clean === p.id.toLowerCase() || clean === p.keyword.toLowerCase() || (p.keywordAliases || []).includes(clean);
+          return `<button class="chip ${isAct ? 'active' : ''}" data-kw="${p.keyword}" type="button">${p.keyword}</button>`;
+        }),
+      ].join('');
+    }
+
+    function renderDecisionToolHtml(p) {
+      if (!p.tool) return '';
+      if (p.tool.type === 'fitment') {
+        const idx = toolState[p.id]?.optIdx ?? 0;
+        const opt = p.tool.options[idx] || p.tool.options[0];
+        const altHref = opt.altAsin
+          ? `https://www.amazon.com/dp/${opt.altAsin}?tag=${encodeURIComponent(ACTIVE_TAG)}&linkCode=ll1`
+          : '';
+        return `
+          <div class="decision-box" data-tool-sku="${p.id}">
+            <div class="decision-head">
+              <span>${p.tool.title}</span>
+              <span class="decision-tag">Fit Helper</span>
+            </div>
+            <div class="opt-btns">
+              ${p.tool.options
+                .map(
+                  (o, i) =>
+                    `<button type="button" class="opt-btn ${i === idx ? 'active' : ''}" data-fit-sku="${p.id}" data-fit-idx="${i}">${o.label}</button>`
+                )
+                .join('')}
+            </div>
+            <div class="verdict-box ${opt.ok ? 'ok' : 'tip'}">
+              <div>${opt.verdict}</div>
+              ${
+                altHref
+                  ? `<a class="verdict-alt-btn" data-sku="${opt.altSku || p.id}" data-asin="${opt.altAsin}" href="${altHref}" target="_blank" rel="noopener sponsored">${opt.altTitle}</a>`
+                  : ''
+              }
+            </div>
+          </div>
+        `;
+      }
+      if (p.tool.type === 'roi') {
+        const st = toolState[p.id] || { freq: p.tool.freqDefault };
+        toolState[p.id] = st;
+        const yearlyUnits = Math.round(st.freq * 52);
+        return `
+          <div class="decision-box" data-tool-sku="${p.id}">
+            <div class="decision-head">
+              <span>${p.tool.title}</span>
+              <span class="decision-tag">Routine Math</span>
+            </div>
+            <div class="calc-row">
+              <span class="calc-label">${p.tool.freqLabel}</span>
+              <div class="stepper">
+                <button type="button" class="step-btn" data-roi-sku="${p.id}" data-roi-dir="-1">−</button>
+                <span class="step-val">${st.freq}</span>
+                <button type="button" class="step-btn" data-roi-sku="${p.id}" data-roi-dir="1">+</button>
+              </div>
+            </div>
+            <div class="calc-result">
+              <div><strong>Annual output:</strong> ~${yearlyUnits.toLocaleString('en-US')} ${p.tool.unitLabel || 'uses/yr'} at home</div>
+              <div style="margin-top:2px;">${p.tool.note}</div>
+            </div>
+          </div>
+        `;
+      }
+      return '';
+    }
+
+    function getPrimaryHeroCtaText() {
+      return isMobileClient
+        ? 'Open in Amazon App (Check Live Price & Deal) →'
+        : 'View Live Price & Reviews on Amazon →';
+    }
+
+    function getGridCtaText() {
+      return isMobileClient ? 'Open in Amazon App →' : 'View Live Price on Amazon →';
+    }
+
+    function renderHeroCard(hero, badgePrefix = '') {
+      const regionStore = visitorCountry !== 'US' ? REGIONAL_STORES[visitorCountry] || null : null;
+      const dpUrl = `https://www.amazon.com/dp/${hero.asin}?tag=${encodeURIComponent(ACTIVE_TAG)}&linkCode=ll1`;
+      const searchUrl = `https://www.amazon.com/s?k=${hero.searchQuery}&tag=${encodeURIComponent(ACTIVE_TAG)}&linkCode=ll1`;
+      const regionalUrl = regionStore
+        ? `https://${regionStore.host}/s?k=${hero.searchQuery}${regionStore.tag ? `&tag=${regionStore.tag}` : ''}`
+        : '';
+      const tagLabel = badgePrefix
+        ? `${badgePrefix} · ${hero.keyword}`
+        : activeTags[hero.id]
+          ? `${activeTags[hero.id]} · ${hero.keyword}`
+          : `Code: ${hero.keyword}`;
+      const isOpen = openAccordions.has(hero.id) ? 'open' : '';
+
+      return `
+        <article class="featured-card" data-hero-sku="${hero.id}">
+          <div class="featured-top">
+            <a class="thumb-box" data-sku="${hero.id}" data-asin="${hero.asin}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
+              <img src="${assetUrl(hero.thumb)}" alt="${hero.title}" loading="eager" />
+            </a>
+            <div>
+              <div class="pill-row">
+                <span class="kw-pill hot">${tagLabel}</span>
+                <span class="live-pill">Prime Eligible • Live Price</span>
+              </div>
+              <h2 class="card-title">${hero.title}</h2>
+              <p class="card-desc">${hero.desc}</p>
+            </div>
+          </div>
+          <div class="cta-group">
+            <a class="btn-amazon" data-sku="${hero.id}" data-asin="${hero.asin}" href="${dpUrl}" target="_blank" rel="noopener sponsored">${getPrimaryHeroCtaText()}</a>
+            ${
+              regionalUrl
+                ? `<a class="alt-link" data-sku="${hero.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Or check ${regionStore.label} →</a>`
+                : `<a class="alt-link" data-sku="${hero.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${hero.altLabel}</a>`
+            }
+          </div>
+          <details class="specs-accordion" data-acc-sku="${hero.id}" ${isOpen}>
+            <summary>Quick Fitment &amp; Spec Guide (Optional)</summary>
+            <div class="featured-notes">
+              <div><strong>Best for:</strong> ${hero.bestFor}</div>
+              <div><strong>How to use:</strong> ${hero.howToUse}</div>
+              <div><strong>Buying note:</strong> ${hero.buyingNote}</div>
+            </div>
+            ${renderDecisionToolHtml(hero)}
+          </details>
+        </article>
+      `;
+    }
+
+    function renderGridCard(p, idx) {
+      const dpUrl = `https://www.amazon.com/dp/${p.asin}?tag=${encodeURIComponent(ACTIVE_TAG)}&linkCode=ll1`;
+      const regionStore = visitorCountry !== 'US' ? REGIONAL_STORES[visitorCountry] || null : null;
+      const regionalUrl = regionStore
+        ? `https://${regionStore.host}/s?k=${p.searchQuery}${regionStore.tag ? `&tag=${regionStore.tag}` : ''}`
+        : '';
+      const tagText = activeTags[p.id] ? `${activeTags[p.id]} · ${p.keyword}` : `Code: ${p.keyword}`;
+      const isHot = idx < 2 || Boolean(activeTags[p.id]);
+      return `
+        <article class="grid-card ${idx < 2 ? 'rank-top' : ''}" data-grid-sku="${p.id}">
+          <a class="grid-thumb" data-sku="${p.id}" data-asin="${p.asin}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
+            <img src="${assetUrl(p.thumb)}" alt="${p.title}" loading="${idx < 4 ? 'eager' : 'lazy'}" />
+            <span class="thumb-tag ${isHot ? 'hot' : ''}">${tagText}</span>
+          </a>
+          <div class="grid-body">
+            <div class="grid-live-badge">Prime Eligible • Live Price</div>
+            <h2 class="grid-title">${p.title}</h2>
+            <details class="guide-details">
+              <summary>Quick specs &amp; fit note</summary>
+              <div class="guide-notes">
+                <div><strong>Best for:</strong> ${p.bestFor}</div>
+                <div><strong>How to use:</strong> ${p.howToUse}</div>
+                <div><strong>Buying note:</strong> ${p.buyingNote}</div>
+              </div>
+            </details>
+            <div class="grid-cta">
+              <a class="btn-amazon" data-sku="${p.id}" data-asin="${p.asin}" href="${dpUrl}" target="_blank" rel="noopener sponsored">${getGridCtaText()}</a>
+              ${regionalUrl ? `<a class="alt-link" data-sku="${p.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Also on ${regionStore.label}</a>` : ''}
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function render(filterText = '') {
+      currentFilter = filterText || '';
+      const q = normalizeSearchToken(currentFilter);
+      clearBtn.style.display = q ? 'flex' : 'none';
+      const ordered = getOrderedProducts();
+      const isFiltered = Boolean(q && q !== 'all');
+
+      if (isFiltered) {
+        const matched = scoreProductsByQuery(ordered, q);
+        if (matched.length === 0) {
+          heroContainer.innerHTML = '';
+          gridContainer.innerHTML = '';
+          sectionNote.style.display = 'none';
+          emptyState.style.display = 'block';
+          return;
+        }
+        emptyState.style.display = 'none';
+        heroContainer.innerHTML = renderHeroCard(matched[0], 'Exact Match');
+        const others = matched.slice(1);
+        let gridHtml = '';
+        if (others.length > 0) {
+          sectionNote.style.display = 'flex';
+          sectionLeft.textContent = `Related picks (${others.length})`;
+          gridHtml += `<div class="shop-grid">${others.map((p, i) => renderGridCard(p, i + 1)).join('')}</div>`;
+        } else {
+          sectionNote.style.display = 'none';
+        }
+        gridHtml += `<div class="more-bar"><button class="reset-btn" data-reset-all="1" type="button">Back to ${isChannelLanding && !showAllAcrossChannels ? activeChannel.handle + ' picks' : 'all ' + PRODUCTS.length + ' guides'}</button></div>`;
+        gridContainer.innerHTML = gridHtml;
+        return;
+      }
+
+      emptyState.style.display = 'none';
+
+      if (isChannelLanding && !showAllAcrossChannels) {
+        const chItems = getChannelProducts();
+        if (chItems.length > 0) {
+          heroContainer.innerHTML = renderHeroCard(chItems[0], activeTags[chItems[0].id] || 'Top Pick');
+          const restOwn = chItems.slice(1);
+          let gridHtml = '';
+          if (restOwn.length > 0) {
+            sectionNote.style.display = 'flex';
+            sectionLeft.textContent = `More from ${activeChannel.handle} (${restOwn.length})`;
+            gridHtml += `<div class="shop-grid">${restOwn.map((p, i) => renderGridCard(p, i)).join('')}</div>`;
+          } else {
+            sectionNote.style.display = 'none';
+          }
+          const otherCount = PRODUCTS.length - chItems.length;
+          if (otherCount > 0) {
+            gridHtml += `<div class="more-bar"><button class="reset-btn" data-expand-all="1" type="button">Browse ${otherCount} more home &amp; auto picks across channels</button></div>`;
+          }
+          gridContainer.innerHTML = gridHtml;
+          return;
+        }
+      }
+
+      if (ordered.length > 0) {
+        heroContainer.innerHTML = renderHeroCard(ordered[0], activeTags[ordered[0].id] || 'Top Pick');
+        const rest = ordered.slice(1);
+        sectionNote.style.display = rest.length > 0 ? 'flex' : 'none';
+        sectionLeft.textContent = `All ${PRODUCTS.length} Reels product guides`;
+        gridContainer.innerHTML = rest.length > 0 ? `<div class="shop-grid">${rest.map((p, i) => renderGridCard(p, i)).join('')}</div>` : '';
+      }
+    }
+
+    function setFilter(val) {
+      currentFilter = (val || '').trim();
+      renderChips();
+      render(currentFilter);
+    }
+
+    kwInput.addEventListener('input', (e) => setFilter(e.target.value));
+
+    clearBtn.addEventListener('click', () => {
+      kwInput.value = '';
+      setFilter('');
+      kwInput.focus();
+    });
+
+    document.getElementById('resetSearch').addEventListener('click', () => {
+      kwInput.value = '';
+      setFilter('');
+    });
+
+    chipBar.addEventListener('click', (e) => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      const kw = btn.dataset.kw;
+      kwInput.value = kw === 'all' ? '' : kw;
+      setFilter(kw === 'all' ? '' : kw);
+    });
+
+    heroContainer.addEventListener(
+      'toggle',
+      (e) => {
+        const det = e.target;
+        if (det && det.matches && det.matches('details[data-acc-sku]')) {
+          const sku = det.getAttribute('data-acc-sku');
+          if (det.open) openAccordions.add(sku);
+          else openAccordions.delete(sku);
+        }
+      },
+      true
+    );
+
+    const initialKw = params.get('k') || params.get('kw') || window.location.hash.replace('#', '');
+    if (initialKw) {
+      kwInput.value = initialKw;
+      setFilter(initialKw);
+    } else {
+      setFilter('');
+    }
+
+    fetch(assetUrl('order.json'), { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((cfg) => {
+        if (!cfg || !Array.isArray(cfg.order) || !cfg.order.length) return;
+        const changed =
+          cfg.order.join(',') !== activeOrder.join(',') ||
+          JSON.stringify(cfg.byAccount || {}) !== JSON.stringify(activeByAccount);
+        activeOrder = cfg.order;
+        if (cfg.tags && typeof cfg.tags === 'object') activeTags = cfg.tags;
+        if (cfg.byAccount && typeof cfg.byAccount === 'object') activeByAccount = cfg.byAccount;
+        if (changed) {
+          renderChips();
+          render(currentFilter);
+        }
+      })
+      .catch(() => {});
+
+    // Zero-blocking telemetry via sendBeacon + keepalive GET (never blocks userActivation!)
+    const METRIC_BASE = 'https://abacus.jasoncameron.dev/hit/norafinds0d8_live';
+    const noTrack = params.get('notrack') === '1';
+    const BOT_UA_RE = /bot|crawl|spider|slurp|facebookexternalhit|facebot|meta-external|whatsapp|telegrambot|twitterbot|linkedinbot|discordbot|headless|phantom|puppeteer|playwright|lighthouse|pagespeed|curl|wget|python|go-http|axios|node-fetch|ahrefs|semrush|bingpreview|applebot/i;
+
+    function resolveTrafficSource() {
+      const rawSrc = (params.get('src') || params.get('utm_source') || '').trim().toLowerCase();
+      if (rawSrc === 'dm' || rawSrc === 'comment' || rawSrc === 'autodm') return 'dm';
+      if (rawSrc === 'story' || rawSrc === 'ig_story') return 'story';
+      if (rawSrc === 'bio' || rawSrc === 'ig' || rawSrc === 'profile') return 'bio';
+      if (rawSrc === 'tk' || rawSrc === 'tiktok') return 'tk';
+      const ref = (document.referrer || '').toLowerCase();
+      if (ref.includes('instagram.com')) return initialKw ? 'dm' : 'bio';
+      if (ref.includes('tiktok.com')) return 'tk';
+      return initialKw ? 'dm' : 'bio';
+    }
+    const trafficSource = resolveTrafficSource();
+    const trafficAccount = activeAccountKey;
+    const cleanTagKey = ACTIVE_TAG.replace(/[^a-z0-9]/gi, '').toLowerCase();
+
+    function isLikelyBot() {
+      if (noTrack) return true;
+      if (navigator.webdriver) return true;
+      const ua = navigator.userAgent || '';
+      if (!ua || BOT_UA_RE.test(ua)) return true;
+      return false;
+    }
+
+    function getShanghaiDayKey() {
+      return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
+    }
+
+    function hitMetricSync(key) {
+      if (isLikelyBot()) return;
+      const url = `${METRIC_BASE}/${key}`;
+      try {
+        if (typeof navigator.sendBeacon === 'function') {
+          navigator.sendBeacon(url);
+        }
+      } catch {}
+      try {
+        fetch(url, {
+          method: 'GET',
+          mode: 'cors',
+          keepalive: true,
+          cache: 'no-store',
+        }).catch(() => {});
+      } catch {}
+    }
+
+    const recordedTools = new Set();
+    function recordToolInteract(sku) {
+      if (!sku || recordedTools.has(sku)) return;
+      recordedTools.add(sku);
+      hitMetricSync('tool_use_' + sku);
+      hitMetricSync('tool_use_total');
+      hitMetricSync('tool_acc_' + trafficAccount);
+    }
+
+    function handleInteractiveControls(e) {
+      if (e.target.closest('[data-reset-all]')) {
+        kwInput.value = '';
+        setFilter('');
+        return true;
+      }
+      if (e.target.closest('[data-expand-all]')) {
+        showAllAcrossChannels = true;
+        renderChips();
+        render(currentFilter);
+        return true;
+      }
+      const fitBtn = e.target.closest('[data-fit-sku]');
+      if (fitBtn) {
+        const sku = fitBtn.getAttribute('data-fit-sku');
+        const idx = Number(fitBtn.getAttribute('data-fit-idx')) || 0;
+        openAccordions.add(sku);
+        toolState[sku] = { ...(toolState[sku] || {}), optIdx: idx };
+        recordToolInteract(sku);
+        render(currentFilter);
+        return true;
+      }
+      const roiBtn = e.target.closest('[data-roi-sku]');
+      if (roiBtn) {
+        const sku = roiBtn.getAttribute('data-roi-sku');
+        const dir = Number(roiBtn.getAttribute('data-roi-dir')) || 0;
+        const prod = PRODUCTS.find((x) => x.id === sku);
+        if (prod && prod.tool && prod.tool.type === 'roi') {
+          openAccordions.add(sku);
+          const cur = toolState[sku] || { freq: prod.tool.freqDefault };
+          cur.freq = Math.min(prod.tool.freqMax, Math.max(prod.tool.freqMin, cur.freq + dir));
+          toolState[sku] = cur;
+          recordToolInteract(sku);
+          render(currentFilter);
+        }
+        return true;
+      }
+      return false;
+    }
+
+    let lastClickKey = '';
+    let lastClickTs = 0;
+
+    function handleAmazonLinkClick(e) {
+      if (handleInteractiveControls(e)) return;
+      const link = e.target.closest('a[data-sku]');
+      if (!link) return;
+      const sku = link.getAttribute('data-sku');
+      const href = link.getAttribute('href');
+      const asin = link.getAttribute('data-asin') || '';
+      const isRegional = Boolean(link.getAttribute('data-region'));
+      if (!sku || !href) return;
+
+      const now = Date.now();
+      const clickKey = sku + ':' + href;
+      const isDupTap = clickKey === lastClickKey && now - lastClickTs < 800;
+      lastClickKey = clickKey;
+      lastClickTs = now;
+
+      if (!isDupTap) {
+        const dayKey = getShanghaiDayKey();
+        hitMetricSync('click_' + sku);
+        hitMetricSync('clicks_total');
+        hitMetricSync('clicks_' + dayKey);
+        hitMetricSync('clicks_src_' + trafficSource);
+        hitMetricSync('clicks_acc_' + trafficAccount);
+        hitMetricSync('clicks_tag_' + cleanTagKey);
+        if (expGroup) hitMetricSync('clicks_exp_' + expGroup);
+        if (countryResolved) {
+          if (visitorCountry === 'US') {
+            hitMetricSync('clicks_us');
+            hitMetricSync('clicks_us_acc_' + trafficAccount);
+          } else {
+            hitMetricSync('clicks_non_us');
+          }
+        }
+      }
+
+      const isPlainClick =
+        e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
+      if (!isPlainClick || !asin || isRegional) return;
+
+      const jump = buildAmazonJumpTargets(asin, ACTIVE_TAG, navigator.userAgent, navigator.maxTouchPoints);
+      if (jump.platform === 'android') {
+        e.preventDefault();
+        window.location.href = jump.primaryUri;
+      } else if (jump.platform === 'ios') {
+        e.preventDefault();
+        let appBackgrounded = false;
+        const onVis = () => {
+          if (document.visibilityState === 'hidden') appBackgrounded = true;
+        };
+        const onHide = () => {
+          appBackgrounded = true;
+        };
+        const cleanup = () => {
+          document.removeEventListener('visibilitychange', onVis);
+          window.removeEventListener('pagehide', onHide);
+        };
+        document.addEventListener('visibilitychange', onVis);
+        window.addEventListener('pagehide', onHide);
+        // Synchronous same-frame jump preserves WKWebView userActivation!
+        window.location.href = jump.primaryUri;
+        setTimeout(() => {
+          cleanup();
+          if (!appBackgrounded && document.visibilityState !== 'hidden') {
+            window.location.href = jump.fallbackUri;
+          }
+        }, 1450);
+      }
+      // Desktop: native <a target="_blank"> opens jump.webUrl cleanly with zero blocking
+    }
+
+    heroContainer.addEventListener('click', handleAmazonLinkClick);
+    gridContainer.addEventListener('click', handleAmazonLinkClick);
+
+    let countryResolved = false;
+    const countryPromise = (async () => {
+      try {
+        const cached = sessionStorage.getItem('nf_cc');
+        if (cached && /^[A-Z]{2}$/.test(cached)) {
+          visitorCountry = cached;
+          countryResolved = true;
+          return cached;
+        }
+      } catch {}
+      try {
+        const ac = new AbortController();
+        const tid = setTimeout(() => ac.abort(), 1600);
+        const r = await fetch('https://api.country.is/', { signal: ac.signal, cache: 'no-store' });
+        clearTimeout(tid);
+        if (r.ok) {
+          const j = await r.json();
+          const cc = String(j?.country || '').trim().toUpperCase();
+          if (/^[A-Z]{2}$/.test(cc)) {
+            visitorCountry = cc;
+            countryResolved = true;
+            try { sessionStorage.setItem('nf_cc', cc); } catch {}
+            if (cc !== 'US' && REGIONAL_STORES[cc]) {
+              const bar = document.getElementById('regionBar');
+              if (bar) {
+                bar.innerHTML = `Outside the US? Primary buttons open <strong>Amazon US</strong>, plus a local <strong>${REGIONAL_STORES[cc].label}</strong> link on each guide.`;
+                bar.style.display = 'block';
+              }
+              render(currentFilter);
+            }
+            return cc;
+          }
+        }
+      } catch {}
+      return visitorCountry;
+    })();
+
+    async function recordPageview() {
+      if (isLikelyBot() || document.visibilityState !== 'visible') return;
+      const dayKey = getShanghaiDayKey();
+      const pvGuardKey = 'nf_pv_' + dayKey + '_' + trafficAccount;
+      try {
+        if (sessionStorage.getItem(pvGuardKey)) return;
+        sessionStorage.setItem(pvGuardKey, '1');
+      } catch {}
+      hitMetricSync('pageview');
+      hitMetricSync('pv_' + dayKey);
+      hitMetricSync('pv_src_' + trafficSource);
+      hitMetricSync('pv_acc_' + trafficAccount);
+      hitMetricSync('pv_tag_' + cleanTagKey);
+      if (expGroup) hitMetricSync('pv_exp_' + expGroup);
+      const cc = await Promise.race([
+        countryPromise,
+        new Promise((resolve) => setTimeout(() => resolve(countryResolved ? visitorCountry : 'UNK'), 1700)),
+      ]);
+      if (cc === 'US') {
+        hitMetricSync('pv_us');
+        hitMetricSync('pv_us_acc_' + trafficAccount);
+      } else if (cc && cc !== 'UNK') {
+        hitMetricSync('pv_non_us');
+        if (['CA', 'GB', 'AU', 'IN', 'IR', 'TR', 'DE'].includes(cc)) {
+          hitMetricSync('pv_cc_' + cc.toLowerCase());
+        }
+      }
+    }
+
+    if (!isLikelyBot()) {
+      if (document.visibilityState === 'visible') {
+        recordPageview();
+      } else {
+        document.addEventListener(
+          'visibilitychange',
+          () => {
+            if (document.visibilityState === 'visible') recordPageview();
+          },
+          { once: true }
+        );
+      }
+    }
+  </script>
 </body>
 </html>
