@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 13:46（沪）",
+  "updatedAt": "2026-12-14 14:16（沪）",
   "sortRule": "d2h DESC -> d6h DESC -> d24h DESC -> latestPostedTs DESC -> views DESC -> nextScheduledTs ASC",
   "order": [
     "scratch",
@@ -17,11 +17,11 @@
     "mug",
     "balm",
     "mold",
-    "wood",
-    "thera",
-    "pet",
-    "screen",
     "groom",
+    "wood",
+    "pet",
+    "thera",
+    "screen",
     "glass",
     "cafe",
     "creami",
@@ -72,8 +72,8 @@
       "heroSku": "glow",
       "skus": [
         "glow",
-        "thera",
-        "groom"
+        "groom",
+        "thera"
       ]
     }
   },
@@ -103,7 +103,7 @@
       "id": "vac",
       "d2h": 0,
       "d6h": 13,
-      "d24h": 18629,
+      "d24h": 18209,
       "views": 18663
     },
     {
@@ -117,7 +117,7 @@
       "id": "spray",
       "d2h": 0,
       "d6h": 2,
-      "d24h": 1376,
+      "d24h": 1175,
       "views": 26906
     }
   ]
