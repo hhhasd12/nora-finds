@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 11:00（沪）",
+  "updatedAt": "2026-12-15 12:01（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "spray",
@@ -20,14 +20,14 @@
     "wood",
     "tape",
     "mold",
-    "foam",
     "chop",
-    "pet",
-    "scan",
+    "foam",
     "steam",
+    "pet",
     "glass",
     "rust",
     "drain",
+    "scan",
     "thera",
     "tineco",
     "gb70",
@@ -64,8 +64,8 @@
         "tape",
         "mold",
         "foam",
-        "pet",
         "steam",
+        "pet",
         "glass",
         "rust",
         "drain",
@@ -108,18 +108,18 @@
       "id": "spray",
       "keyword": "SPRAY",
       "tier": "A_IMPULSE_COOKIE",
-      "d2h": 3,
-      "d6h": 12,
-      "d24h": 104,
-      "views": 27010
+      "d2h": 2,
+      "d6h": 13,
+      "d24h": 105,
+      "views": 27011
     },
     {
       "id": "vac",
       "keyword": "VAC",
       "tier": "S_CASH_COW",
-      "d2h": 1,
+      "d2h": 0,
       "d6h": 7,
-      "d24h": 285,
+      "d24h": 282,
       "views": 18945
     },
     {
@@ -128,7 +128,7 @@
       "tier": "S_CASH_COW",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 2,
+      "d24h": 0,
       "views": 131
     },
     {
@@ -154,9 +154,9 @@
       "keyword": "GROOM",
       "tier": "S_CASH_COW",
       "d2h": 1,
-      "d6h": 6,
-      "d24h": 25,
-      "views": 25
+      "d6h": 7,
+      "d24h": 26,
+      "views": 26
     },
     {
       "id": "bissell",
