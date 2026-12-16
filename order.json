@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 05:28（沪）",
+  "updatedAt": "2026-12-16 10:21（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "spray",
@@ -29,10 +29,10 @@
     "drain",
     "scan",
     "thera",
-    "tineco",
-    "gb70",
     "creami",
     "lock",
+    "tineco",
+    "gb70",
     "screen",
     "glow",
     "opal",
@@ -108,18 +108,18 @@
       "id": "spray",
       "keyword": "SPRAY",
       "tier": "A_IMPULSE_COOKIE",
-      "d2h": 4,
+      "d2h": 1,
       "d6h": 6,
-      "d24h": 32,
-      "views": 27030
+      "d24h": 23,
+      "views": 27032
     },
     {
       "id": "vac",
       "keyword": "VAC",
       "tier": "S_CASH_COW",
-      "d2h": 8,
-      "d6h": 28,
-      "d24h": 49,
+      "d2h": 0,
+      "d6h": 8,
+      "d24h": 42,
       "views": 18987
     },
     {
@@ -154,8 +154,8 @@
       "keyword": "GROOM",
       "tier": "S_CASH_COW",
       "d2h": 0,
-      "d6h": 2,
-      "d24h": 13,
+      "d6h": 0,
+      "d24h": 7,
       "views": 32
     },
     {
@@ -172,9 +172,9 @@
       "keyword": "PAN",
       "tier": "A_IMPULSE_COOKIE",
       "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 1611
+      "d6h": 1,
+      "d24h": 1,
+      "views": 1612
     }
   ]
 }
