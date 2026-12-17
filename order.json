@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 09:52（沪）",
+  "updatedAt": "2026-12-17 10:22（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "spray",
@@ -29,10 +29,10 @@
     "drain",
     "scan",
     "thera",
+    "creami",
     "lock",
     "tineco",
     "gb70",
-    "creami",
     "screen",
     "glow",
     "opal",
@@ -87,8 +87,8 @@
       "heroSku": "chop",
       "skus": [
         "chop",
-        "lock",
         "creami",
+        "lock",
         "opal",
         "cafe"
       ]
