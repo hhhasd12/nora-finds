@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 18:51（沪）",
+  "updatedAt": "2026-12-17 09:22（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "spray",
@@ -16,13 +16,13 @@
     "light",
     "stain",
     "scratch",
+    "steam",
     "wood",
     "mug",
-    "pet",
     "chop",
+    "pet",
     "tape",
     "mold",
-    "steam",
     "foam",
     "glass",
     "rust",
@@ -59,12 +59,12 @@
         "light",
         "stain",
         "scratch",
+        "steam",
         "wood",
         "mug",
         "pet",
         "tape",
         "mold",
-        "steam",
         "foam",
         "glass",
         "rust",
@@ -108,19 +108,19 @@
       "id": "spray",
       "keyword": "SPRAY",
       "tier": "A_IMPULSE_COOKIE",
-      "d2h": 6,
-      "d6h": 11,
-      "d24h": 27,
-      "views": 27044
+      "d2h": 0,
+      "d6h": 1,
+      "d24h": 18,
+      "views": 27050
     },
     {
       "id": "vac",
       "keyword": "VAC",
       "tier": "S_CASH_COW",
-      "d2h": 21,
-      "d6h": 32,
-      "d24h": 68,
-      "views": 19019
+      "d2h": 0,
+      "d6h": 4,
+      "d24h": 87,
+      "views": 19074
     },
     {
       "id": "dash",
@@ -155,7 +155,7 @@
       "tier": "S_CASH_COW",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 3,
+      "d24h": 0,
       "views": 32
     },
     {
@@ -171,10 +171,10 @@
       "id": "pan",
       "keyword": "PAN",
       "tier": "A_IMPULSE_COOKIE",
-      "d2h": 5,
-      "d6h": 6,
+      "d2h": 0,
+      "d6h": 0,
       "d24h": 7,
-      "views": 1618
+      "views": 1619
     }
   ]
 }
