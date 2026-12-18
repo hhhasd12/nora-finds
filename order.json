@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 10:52（沪）",
+  "updatedAt": "2026-12-18 09:19（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "spray",
@@ -29,10 +29,10 @@
     "drain",
     "scan",
     "thera",
-    "lock",
     "tineco",
     "gb70",
     "creami",
+    "lock",
     "screen",
     "glow",
     "opal",
@@ -87,8 +87,8 @@
       "heroSku": "chop",
       "skus": [
         "chop",
-        "lock",
         "creami",
+        "lock",
         "opal",
         "cafe"
       ]
@@ -110,7 +110,7 @@
       "tier": "A_IMPULSE_COOKIE",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 17,
+      "d24h": 0,
       "views": 27050
     },
     {
@@ -118,9 +118,9 @@
       "keyword": "VAC",
       "tier": "S_CASH_COW",
       "d2h": 0,
-      "d6h": 4,
-      "d24h": 87,
-      "views": 19074
+      "d6h": 0,
+      "d24h": 5,
+      "views": 19079
     },
     {
       "id": "dash",
@@ -173,7 +173,7 @@
       "tier": "A_IMPULSE_COOKIE",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 7,
+      "d24h": 0,
       "views": 1619
     }
   ]
