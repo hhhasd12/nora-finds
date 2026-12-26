@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 17:53（沪）",
+  "updatedAt": "2026-12-26 18:43（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -10,9 +10,9 @@
     "scan",
     "bed",
     "foamgun",
+    "batter",
     "scrub",
     "proscan",
-    "batter",
     "froth",
     "spray",
     "vac",
@@ -55,9 +55,9 @@
     "scan": "Featured Pick",
     "bed": "Featured Pick",
     "foamgun": "Featured Pick",
+    "batter": "Featured Pick",
     "scrub": "Featured Pick",
     "proscan": "Featured Pick",
-    "batter": "Featured Pick",
     "froth": "Featured Pick",
     "spray": "Viral Reel",
     "vac": "Viral Reel"
