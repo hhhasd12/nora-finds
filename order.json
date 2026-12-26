@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 17:23（沪）",
+  "updatedAt": "2026-12-26 17:53（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -9,9 +9,9 @@
     "blast",
     "scan",
     "bed",
+    "foamgun",
     "scrub",
     "proscan",
-    "foamgun",
     "batter",
     "froth",
     "spray",
@@ -54,9 +54,9 @@
     "blast": "Featured Pick",
     "scan": "Featured Pick",
     "bed": "Featured Pick",
+    "foamgun": "Featured Pick",
     "scrub": "Featured Pick",
     "proscan": "Featured Pick",
-    "foamgun": "Featured Pick",
     "batter": "Featured Pick",
     "froth": "Featured Pick",
     "spray": "Viral Reel",
@@ -96,8 +96,8 @@
       "skus": [
         "jump",
         "scan",
-        "proscan",
         "foamgun",
+        "proscan",
         "dash",
         "pump",
         "gb70",
@@ -192,8 +192,8 @@
       "views": 0
     },
     {
-      "id": "scrub",
-      "keyword": "SCRUB",
+      "id": "foamgun",
+      "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
