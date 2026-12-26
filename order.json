@@ -1,22 +1,30 @@
 {
-  "updatedAt": "2026-12-18 09:19（沪）",
+  "updatedAt": "2026-12-26 16:01（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
+    "stain",
+    "steam",
+    "jump",
+    "groom",
+    "blast",
+    "bed",
+    "scrub",
+    "scan",
+    "proscan",
+    "foamgun",
+    "batter",
+    "froth",
     "spray",
     "vac",
     "dash",
-    "jump",
     "pump",
-    "groom",
     "bissell",
     "pan",
     "balm",
     "crack",
     "clean",
     "light",
-    "stain",
     "scratch",
-    "steam",
     "wood",
     "mug",
     "chop",
@@ -27,7 +35,6 @@
     "glass",
     "rust",
     "drain",
-    "scan",
     "thera",
     "tineco",
     "gb70",
@@ -40,15 +47,29 @@
     "style"
   ],
   "tags": {
+    "stain": "Featured Pick",
+    "steam": "Featured Pick",
+    "jump": "Featured Pick",
+    "groom": "Featured Pick",
+    "blast": "Featured Pick",
+    "bed": "Featured Pick",
+    "scrub": "Featured Pick",
+    "scan": "Featured Pick",
+    "proscan": "Featured Pick",
+    "foamgun": "Featured Pick",
+    "batter": "Featured Pick",
+    "froth": "Featured Pick",
     "spray": "Viral Reel",
-    "vac": "Viral Reel",
-    "dash": "Top Pick",
-    "jump": "Top Pick"
+    "vac": "Viral Reel"
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "spray",
+      "heroSku": "steam",
       "skus": [
+        "steam",
+        "blast",
+        "bed",
+        "scrub",
         "spray",
         "vac",
         "bissell",
@@ -57,9 +78,7 @@
         "crack",
         "clean",
         "light",
-        "stain",
         "scratch",
-        "steam",
         "wood",
         "mug",
         "pet",
@@ -73,19 +92,23 @@
       ]
     },
     "wyattfox901": {
-      "heroSku": "dash",
+      "heroSku": "jump",
       "skus": [
-        "dash",
         "jump",
-        "pump",
         "scan",
+        "proscan",
+        "foamgun",
+        "dash",
+        "pump",
         "gb70",
         "screen"
       ]
     },
-    "sharon348279": {
-      "heroSku": "chop",
+    "donna790565": {
+      "heroSku": "batter",
       "skus": [
+        "batter",
+        "froth",
         "chop",
         "creami",
         "lock",
@@ -93,9 +116,10 @@
         "cafe"
       ]
     },
-    "zanekelly90": {
-      "heroSku": "groom",
+    "kennethturner8115540": {
+      "heroSku": "stain",
       "skus": [
+        "stain",
         "groom",
         "thera",
         "glow",
@@ -105,76 +129,76 @@
   },
   "topMomentum": [
     {
-      "id": "spray",
-      "keyword": "SPRAY",
-      "tier": "A_IMPULSE_COOKIE",
+      "id": "stain",
+      "keyword": "STAIN",
+      "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 27050
+      "views": 1355
     },
     {
-      "id": "vac",
-      "keyword": "VAC",
-      "tier": "S_CASH_COW",
+      "id": "steam",
+      "keyword": "STEAM",
+      "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 0,
-      "d24h": 5,
-      "views": 19079
-    },
-    {
-      "id": "dash",
-      "keyword": "DASH",
-      "tier": "S_CASH_COW",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 131
+      "d6h": 495,
+      "d24h": 495,
+      "views": 1237
     },
     {
       "id": "jump",
       "keyword": "JUMP",
-      "tier": "S_CASH_COW",
+      "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
       "views": 126
     },
     {
-      "id": "pump",
-      "keyword": "PUMP",
-      "tier": "S_CASH_COW",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 113
-    },
-    {
       "id": "groom",
       "keyword": "GROOM",
-      "tier": "S_CASH_COW",
+      "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
       "views": 32
     },
     {
-      "id": "bissell",
-      "keyword": "SPOT",
-      "tier": "S_CASH_COW",
+      "id": "blast",
+      "keyword": "BLAST",
+      "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
       "views": 0
     },
     {
-      "id": "pan",
-      "keyword": "PAN",
-      "tier": "A_IMPULSE_COOKIE",
+      "id": "bed",
+      "keyword": "BED",
+      "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 1619
+      "views": 0
+    },
+    {
+      "id": "scrub",
+      "keyword": "SCRUB",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 0,
+      "views": 0
+    },
+    {
+      "id": "scan",
+      "keyword": "SCAN",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 0,
+      "views": 0
     }
   ]
 }

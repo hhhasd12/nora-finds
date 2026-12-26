@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Zane Kelly · Pet & Recovery Gear | Nora Finds</title>
+  <title>Kenneth · Pet & Home Rescue Gear | Nora Finds</title>
   <meta name="description" content="Exact Amazon picks, quick fitment checks, and practical buying guides featured on our Instagram Reels channels." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -571,11 +571,13 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 8px;
       font-size: 11.5px;
       font-weight: 600;
       color: var(--ink-muted);
       margin: 6px 0 8px;
       padding: 0 2px;
+      white-space: nowrap;
     }
 
     /* 2-Column Shop Grid */
@@ -614,6 +616,17 @@
       height: 100%;
       object-fit: cover;
       display: block;
+    }
+
+    .grid-thumb.clean-white {
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .grid-thumb img.contain-thumb {
+      object-fit: contain;
+      padding: 8px;
+      background: #FFFFFF;
     }
 
     .thumb-tag {
@@ -777,12 +790,12 @@
     <header>
       <div class="profile-head">
         <div class="avatar">
-          <img id="channelAvatar" src="../thumbs/b5_groom.jpg" alt="Channel avatar" />
+          <img id="channelAvatar" src="../thumbs/archer_groom.jpg" alt="Channel avatar" />
         </div>
         <div class="profile-meta">
           <div class="profile-title-row">
-            <h1 id="channelName">Zane Kelly · Pet &amp; Recovery Gear</h1>
-            <a id="channelHandle" class="profile-handle" href="https://www.instagram.com/zanekelly90/" target="_blank" rel="noopener">@zanekelly90</a>
+            <h1 id="channelName">Kenneth · Pet &amp; Home Rescue Gear</h1>
+            <a id="channelHandle" class="profile-handle" href="https://www.instagram.com/kennethturner8115540/" target="_blank" rel="noopener">@kennethturner8115540</a>
           </div>
         </div>
       </div>
@@ -796,7 +809,7 @@
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
-        <input id="kwInput" class="search-input" type="search" placeholder="Enter Reel code (SPOT, PUMP, PINT, VAC, RELIEF...)" autocomplete="off" />
+        <input id="kwInput" class="search-input" type="search" placeholder="Type video # or code (#01, BLAST, STEAM, SCAN, GROOM...)" autocomplete="off" />
         <button id="clearBtn" class="clear-btn" type="button" aria-label="Clear search">&times;</button>
       </div>
     </section>
@@ -806,8 +819,8 @@
     <div class="chips" id="chipBar"></div>
 
     <div class="section-note" id="sectionNote">
-      <span id="sectionLeft">More Reels picks</span>
-      <span>Live pricing on Amazon</span>
+      <span id="sectionLeft">As Seen In Videos</span>
+      <span>Tap photo → Amazon</span>
     </div>
 
     <section id="gridContainer" aria-label="More recommended Amazon products"></section>
@@ -833,37 +846,37 @@
     const CHANNEL_PROFILES = {
       norasimmons105: {
         key: 'norasimmons105',
-        name: 'Nora Simmons · Home & Auto Picks',
+        name: 'Nora Simmons · Home & Deep Clean Picks',
         handle: '@norasimmons105',
         igUrl: 'https://www.instagram.com/norasimmons105/',
-        avatar: 'thumbs/s_spot.jpg',
+        avatar: 'thumbs/archer_steam.jpg',
         tag: 'norafinds0d8-20',
         pipelineTrack: 'creative_us',
       },
       wyattfox901: {
         key: 'wyattfox901',
-        name: 'Wyatt Fox · Roadside & Auto Tech',
+        name: 'Wyatt Fox · Garage & Auto Tech',
         handle: '@wyattfox901',
         igUrl: 'https://www.instagram.com/wyattfox901/',
-        avatar: 'thumbs/s_pump.jpg',
+        avatar: 'thumbs/archer_scan.jpg',
         tag: 'wyattauto-20',
         pipelineTrack: 'creative_us',
       },
-      sharon348279: {
-        key: 'sharon348279',
-        name: 'Sharon · Smart Kitchen & Home Picks',
-        handle: '@sharon348279',
-        igUrl: 'https://www.instagram.com/sharon348279/',
-        avatar: 'thumbs/b5_creami.jpg',
+      donna790565: {
+        key: 'donna790565',
+        name: 'Donna · Smart Kitchen & Daily Finds',
+        handle: '@donna790565',
+        igUrl: 'https://www.instagram.com/donna790565/',
+        avatar: 'thumbs/archer_batter.jpg',
         tag: 'noahhome08-20',
         pipelineTrack: 'commerce_us',
       },
-      zanekelly90: {
-        key: 'zanekelly90',
-        name: 'Zane Kelly · Pet & Recovery Gear',
-        handle: '@zanekelly90',
-        igUrl: 'https://www.instagram.com/zanekelly90/',
-        avatar: 'thumbs/b5_groom.jpg',
+      kennethturner8115540: {
+        key: 'kennethturner8115540',
+        name: 'Kenneth · Pet & Home Rescue Gear',
+        handle: '@kennethturner8115540',
+        igUrl: 'https://www.instagram.com/kennethturner8115540/',
+        avatar: 'thumbs/archer_groom.jpg',
         tag: 'zanewell-20',
         pipelineTrack: 'creative_us',
       },
@@ -893,6 +906,8 @@
       const s = String(raw || '').trim().toLowerCase().replace(/^@/, '').replace(/[^a-z0-9_]/g, '');
       if (s === 'wyatt' || s.startsWith('wyattfox')) return 'wyattfox901';
       if (
+        s === 'donna' ||
+        s.startsWith('donna790') ||
         s === 'sharon' ||
         s.startsWith('sharon348') ||
         s === 'commerce' ||
@@ -904,9 +919,9 @@
         s === 'noah' ||
         s.startsWith('noahwilliams')
       ) {
-        return 'sharon348279';
+        return 'donna790565';
       }
-      if (s === 'zane' || s.startsWith('zanekelly')) return 'zanekelly90';
+      if (s === 'kenneth' || s.startsWith('kennethturner') || s === 'zane' || s.startsWith('zanekelly')) return 'kennethturner8115540';
       if (s === 'nora' || s.startsWith('norasimmons')) return 'norasimmons105';
       return '';
     }
@@ -930,7 +945,7 @@
       const rawExp = String(qParams.get('exp') || '').trim().toLowerCase();
       const expGroup = EXP_TAGS[rawExp] ? (EXP_TAGS[rawExp] === 'expactrl-20' ? 'a' : 'b') : '';
       const tag = EXP_TAGS[rawExp] || channel.tag || 'norafinds0d8-20';
-      const pipelineTrack = channel.pipelineTrack || (accountKey === 'sharon348279' ? 'commerce_us' : 'creative_us');
+      const pipelineTrack = channel.pipelineTrack || (accountKey === 'donna790565' ? 'commerce_us' : 'creative_us');
       return {
         explicitAcc,
         accountKey,
@@ -952,23 +967,27 @@
       return 'desktop';
     }
 
-    function buildAmazonJumpTargets(asin, tag, ua, maxTouchPoints) {
+    function buildAmazonJumpTargets(asin, tag, ua, maxTouchPoints, archerUrl = '') {
       const cleanAsin = String(asin || '').trim();
       const cleanTag = String(tag || 'norafinds0d8-20').trim();
-      const webUrl = `https://www.amazon.com/dp/${cleanAsin}?tag=${encodeURIComponent(cleanTag)}&linkCode=ll1`;
+      const cleanArcher = String(archerUrl || '').trim();
+      const webUrl = cleanArcher && /^https:\/\/www\.amazon\.com\/dp\//i.test(cleanArcher)
+        ? cleanArcher
+        : `https://www.amazon.com/dp/${cleanAsin}?tag=${encodeURIComponent(cleanTag)}&linkCode=ll1`;
+      const strippedPath = webUrl.replace(/^https?:\/\//i, '');
       const platform = detectPlatformFromUA(ua, maxTouchPoints);
       if (platform === 'android') {
         const intentUri =
-          `intent://www.amazon.com/dp/${cleanAsin}?tag=${encodeURIComponent(cleanTag)}&linkCode=ll1` +
+          `intent://${strippedPath}` +
           `#Intent;scheme=com.amazon.mobile.shopping.web;package=com.amazon.mShop.android.shopping;` +
           `S.browser_fallback_url=${encodeURIComponent(webUrl)};end`;
-        return { platform, primaryUri: intentUri, fallbackUri: webUrl, webUrl };
+        return { platform, primaryUri: intentUri, fallbackUri: webUrl, webUrl, isArcher: Boolean(cleanArcher) };
       }
       if (platform === 'ios') {
-        const iosSchemeUri = `com.amazon.mobile.shopping.web://www.amazon.com/dp/${cleanAsin}?tag=${encodeURIComponent(cleanTag)}&linkCode=ll1`;
-        return { platform, primaryUri: iosSchemeUri, fallbackUri: webUrl, webUrl };
+        const iosSchemeUri = `com.amazon.mobile.shopping.web://${strippedPath}`;
+        return { platform, primaryUri: iosSchemeUri, fallbackUri: webUrl, webUrl, isArcher: Boolean(cleanArcher) };
       }
-      return { platform: 'desktop', primaryUri: webUrl, fallbackUri: webUrl, webUrl };
+      return { platform: 'desktop', primaryUri: webUrl, fallbackUri: webUrl, webUrl, isArcher: Boolean(cleanArcher) };
     }
     window.buildAmazonJumpTargets = buildAmazonJumpTargets;
 
@@ -1004,9 +1023,9 @@
 
     let visitorCountry = 'US';
     // AUTO_ORDER_START
-    const DEFAULT_ORDER = ["spray","vac","dash","jump","pump","groom","bissell","pan","balm","crack","clean","light","stain","scratch","steam","wood","mug","chop","pet","tape","mold","foam","glass","rust","drain","scan","thera","tineco","gb70","creami","lock","screen","glow","opal","cafe","style"];
-    const DEFAULT_TAGS = {"spray":"Viral Reel","vac":"Viral Reel","dash":"Top Pick","jump":"Top Pick"};
-    const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"spray","skus":["spray","vac","bissell","pan","balm","crack","clean","light","stain","scratch","steam","wood","mug","pet","tape","mold","foam","glass","rust","drain","tineco"]},"wyattfox901":{"heroSku":"dash","skus":["dash","jump","pump","scan","gb70","screen"]},"sharon348279":{"heroSku":"chop","skus":["chop","creami","lock","opal","cafe"]},"zanekelly90":{"heroSku":"groom","skus":["groom","thera","glow","style"]}};
+    const DEFAULT_ORDER = ["stain","steam","jump","groom","blast","bed","scrub","scan","proscan","foamgun","batter","froth","spray","vac","dash","pump","bissell","pan","balm","crack","clean","light","scratch","wood","mug","chop","pet","tape","mold","foam","glass","rust","drain","thera","tineco","gb70","creami","lock","screen","glow","opal","cafe","style"];
+    const DEFAULT_TAGS = {"stain":"Featured Pick","steam":"Featured Pick","jump":"Featured Pick","groom":"Featured Pick","blast":"Featured Pick","bed":"Featured Pick","scrub":"Featured Pick","scan":"Featured Pick","proscan":"Featured Pick","foamgun":"Featured Pick","batter":"Featured Pick","froth":"Featured Pick","spray":"Viral Reel","vac":"Viral Reel"};
+    const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"steam","skus":["steam","blast","bed","scrub","spray","vac","bissell","pan","balm","crack","clean","light","scratch","wood","mug","pet","tape","mold","foam","glass","rust","drain","tineco"]},"wyattfox901":{"heroSku":"jump","skus":["jump","scan","proscan","foamgun","dash","pump","gb70","screen"]},"donna790565":{"heroSku":"batter","skus":["batter","froth","chop","creami","lock","opal","cafe"]},"kennethturner8115540":{"heroSku":"stain","skus":["stain","groom","thera","glow","style"]}};
     // AUTO_ORDER_END
 
     const PRODUCTS = [
@@ -1773,6 +1792,435 @@
       }
     ];
     window.PRODUCTS = PRODUCTS;
+    // Remap retired channel owners to active replacements & merge 12 Archer 16%-31% High-Commission Amazon Attribution SKUs
+    for (const p of PRODUCTS) {
+      if (p.owner === 'sharon348279') p.owner = 'donna790565';
+      if (p.owner === 'zanekelly90') p.owner = 'kennethturner8115540';
+    }
+    const ARCHER_HIGH_PRODUCTS = [
+      {
+            "id": "blast",
+            "itemNo": "01",
+            "owner": "norasimmons105",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 31,
+            "keyword": "BLAST",
+            "keywordAliases": [
+                  "blast",
+                  "01",
+                  "#01",
+                  "5bar",
+                  "heavysteam",
+                  "1"
+            ],
+            "aliases": [
+                  "blast",
+                  "newbealer",
+                  "01",
+                  "#01",
+                  "1"
+            ],
+            "title": "Newbealer 5-Bar Heavy-Duty Pressurized Steam Cleaner (20-Pc Home & Tile Kit)",
+            "desc": "5-bar high-pressure stainless boiler blasts baked-on kitchen grease, dark shower grout, and car upholstery grime using pure tap water.",
+            "bestFor": "Tile grout, greasy stovetops, ovens, shower glass tracks, and car interiors with zero harsh chemical fumes.",
+            "howToUse": "Fill boiler with tap water, wait for pressure ready light, lock precision nozzle onto grout or grease line, and wipe emulsified residue with microfiber pad.",
+            "buyingNote": "Includes 20 nozzles, floor mop extension, and brass detail brushes for tough mineral buildup.",
+            "thumb": "thumbs/archer_blast.jpg",
+            "asin": "B0F43L9F89",
+            "archerUrl": "https://www.amazon.com/dp/B0F43L9F89?maas=maas_adg_api_584017772016531340_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=archer_53eeb3&aa_adgroupid=4ddae43bdcce4ae68b6e2bf8527273f7&aa_creativeid=60fe39c5437c4b5e978e558881a61f7d",
+            "searchQuery": "Newbealer+5-Bar+Heavy-Duty+Pressurized+Steam",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "steam",
+            "itemNo": "02",
+            "owner": "norasimmons105",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 25,
+            "keyword": "STEAM",
+            "keywordAliases": [
+                  "steam",
+                  "02",
+                  "#02",
+                  "steamer",
+                  "steamshot",
+                  "steammop",
+                  "2"
+            ],
+            "aliases": [
+                  "steam",
+                  "newbealer",
+                  "02",
+                  "#02",
+                  "2"
+            ],
+            "title": "Newbealer 1200W 2-in-1 Steam Mop & Detachable Handheld Grout Steamer",
+            "desc": "Heats in seconds for sealed hardwood/tile mopping, then pops out as a lightweight handheld pressurized steamer for bathroom grout and kitchen corners.",
+            "bestFor": "Sealed hardwood, tile floors, shower grout lines, and everyday chemical-free sanitizing.",
+            "howToUse": "Snap on floor head for 3-level steam mopping, or detach handheld pod with detail nozzle for tight bathroom seams.",
+            "buyingNote": "Comes with 11 multi-purpose attachments, carpet glider, and 2 washable microfiber pads.",
+            "thumb": "thumbs/archer_steam.jpg",
+            "asin": "B0DBHMVCPX",
+            "archerUrl": "https://www.amazon.com/dp/B0DBHMVCPX?maas=maas_adg_api_584017772016531340_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=archer_53eeb3&aa_adgroupid=8325e8b4180f4355abbb3da2370027ae&aa_creativeid=de2c9009843b495fa376ffee5df7484f",
+            "searchQuery": "Newbealer+1200W+2-in-1+Steam+Mop",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "bed",
+            "itemNo": "03",
+            "owner": "norasimmons105",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 21,
+            "keyword": "BED",
+            "keywordAliases": [
+                  "bed",
+                  "03",
+                  "#03",
+                  "mattress",
+                  "uvvac",
+                  "3"
+            ],
+            "aliases": [
+                  "bed",
+                  "feppo",
+                  "03",
+                  "#03",
+                  "3"
+            ],
+            "title": "FEPPO 16Kpa Deep Mattress & Couch Vacuum with 140°F Heat & UV-C Light",
+            "desc": "High-frequency roller agitation + 16Kpa suction + 140°F hot air pulls hidden fine dust, dander, and pet hair straight into a clear dual-cup chamber.",
+            "bestFor": "Mattresses, fabric couches, pillows, cribs, and pet-friendly bedrooms.",
+            "howToUse": "Glide flat across mattress or sofa cushions so the safety contact sensor activates UV-C + 140°F heat, then pop cup to empty gray dust trophy.",
+            "buyingNote": "500W corded motor delivers non-fading suction across king mattresses without battery drop-off.",
+            "thumb": "thumbs/archer_bed.jpg",
+            "asin": "B0DNK7RHZS",
+            "archerUrl": "https://www.amazon.com/dp/B0DNK7RHZS?maas=maas_adg_api_577986146820345845_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=FEPPOdddaf80e&aa_adgroupid=7839df5ae73b48b29407ea7b05ccc68e&aa_creativeid=afb84a4e91c44f2e87a958ad361c06b0",
+            "searchQuery": "FEPPO+16Kpa+Deep+Mattress+&",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "scrub",
+            "itemNo": "04",
+            "owner": "norasimmons105",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 16,
+            "keyword": "SCRUB",
+            "keywordAliases": [
+                  "scrub",
+                  "04",
+                  "#04",
+                  "scrubber",
+                  "spinscrub",
+                  "4"
+            ],
+            "aliases": [
+                  "scrub",
+                  "qimedo",
+                  "04",
+                  "#04",
+                  "4"
+            ],
+            "title": "Qimedo Q2 Pro 1500 RPM Dual-Battery Cordless Power Spin Scrubber (8 Heads)",
+            "desc": "1500 RPM high-torque spin head powers through soap scum, tub rings, and tile corners without kneeling or straining your back.",
+            "bestFor": "Walk-in tiled showers, deep bathtubs, baseboards, and floor grout.",
+            "howToUse": "Click on dome or corner brush, extend telescoping handle, apply mild bathroom cleaner, and let high-RPM torque cut soap film.",
+            "buyingNote": "Includes two swappable batteries and 8 brush/pad heads so whole-house deep cleans never pause to recharge.",
+            "thumb": "thumbs/archer_scrub.jpg",
+            "asin": "B0CSYP6BPD",
+            "archerUrl": "https://www.amazon.com/dp/B0CSYP6BPD?maas=maas_adg_api_578675258722077170_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=qimedo82f4571c&aa_adgroupid=3c9deafa335f47d48faaaf8f5d5c7e23&aa_creativeid=bcb8be1dd814448c95a3b68cbcd7fcc6",
+            "searchQuery": "Qimedo+Q2+Pro+1500+RPM",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "scan",
+            "itemNo": "05",
+            "owner": "wyattfox901",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 31,
+            "keyword": "SCAN",
+            "keywordAliases": [
+                  "scan",
+                  "05",
+                  "#05",
+                  "scanner",
+                  "obd",
+                  "obd2",
+                  "codes",
+                  "5"
+            ],
+            "aliases": [
+                  "scan",
+                  "vdiagtool",
+                  "05",
+                  "#05",
+                  "5"
+            ],
+            "title": "VDIAGTOOL VD10 Plug-and-Play OBD2 Check Engine Code Reader & Smog Tester",
+            "desc": "Plugs under the dash with zero batteries or phone apps to read exact Check Engine fault codes, live freeze-frame data, and clear warning lights in seconds.",
+            "bestFor": "1996+ US gas cars, SUVs, and light trucks before paying a shop $150+ just to read a code.",
+            "howToUse": "Plug into OBD2 port below steering wheel, turn ignition ON, press Read Codes to see plain-English fault definition.",
+            "buyingNote": "Powered directly by vehicle OBD2 port — never dies in a freezing glovebox.",
+            "thumb": "thumbs/archer_scan.jpg",
+            "asin": "B0BY1TS725",
+            "archerUrl": "https://www.amazon.com/dp/B0BY1TS725?maas=maas_adg_api_588382587213400730_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=archer_f60391&aa_adgroupid=7231ecd84b26467d8aa14c5ae3dd2ae2&aa_creativeid=f0debaff58f14341abd76bbe2cbbb070",
+            "searchQuery": "VDIAGTOOL+VD10+Plug-and-Play+OBD2+Check",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "proscan",
+            "itemNo": "06",
+            "owner": "wyattfox901",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 22,
+            "keyword": "PROSCAN",
+            "keywordAliases": [
+                  "proscan",
+                  "06",
+                  "#06",
+                  "xtool",
+                  "bidirectional",
+                  "6"
+            ],
+            "aliases": [
+                  "proscan",
+                  "xtool",
+                  "06",
+                  "#06",
+                  "6"
+            ],
+            "title": "XTOOL A30M Wireless Bidirectional Full-System OBD2 Diagnostic Scanner",
+            "desc": "Pro-grade Bluetooth OBD2 dongle reads ABS, airbag, transmission, and all modules plus active bidirectional tests and 21+ service resets with lifetime free updates.",
+            "bestFor": "DIY mechanics, used-car pre-purchase inspections, brake bleed/oil/EPB resets, and multi-car households.",
+            "howToUse": "Plug A30M into OBD2 port, pair via phone app, and run full-system scan or active component test with zero annual subscription.",
+            "buyingNote": "Includes lifetime free software updates with no yearly renewal fees.",
+            "thumb": "thumbs/archer_proscan.jpg",
+            "asin": "B09KT9XNML",
+            "archerUrl": "https://www.amazon.com/dp/B09KT9XNML?maas=maas_adg_api_582926552804901093_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=archer_ba9454&aa_adgroupid=0eb9710a0d404f35b8301e1d16e752c3&aa_creativeid=cc072a823e2748f8ad6e3d3e56a7b75e",
+            "searchQuery": "XTOOL+A30M+Wireless+Bidirectional+Full-System",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "foamgun",
+            "itemNo": "07",
+            "owner": "wyattfox901",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 18,
+            "keyword": "FOAMGUN",
+            "keywordAliases": [
+                  "foamgun",
+                  "07",
+                  "#07",
+                  "swiftjet",
+                  "carfoam",
+                  "snowfoam",
+                  "7"
+            ],
+            "aliases": [
+                  "foamgun",
+                  "swiftjet",
+                  "07",
+                  "#07",
+                  "7"
+            ],
+            "title": "SwiftJet Thick Snow-Foam Car Wash Blaster Gun + Microfiber Wash Mitt",
+            "desc": "Clicks straight onto any standard garden hose (no pressure washer required) to blanket cars and trucks in thick clinging snow foam.",
+            "bestFor": "Driveway washes without swirl marks or dragging out a noisy electric pressure washer.",
+            "howToUse": "Add car soap + warm water, dial 6-level foam thickness knob, coat vehicle in thick suds, and quick-release nozzle to rinse clean.",
+            "buyingNote": "Solid brass quick-connect fitting fits standard US 3/4-inch garden hoses right out of the box.",
+            "thumb": "thumbs/archer_foamgun.jpg",
+            "asin": "B082SBHKN2",
+            "archerUrl": "https://www.amazon.com/dp/B082SBHKN2?maas=maas_adg_api_578739621043154925_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=SwiftJet75605509&aa_adgroupid=424eca90e974495c9a22783235959ab5&aa_creativeid=a4e35694943041d1b2ee102108a2376c",
+            "searchQuery": "SwiftJet+Thick+Snow-Foam+Car+Wash",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "jump",
+            "itemNo": "08",
+            "owner": "wyattfox901",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 16,
+            "keyword": "JUMP",
+            "keywordAliases": [
+                  "jump",
+                  "08",
+                  "#08",
+                  "booster",
+                  "jumpbox",
+                  "8"
+            ],
+            "aliases": [
+                  "jump",
+                  "povasee",
+                  "08",
+                  "#08",
+                  "8"
+            ],
+            "title": "Povasee 5000A Peak 12V Portable Car Jump Starter (Up to 10.0L Gas / 8.0L Diesel)",
+            "desc": "Starts dead 12V car, SUV, and pickup batteries in seconds at -22°F to 140°F with spark-proof reverse-polarity smart clamps and dual USB power bank.",
+            "bestFor": "Winter morning dead batteries, airport parking lots, road trips, and trucks up to 10L gas / 8L diesel.",
+            "howToUse": "Plug smart cable into jump pack, clamp red to (+) and black to (-), wait for solid green indicator, and start engine.",
+            "buyingNote": "Holds standby charge in trunk emergency case; top up every 4–6 months.",
+            "thumb": "thumbs/archer_jump.jpg",
+            "asin": "B09ZXSWTJQ",
+            "archerUrl": "https://www.amazon.com/dp/B09ZXSWTJQ?maas=maas_adg_api_577836344904763002_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=archer_9dccad&aa_adgroupid=0b8b4008a3b546f3b64e9ea182a2271b&aa_creativeid=21efb47740344b3488631309bd84ebd2",
+            "searchQuery": "Povasee+5000A+Peak+12V+Portable",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "stain",
+            "itemNo": "09",
+            "owner": "kennethturner8115540",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 21,
+            "keyword": "STAIN",
+            "keywordAliases": [
+                  "stain",
+                  "09",
+                  "#09",
+                  "enzyme",
+                  "rocco",
+                  "9"
+            ],
+            "aliases": [
+                  "stain",
+                  "rocco & roxie supply co.",
+                  "09",
+                  "#09",
+                  "9"
+            ],
+            "title": "Rocco & Roxie Professional Bio-Enzymatic Carpet & Sofa Stain + Odor Eliminator",
+            "desc": "129,000+ reviewed bio-enzymatic formula digests deep pet urine crystals, red wine, coffee, and organic stains out of carpets, rugs, and sofas.",
+            "bestFor": "Pet accidents, wine/coffee carpet spills, mattresses, and repeat-marking odor zones.",
+            "howToUse": "Blot fresh liquid, saturate stain thoroughly so enzymes reach carpet pad, wait 10–30 minutes, and blot dry.",
+            "buyingNote": "Chlorine-free and Carpet & Rug Institute certified safe around pets and kids.",
+            "thumb": "thumbs/archer_stain.jpg",
+            "asin": "B00CKFL93K",
+            "archerUrl": "https://www.amazon.com/dp/B00CKFL93K?maas=maas_adg_api_592956920163014215_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=archer_f0dce6&aa_adgroupid=3741fa7a317b423aa8dc50b4a1fa14d9&aa_creativeid=5b56ae3720904fc096e0a89106b331ef",
+            "searchQuery": "Rocco+&+Roxie+Professional+Bio-Enzymatic",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "groom",
+            "itemNo": "10",
+            "owner": "kennethturner8115540",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 17,
+            "keyword": "GROOM",
+            "keywordAliases": [
+                  "groom",
+                  "10",
+                  "#10",
+                  "shed",
+                  "clipper",
+                  "petgroom",
+                  "10"
+            ],
+            "aliases": [
+                  "groom",
+                  "oneisall",
+                  "10",
+                  "#10",
+                  "10"
+            ],
+            "title": "oneisall Ultra-Quiet 50dB Cordless Dog & Cat Grooming Clipper Kit",
+            "desc": "98,000+ reviewed whisper-quiet (<50dB) cordless ceramic-titanium pet trimmer glides through thick coats without spooking anxious dogs or cats.",
+            "bestFor": "At-home sanitary trims, matted paws, thick double coats, and saving $90+ groomer visits.",
+            "howToUse": "Snap on 3mm–18mm guard comb, switch on low-vibration motor, and trim smoothly with coat direction.",
+            "buyingNote": "Detachable washable blade head + 6 guide combs included for foolproof home trims.",
+            "thumb": "thumbs/archer_groom.jpg",
+            "asin": "B01HRSZRXM",
+            "archerUrl": "https://www.amazon.com/dp/B01HRSZRXM?maas=maas_adg_api_582774722786846639_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=oneisallce0e7c71&aa_adgroupid=c2a342ff349b4d368662d316a0f07269&aa_creativeid=c69ded228af045ef9fdcad2e56e81ea7",
+            "searchQuery": "oneisall+Ultra-Quiet+50dB+Cordless+Dog",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "batter",
+            "itemNo": "11",
+            "owner": "donna790565",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 26,
+            "keyword": "BATTER",
+            "keywordAliases": [
+                  "batter",
+                  "11",
+                  "#11",
+                  "pancake",
+                  "dispenser",
+                  "11"
+            ],
+            "aliases": [
+                  "batter",
+                  "kpkitchen",
+                  "11",
+                  "#11",
+                  "11"
+            ],
+            "title": "KPKitchen Drip-Free Squeeze-Handle Pancake, Waffle & Cupcake Batter Dispenser",
+            "desc": "4-cup measured chamber + instant shut-off bottom valve drops identical, drip-free pancakes, waffles, and muffin cups with one thumb squeeze.",
+            "bestFor": "Zero-mess weekend pancakes, uniform cupcake trays, crepes, and cornbread.",
+            "howToUse": "Pour mixed batter into wide-mouth chamber, hold over hot griddle, squeeze handle to dispense, release for zero-drip shutoff.",
+            "buyingNote": "BPA-free wide valve passes chocolate chips and blueberries without clogging.",
+            "thumb": "thumbs/archer_batter.jpg",
+            "asin": "B0DXFJ2ZBK",
+            "archerUrl": "https://www.amazon.com/dp/B0DXFJ2ZBK?maas=maas_adg_api_582654659301830045_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=KPKitchenc5becbf0&aa_adgroupid=725846d28248491ebc09bb0938813119&aa_creativeid=72902aa0c47344b5bc8a1f34e1dd718c",
+            "searchQuery": "KPKitchen+Drip-Free+Squeeze-Handle+Pancake,+Waffle",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      },
+      {
+            "id": "froth",
+            "itemNo": "12",
+            "owner": "donna790565",
+            "tier": "S_ARCHER_HIGH",
+            "isArcher": true,
+            "commissionPct": 19,
+            "keyword": "FROTH",
+            "keywordAliases": [
+                  "froth",
+                  "12",
+                  "#12",
+                  "frother",
+                  "zulay",
+                  "latte",
+                  "12"
+            ],
+            "aliases": [
+                  "froth",
+                  "zulay kitchen",
+                  "12",
+                  "#12",
+                  "12"
+            ],
+            "title": "Zulay Kitchen USB-C Rechargeable High-Torque Milk Frother & Matcha Whisk",
+            "desc": "Whips cold foam, oat-milk lattes, matcha, and lumpy protein powder into silky cafe micro-foam in 12 seconds with USB-C recharge.",
+            "bestFor": "Iced cold-foam coffee, matcha, collagen/protein shakes, and daily home lattes.",
+            "howToUse": "Submerge stainless dual-ring whisk below surface, press power button for 10–15 seconds, rinse under tap for 3 seconds to clean.",
+            "buyingNote": "Rechargeable lithium battery eliminates replacing AA batteries every month.",
+            "thumb": "thumbs/archer_froth.jpg",
+            "asin": "B0D462B4R6",
+            "archerUrl": "https://www.amazon.com/dp/B0D462B4R6?maas=maas_adg_api_590002462321856003_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=ZulayKitchenad77faef&aa_adgroupid=b96683094a3c4fe7949bd378ccf5ea48&aa_creativeid=896accd267d7495bacde3530727f7a3c",
+            "searchQuery": "Zulay+Kitchen+USB-C+Rechargeable+High-Torque",
+            "altLabel": "Compare similar top-rated picks on Amazon →"
+      }
+];
+    for (const ap of ARCHER_HIGH_PRODUCTS) {
+      const idx = PRODUCTS.findIndex((x) => x.id === ap.id);
+      if (idx >= 0) {
+        PRODUCTS[idx] = { ...PRODUCTS[idx], ...ap };
+      } else {
+        PRODUCTS.unshift(ap);
+      }
+    }
 
     let activeOrder = [...DEFAULT_ORDER];
     let activeTags = { ...DEFAULT_TAGS };
@@ -1792,6 +2240,7 @@
     const sectionLeft = document.getElementById('sectionLeft');
 
     const TIER_DEFAULT_PRIORITY = {
+      S_ARCHER_HIGH: -1,
       S_CASH_COW: 0,
       A_IMPULSE_COOKIE: 1,
       B_NICHE_ANCHOR: 2,
@@ -1970,45 +2419,54 @@
       return isMobileClient ? 'Open in Amazon App →' : 'View Live Price on Amazon →';
     }
 
+    function resolveOutboundUrl(p) {
+      if (p.archerUrl && /^https:\/\/www\.amazon\.com\/dp\//i.test(p.archerUrl)) {
+        return p.archerUrl;
+      }
+      return `https://www.amazon.com/dp/${p.asin}?tag=${encodeURIComponent(ACTIVE_TAG)}&linkCode=ll1`;
+    }
+
     function renderHeroCard(hero, badgePrefix = '') {
       const regionStore = visitorCountry !== 'US' ? REGIONAL_STORES[visitorCountry] || null : null;
-      const dpUrl = `https://www.amazon.com/dp/${hero.asin}?tag=${encodeURIComponent(ACTIVE_TAG)}&linkCode=ll1`;
+      const dpUrl = resolveOutboundUrl(hero);
       const searchUrl = `https://www.amazon.com/s?k=${hero.searchQuery}&tag=${encodeURIComponent(ACTIVE_TAG)}&linkCode=ll1`;
       const regionalUrl = regionStore
         ? `https://${regionStore.host}/s?k=${hero.searchQuery}${regionStore.tag ? `&tag=${regionStore.tag}` : ''}`
         : '';
+      const numPrefix = hero.itemNo ? `#${hero.itemNo} · ` : '';
       const tagLabel = badgePrefix
-        ? `${badgePrefix} · ${hero.keyword}`
+        ? `${badgePrefix} · ${numPrefix}${hero.keyword}`
         : activeTags[hero.id]
-          ? `${activeTags[hero.id]} · ${hero.keyword}`
-          : `Code: ${hero.keyword}`;
+          ? `${activeTags[hero.id]} · ${numPrefix}${hero.keyword}`
+          : `${numPrefix}Code: ${hero.keyword}`;
       const isOpen = openAccordions.has(hero.id) ? 'open' : '';
+      const archerAttr = hero.archerUrl ? ` data-archer-url="${hero.archerUrl}"` : '';
 
       return `
         <article class="featured-card" data-hero-sku="${hero.id}">
           <div class="featured-top">
-            <a class="thumb-box" data-sku="${hero.id}" data-asin="${hero.asin}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
-              <img src="${assetUrl(hero.thumb)}" alt="${hero.title}" loading="eager" />
+            <a class="thumb-box" data-sku="${hero.id}" data-asin="${hero.asin}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">
+              <img src="${assetUrl(hero.thumb)}" alt="${hero.title}" loading="eager" style="${String(hero.thumb || '').includes('archer_') ? 'object-fit:contain;background:#fff;padding:4px;' : ''}" />
             </a>
             <div>
               <div class="pill-row">
                 <span class="kw-pill hot">${tagLabel}</span>
-                <span class="live-pill">Prime Eligible • Live Price</span>
+                <span class="live-pill">Prime Eligible • Tap for Amazon</span>
               </div>
               <h2 class="card-title">${hero.title}</h2>
               <p class="card-desc">${hero.desc}</p>
             </div>
           </div>
           <div class="cta-group">
-            <a class="btn-amazon" data-sku="${hero.id}" data-asin="${hero.asin}" href="${dpUrl}" target="_blank" rel="noopener sponsored">${getPrimaryHeroCtaText()}</a>
+            <a class="btn-amazon" data-sku="${hero.id}" data-asin="${hero.asin}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">${getPrimaryHeroCtaText()}</a>
             ${
               regionalUrl
                 ? `<a class="alt-link" data-sku="${hero.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Or check ${regionStore.label} →</a>`
-                : `<a class="alt-link" data-sku="${hero.id}" href="${searchUrl}" target="_blank" rel="noopener sponsored">${hero.altLabel}</a>`
+                : ''
             }
           </div>
           <details class="specs-accordion" data-acc-sku="${hero.id}" ${isOpen}>
-            <summary>Quick Fitment &amp; Spec Guide (Optional)</summary>
+            <summary>Quick Fitment &amp; Usage Note</summary>
             <div class="featured-notes">
               <div><strong>Best for:</strong> ${hero.bestFor}</div>
               <div><strong>How to use:</strong> ${hero.howToUse}</div>
@@ -2021,32 +2479,27 @@
     }
 
     function renderGridCard(p, idx) {
-      const dpUrl = `https://www.amazon.com/dp/${p.asin}?tag=${encodeURIComponent(ACTIVE_TAG)}&linkCode=ll1`;
+      const dpUrl = resolveOutboundUrl(p);
       const regionStore = visitorCountry !== 'US' ? REGIONAL_STORES[visitorCountry] || null : null;
       const regionalUrl = regionStore
         ? `https://${regionStore.host}/s?k=${p.searchQuery}${regionStore.tag ? `&tag=${regionStore.tag}` : ''}`
         : '';
-      const tagText = activeTags[p.id] ? `${activeTags[p.id]} · ${p.keyword}` : `Code: ${p.keyword}`;
-      const isHot = idx < 2 || Boolean(activeTags[p.id]);
+      const numBadge = p.itemNo ? `#${p.itemNo}` : `#${String(idx + 1).padStart(2, '0')}`;
+      const tagText = `${numBadge} · ${p.keyword}`;
+      const isHot = Boolean(p.isArcher) || idx < 4 || Boolean(activeTags[p.id]);
+      const isArcherThumb = String(p.thumb || '').includes('archer_');
+      const archerAttr = p.archerUrl ? ` data-archer-url="${p.archerUrl}"` : '';
       return `
-        <article class="grid-card ${idx < 2 ? 'rank-top' : ''}" data-grid-sku="${p.id}">
-          <a class="grid-thumb" data-sku="${p.id}" data-asin="${p.asin}" href="${dpUrl}" target="_blank" rel="noopener sponsored">
-            <img src="${assetUrl(p.thumb)}" alt="${p.title}" loading="${idx < 4 ? 'eager' : 'lazy'}" />
+        <article class="grid-card ${idx < 4 ? 'rank-top' : ''}" data-grid-sku="${p.id}">
+          <a class="grid-thumb ${isArcherThumb ? 'clean-white' : ''}" data-sku="${p.id}" data-asin="${p.asin}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">
+            <img class="${isArcherThumb ? 'contain-thumb' : ''}" src="${assetUrl(p.thumb)}" alt="${p.title}" loading="${idx < 6 ? 'eager' : 'lazy'}" />
             <span class="thumb-tag ${isHot ? 'hot' : ''}">${tagText}</span>
           </a>
           <div class="grid-body">
-            <div class="grid-live-badge">Prime Eligible • Live Price</div>
+            <div class="grid-live-badge">Prime • Tap Photo or Button</div>
             <h2 class="grid-title">${p.title}</h2>
-            <details class="guide-details">
-              <summary>Quick specs &amp; fit note</summary>
-              <div class="guide-notes">
-                <div><strong>Best for:</strong> ${p.bestFor}</div>
-                <div><strong>How to use:</strong> ${p.howToUse}</div>
-                <div><strong>Buying note:</strong> ${p.buyingNote}</div>
-              </div>
-            </details>
             <div class="grid-cta">
-              <a class="btn-amazon" data-sku="${p.id}" data-asin="${p.asin}" href="${dpUrl}" target="_blank" rel="noopener sponsored">${getGridCtaText()}</a>
+              <a class="btn-amazon" data-sku="${p.id}" data-asin="${p.asin}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">${getGridCtaText()}</a>
               ${regionalUrl ? `<a class="alt-link" data-sku="${p.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Also on ${regionStore.label}</a>` : ''}
             </div>
           </div>
@@ -2071,51 +2524,45 @@
           return;
         }
         emptyState.style.display = 'none';
-        heroContainer.innerHTML = renderHeroCard(matched[0], 'Exact Match');
+        heroContainer.innerHTML = renderHeroCard(matched[0], 'Exact Video Match');
         const others = matched.slice(1);
         let gridHtml = '';
         if (others.length > 0) {
           sectionNote.style.display = 'flex';
-          sectionLeft.textContent = `Related picks (${others.length})`;
+          sectionLeft.textContent = `More featured picks (${others.length})`;
           gridHtml += `<div class="shop-grid">${others.map((p, i) => renderGridCard(p, i + 1)).join('')}</div>`;
         } else {
           sectionNote.style.display = 'none';
         }
-        gridHtml += `<div class="more-bar"><button class="reset-btn" data-reset-all="1" type="button">Back to ${isChannelLanding && !showAllAcrossChannels ? activeChannel.handle + ' picks' : 'all ' + PRODUCTS.length + ' guides'}</button></div>`;
+        gridHtml += `<div class="more-bar"><button class="reset-btn" data-reset-all="1" type="button">Show all featured video picks</button></div>`;
         gridContainer.innerHTML = gridHtml;
         return;
       }
 
       emptyState.style.display = 'none';
+      // Visual Fast-Tap First Screen: 2-column numbered visual cards right above the fold (1 tap -> Amazon App)
+      heroContainer.innerHTML = '';
 
       if (isChannelLanding && !showAllAcrossChannels) {
-        const chItems = getChannelProducts();
+        const chItems = getChannelProducts().filter((p) => p.tier !== 'RETIRED_COLD_SCROLL');
         if (chItems.length > 0) {
-          heroContainer.innerHTML = renderHeroCard(chItems[0], activeTags[chItems[0].id] || 'Top Pick');
-          const restOwn = chItems.slice(1);
-          let gridHtml = '';
-          if (restOwn.length > 0) {
-            sectionNote.style.display = 'flex';
-            sectionLeft.textContent = `More from ${activeChannel.handle} (${restOwn.length})`;
-            gridHtml += `<div class="shop-grid">${restOwn.map((p, i) => renderGridCard(p, i)).join('')}</div>`;
-          } else {
-            sectionNote.style.display = 'none';
-          }
-          const otherCount = PRODUCTS.length - chItems.length;
+          sectionNote.style.display = 'flex';
+          sectionLeft.textContent = `Featured on ${activeChannel.handle}`;
+          let gridHtml = `<div class="shop-grid">${chItems.map((p, i) => renderGridCard(p, i)).join('')}</div>`;
+          const otherCount = ordered.filter((p) => p.tier !== 'RETIRED_COLD_SCROLL').length - chItems.length;
           if (otherCount > 0) {
-            gridHtml += `<div class="more-bar"><button class="reset-btn" data-expand-all="1" type="button">Browse ${otherCount} more home &amp; auto picks across channels</button></div>`;
+            gridHtml += `<div class="more-bar"><button class="reset-btn" data-expand-all="1" type="button">View ${otherCount} more home &amp; auto video picks</button></div>`;
           }
           gridContainer.innerHTML = gridHtml;
           return;
         }
       }
 
-      if (ordered.length > 0) {
-        heroContainer.innerHTML = renderHeroCard(ordered[0], activeTags[ordered[0].id] || 'Top Pick');
-        const rest = ordered.slice(1);
-        sectionNote.style.display = rest.length > 0 ? 'flex' : 'none';
-        sectionLeft.textContent = `All ${PRODUCTS.length} Reels product guides`;
-        gridContainer.innerHTML = rest.length > 0 ? `<div class="shop-grid">${rest.map((p, i) => renderGridCard(p, i)).join('')}</div>` : '';
+      const activeItems = ordered.filter((p) => p.tier !== 'RETIRED_COLD_SCROLL');
+      if (activeItems.length > 0) {
+        sectionNote.style.display = 'flex';
+        sectionLeft.textContent = `As Seen In Videos`;
+        gridContainer.innerHTML = `<div class="shop-grid">${activeItems.map((p, i) => renderGridCard(p, i)).join('')}</div>`;
       }
     }
 
@@ -2295,6 +2742,7 @@
       const sku = link.getAttribute('data-sku');
       const href = link.getAttribute('href');
       const asin = link.getAttribute('data-asin') || '';
+      const archerUrl = link.getAttribute('data-archer-url') || '';
       const isRegional = Boolean(link.getAttribute('data-region'));
       if (!sku || !href) return;
 
@@ -2308,6 +2756,7 @@
         const dayKey = getShanghaiDayKey();
         hitMetricSync('click_' + sku);
         hitMetricSync('clicks_total');
+        if (archerUrl) hitMetricSync('clicks_archer');
         hitMetricSync('clicks_' + dayKey);
         hitMetricSync('clicks_src_' + trafficSource);
         hitMetricSync('clicks_acc_' + trafficAccount);
@@ -2328,7 +2777,7 @@
         e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
       if (!isPlainClick || !asin || isRegional) return;
 
-      const jump = buildAmazonJumpTargets(asin, ACTIVE_TAG, navigator.userAgent, navigator.maxTouchPoints);
+      const jump = buildAmazonJumpTargets(asin, ACTIVE_TAG, navigator.userAgent, navigator.maxTouchPoints, archerUrl);
       if (jump.platform === 'android') {
         e.preventDefault();
         window.location.href = jump.primaryUri;
