@@ -836,7 +836,7 @@
       <nav class="footer-links" aria-label="Site policies">
         <a id="aboutLink" href="/about.html">About &amp; How We Research</a>
         <a id="privacyLink" href="/privacy.html">Privacy Policy &amp; Disclosure</a>
-        <a id="footerIgLink" href="https://www.instagram.com/norasimmons105/" target="_blank" rel="noopener">Instagram @norasimmons105</a>
+        <a id="footerIgLink" href="https://www.instagram.com/wyattfox901/" target="_blank" rel="noopener">Instagram @wyattfox901</a>
       </nav>
     </footer>
   </main>
@@ -862,23 +862,55 @@
         tag: 'wyattauto-20',
         pipelineTrack: 'creative_us',
       },
-      donna790565: {
-        key: 'donna790565',
-        name: 'Donna · Smart Kitchen & Daily Finds',
-        handle: '@donna790565',
-        igUrl: 'https://www.instagram.com/donna790565/',
+      'jellyfish.7027794': {
+        key: 'jellyfish.7027794',
+        name: 'Pet & Home Rescue Gear',
+        handle: '@jellyfish.7027794',
+        igUrl: 'https://www.instagram.com/jellyfish.7027794/',
+        avatar: 'thumbs/archer_groom.jpg',
+        tag: 'zanewell-20',
+        pipelineTrack: 'creative_us',
+      },
+      'badger.7920051': {
+        key: 'badger.7920051',
+        name: 'Smart Kitchen & Daily Finds',
+        handle: '@badger.7920051',
+        igUrl: 'https://www.instagram.com/badger.7920051/',
         avatar: 'thumbs/archer_batter.jpg',
         tag: 'noahhome08-20',
         pipelineTrack: 'commerce_us',
       },
-      kennethturner8115540: {
-        key: 'kennethturner8115540',
-        name: 'Kenneth · Pet & Home Rescue Gear',
-        handle: '@kennethturner8115540',
-        igUrl: 'https://www.instagram.com/kennethturner8115540/',
-        avatar: 'thumbs/archer_groom.jpg',
+      'tiger.3783648': {
+        key: 'tiger.3783648',
+        name: 'Beauty, Wellness & Style Picks',
+        handle: '@tiger.3783648',
+        igUrl: 'https://www.instagram.com/tiger.3783648/',
+        avatar: 'thumbs/b5_glow.jpg',
         tag: 'zanewell-20',
         pipelineTrack: 'creative_us',
+      },
+    };
+
+    const TK_CHANNEL_MAP = {
+      user1841661028124: {
+        channelKey: 'norasimmons105',
+        name: 'Home & Deep Clean Picks',
+      },
+      florencedemi6: {
+        channelKey: 'badger.7920051',
+        name: 'Smart Kitchen & Daily Finds',
+      },
+      tcwdwxlsogav: {
+        channelKey: 'jellyfish.7027794',
+        name: 'Pet & Home Rescue Gear',
+      },
+      stkwxcxhrsgh: {
+        channelKey: 'badger.7920051',
+        name: 'Smart Kitchen & Daily Finds',
+      },
+      pdljoocvtuud: {
+        channelKey: 'wyattfox901',
+        name: 'Garage & Auto Tech',
       },
     };
 
@@ -902,27 +934,55 @@
       JP: { label: 'Amazon.co.jp', host: 'www.amazon.co.jp', tag: '' },
     };
 
+    function sanitizeHandleToken(raw) {
+      return String(raw || '').trim().toLowerCase().replace(/^@/, '').replace(/[^a-z0-9_.]/g, '');
+    }
+
     function normalizeAccountParam(raw) {
-      const s = String(raw || '').trim().toLowerCase().replace(/^@/, '').replace(/[^a-z0-9_]/g, '');
-      if (s === 'wyatt' || s.startsWith('wyattfox')) return 'wyattfox901';
+      const s = sanitizeHandleToken(raw);
+      const compact = s.replace(/\./g, '');
+      if (s === 'wyatt' || s === 'auto' || compact.startsWith('wyattfox')) return 'wyattfox901';
       if (
+        s === 'kitchen' ||
+        s === 'badger.7920051' ||
+        compact === 'badger7920051' ||
+        compact.startsWith('badger') ||
         s === 'donna' ||
-        s.startsWith('donna790') ||
+        compact.startsWith('donna') ||
         s === 'sharon' ||
-        s.startsWith('sharon348') ||
+        compact.startsWith('sharon') ||
         s === 'commerce' ||
         s === 'commerce_us' ||
         s === 'ella' ||
-        s.startsWith('ella025') ||
+        compact.startsWith('ella') ||
         s === 'claire' ||
-        s.startsWith('clairewoods') ||
+        compact.startsWith('claire') ||
         s === 'noah' ||
-        s.startsWith('noahwilliams')
+        compact.startsWith('noah')
       ) {
-        return 'donna790565';
+        return 'badger.7920051';
       }
-      if (s === 'kenneth' || s.startsWith('kennethturner') || s === 'zane' || s.startsWith('zanekelly')) return 'kennethturner8115540';
-      if (s === 'nora' || s.startsWith('norasimmons')) return 'norasimmons105';
+      if (
+        s === 'pet' ||
+        s === 'jellyfish.7027794' ||
+        compact === 'jellyfish7027794' ||
+        compact.startsWith('jellyfish') ||
+        s === 'kenneth' ||
+        compact.startsWith('kenneth') ||
+        s === 'zane' ||
+        compact.startsWith('zane')
+      ) {
+        return 'jellyfish.7027794';
+      }
+      if (
+        s === 'beauty' ||
+        s === 'tiger.3783648' ||
+        compact === 'tiger3783648' ||
+        compact.startsWith('tiger')
+      ) {
+        return 'tiger.3783648';
+      }
+      if (s === 'nora' || s === 'home' || compact.startsWith('norasimmons')) return 'norasimmons105';
       return '';
     }
 
@@ -939,16 +999,35 @@
     function resolveActiveRouting(searchStr, pathname) {
       const qParams = new URLSearchParams(searchStr || '');
       const pathInfo = detectPathnameChannel(pathname);
-      const explicitAcc = normalizeAccountParam(qParams.get('acc') || qParams.get('channel')) || pathInfo.channel;
+      const rawAccParam = sanitizeHandleToken(qParams.get('acc') || qParams.get('channel'));
+      const rawSrc = String(qParams.get('src') || qParams.get('utm_source') || '').trim().toLowerCase();
+      const isTkSrc = rawSrc === 'tk' || rawSrc === 'tiktok';
+      const tkMeta = rawAccParam ? TK_CHANNEL_MAP[rawAccParam] || null : null;
+      const normalizedParamAcc = rawAccParam ? normalizeAccountParam(rawAccParam) : '';
+      const isTkAttribution = Boolean(tkMeta || (isTkSrc && rawAccParam && !normalizedParamAcc));
+
+      const explicitAcc = tkMeta ? tkMeta.channelKey : (normalizedParamAcc || pathInfo.channel);
       const accountKey = explicitAcc || 'norasimmons105';
-      const channel = CHANNEL_PROFILES[accountKey] || CHANNEL_PROFILES.norasimmons105;
+      const baseChannel = CHANNEL_PROFILES[accountKey] || CHANNEL_PROFILES.norasimmons105;
+      const channel = isTkAttribution
+        ? {
+            ...baseChannel,
+            name: tkMeta?.name || baseChannel.name,
+            handle: '@' + rawAccParam,
+            igUrl: 'https://www.tiktok.com/@' + encodeURIComponent(rawAccParam),
+            platform: 'tiktok',
+          }
+        : { ...baseChannel, platform: 'instagram' };
+      const trafficAccount = isTkAttribution ? rawAccParam : accountKey;
       const rawExp = String(qParams.get('exp') || '').trim().toLowerCase();
       const expGroup = EXP_TAGS[rawExp] ? (EXP_TAGS[rawExp] === 'expactrl-20' ? 'a' : 'b') : '';
       const tag = EXP_TAGS[rawExp] || channel.tag || 'norafinds0d8-20';
-      const pipelineTrack = channel.pipelineTrack || (accountKey === 'donna790565' ? 'commerce_us' : 'creative_us');
+      const pipelineTrack = channel.pipelineTrack || (accountKey === 'badger.7920051' ? 'commerce_us' : 'creative_us');
       return {
         explicitAcc,
         accountKey,
+        trafficAccount,
+        isTkAttribution,
         isChannelLanding: Boolean(explicitAcc),
         isSubdir: pathInfo.isSubdir,
         channel,
@@ -1014,7 +1093,7 @@
     chHandleEl.textContent = activeChannel.handle;
     chHandleEl.href = activeChannel.igUrl;
     const footerIg = document.getElementById('footerIgLink');
-    footerIg.textContent = 'Instagram ' + activeChannel.handle;
+    footerIg.textContent = (activeChannel.platform === 'tiktok' ? 'TikTok ' : 'Instagram ') + activeChannel.handle;
     footerIg.href = activeChannel.igUrl;
     if (ASSET_PREFIX) {
       document.getElementById('aboutLink').href = ASSET_PREFIX + 'about.html';
@@ -1025,7 +1104,7 @@
     // AUTO_ORDER_START
     const DEFAULT_ORDER = ["stain","steam","jump","groom","bed","foamgun","blast","scrub","scan","proscan","batter","froth","spray","vac","dash","pump","bissell","pan","balm","crack","clean","light","scratch","wood","mug","chop","pet","tape","mold","foam","glass","rust","drain","thera","tineco","gb70","creami","lock","screen","glow","opal","cafe","style"];
     const DEFAULT_TAGS = {"stain":"Featured Pick","steam":"Featured Pick","jump":"Featured Pick","groom":"Featured Pick","bed":"Featured Pick","foamgun":"Featured Pick","blast":"Featured Pick","scrub":"Featured Pick","scan":"Featured Pick","proscan":"Featured Pick","batter":"Featured Pick","froth":"Featured Pick","spray":"Viral Reel","vac":"Viral Reel"};
-    const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"steam","skus":["steam","bed","blast","scrub","spray","vac","bissell","pan","balm","crack","clean","light","scratch","wood","mug","pet","tape","mold","foam","glass","rust","drain","tineco"]},"wyattfox901":{"heroSku":"jump","skus":["jump","foamgun","scan","proscan","dash","pump","gb70","screen"]},"donna790565":{"heroSku":"batter","skus":["batter","froth","chop","creami","lock","opal","cafe"]},"kennethturner8115540":{"heroSku":"stain","skus":["stain","groom","thera","glow","style"]}};
+    const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"steam","skus":["steam","bed","blast","scrub","spray","vac","bissell","pan","balm","crack","clean","light","scratch","wood","mug","pet","tape","mold","foam","glass","rust","drain","tineco"]},"wyattfox901":{"heroSku":"jump","skus":["jump","foamgun","scan","proscan","dash","pump","gb70","screen"]},"jellyfish.7027794":{"heroSku":"stain","skus":["stain","groom"]},"badger.7920051":{"heroSku":"batter","skus":["batter","froth","chop","creami","lock","opal","cafe"]},"tiger.3783648":{"heroSku":"thera","skus":["thera","glow","style"]}};
     // AUTO_ORDER_END
 
     const PRODUCTS = [
@@ -1572,10 +1651,10 @@
         }
       },
 
-      // --- @sharon348279 (commerce_us isolated channel · 5 SKUs · tag: noahhome08-20) ---
+      // --- @badger.7920051 (Smart Kitchen & Daily Finds · 5 Legacy SKUs · tag: noahhome08-20) ---
       {
         id: 'chop',
-        owner: 'sharon348279',
+        owner: 'badger.7920051',
         tier: 'A_IMPULSE_COOKIE',
         keyword: 'CHOP',
         keywordAliases: ['chop', 'chopper', 'dicer', 'fullstar', 'veggie'],
@@ -1600,7 +1679,7 @@
       },
       {
         id: 'creami',
-        owner: 'sharon348279',
+        owner: 'badger.7920051',
         tier: 'B_NICHE_ANCHOR',
         keyword: 'PINT',
         keywordAliases: ['pint', 'scoop', 'creami', 'cream', 'creamy', 'nc301'],
@@ -1627,7 +1706,7 @@
       },
       {
         id: 'lock',
-        owner: 'sharon348279',
+        owner: 'badger.7920051',
         tier: 'B_NICHE_ANCHOR',
         keyword: 'LOCK',
         keywordAliases: ['lock', 'smartlock', 'e330', 'deadbolt'],
@@ -1652,7 +1731,7 @@
       },
       {
         id: 'opal',
-        owner: 'sharon348279',
+        owner: 'badger.7920051',
         tier: 'RETIRED_COLD_SCROLL',
         keyword: 'ICE',
         keywordAliases: ['ice', 'opal', 'nugget', 'icemaker'],
@@ -1669,7 +1748,7 @@
       },
       {
         id: 'cafe',
-        owner: 'sharon348279',
+        owner: 'badger.7920051',
         tier: 'RETIRED_COLD_SCROLL',
         keyword: 'CAFE',
         keywordAliases: ['cafe', 'espresso', 'breville', 'bes870'],
@@ -1695,10 +1774,10 @@
         }
       },
 
-      // --- @zanekelly90 (4 SKUs) ---
+      // --- @jellyfish.7027794 (Pet) & @tiger.3783648 (Beauty, Wellness & Style) ---
       {
         id: 'groom',
-        owner: 'zanekelly90',
+        owner: 'jellyfish.7027794',
         tier: 'S_CASH_COW',
         keyword: 'GROOM',
         keywordAliases: ['groom', 'shed', 'neakasa', 'petvac'],
@@ -1723,7 +1802,7 @@
       },
       {
         id: 'thera',
-        owner: 'zanekelly90',
+        owner: 'tiger.3783648',
         tier: 'B_NICHE_ANCHOR',
         keyword: 'RELIEF',
         keywordAliases: ['relief', 'gun', 'thera', 'there', 'theragun'],
@@ -1748,7 +1827,7 @@
       },
       {
         id: 'style',
-        owner: 'zanekelly90',
+        owner: 'tiger.3783648',
         tier: 'RETIRED_COLD_SCROLL',
         keyword: 'STYLE',
         keywordAliases: ['style', 'flexstyle', 'hairstyler', 'hd430'],
@@ -1765,7 +1844,7 @@
       },
       {
         id: 'glow',
-        owner: 'zanekelly90',
+        owner: 'tiger.3783648',
         tier: 'RETIRED_COLD_SCROLL',
         keyword: 'GLOW',
         keywordAliases: ['glow', 'cryoglow', 'ledmask'],
@@ -1792,11 +1871,7 @@
       }
     ];
     window.PRODUCTS = PRODUCTS;
-    // Remap retired channel owners to active replacements & merge 12 Archer 16%-31% High-Commission Amazon Attribution SKUs
-    for (const p of PRODUCTS) {
-      if (p.owner === 'sharon348279') p.owner = 'donna790565';
-      if (p.owner === 'zanekelly90') p.owner = 'kennethturner8115540';
-    }
+    // Merge 12 Archer 16%-31% High-Commission Amazon Attribution SKUs into active channel catalog
     const ARCHER_HIGH_PRODUCTS = [
       {
             "id": "blast",
@@ -2077,7 +2152,7 @@
       {
             "id": "stain",
             "itemNo": "09",
-            "owner": "kennethturner8115540",
+            "owner": "jellyfish.7027794",
             "tier": "S_ARCHER_HIGH",
             "isArcher": true,
             "commissionPct": 21,
@@ -2111,7 +2186,7 @@
       {
             "id": "groom",
             "itemNo": "10",
-            "owner": "kennethturner8115540",
+            "owner": "jellyfish.7027794",
             "tier": "S_ARCHER_HIGH",
             "isArcher": true,
             "commissionPct": 17,
@@ -2146,7 +2221,7 @@
       {
             "id": "batter",
             "itemNo": "11",
-            "owner": "donna790565",
+            "owner": "badger.7920051",
             "tier": "S_ARCHER_HIGH",
             "isArcher": true,
             "commissionPct": 26,
@@ -2180,7 +2255,7 @@
       {
             "id": "froth",
             "itemNo": "12",
-            "owner": "donna790565",
+            "owner": "badger.7920051",
             "tier": "S_ARCHER_HIGH",
             "isArcher": true,
             "commissionPct": 19,
@@ -2644,13 +2719,14 @@
       if (rawSrc === 'story' || rawSrc === 'ig_story') return 'story';
       if (rawSrc === 'bio' || rawSrc === 'ig' || rawSrc === 'profile') return 'bio';
       if (rawSrc === 'tk' || rawSrc === 'tiktok') return 'tk';
+      if (routing.isTkAttribution) return 'tk';
       const ref = (document.referrer || '').toLowerCase();
       if (ref.includes('instagram.com')) return initialKw ? 'dm' : 'bio';
       if (ref.includes('tiktok.com')) return 'tk';
       return initialKw ? 'dm' : 'bio';
     }
     const trafficSource = resolveTrafficSource();
-    const trafficAccount = activeAccountKey;
+    const trafficAccount = routing.trafficAccount || activeAccountKey;
     const trafficTrack = routing.pipelineTrack || 'creative_us';
     const cleanTagKey = ACTIVE_TAG.replace(/[^a-z0-9]/gi, '').toLowerCase();
 
