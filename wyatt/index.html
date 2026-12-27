@@ -2440,12 +2440,13 @@
           ? `${activeTags[hero.id]} · ${numPrefix}${hero.keyword}`
           : `${numPrefix}Code: ${hero.keyword}`;
       const isOpen = openAccordions.has(hero.id) ? 'open' : '';
+      const channelKey = hero.archerUrl ? 'archer' : 'assoc';
       const archerAttr = hero.archerUrl ? ` data-archer-url="${hero.archerUrl}"` : '';
 
       return `
-        <article class="featured-card" data-hero-sku="${hero.id}">
+        <article class="featured-card" data-hero-sku="${hero.id}" data-channel="${channelKey}">
           <div class="featured-top">
-            <a class="thumb-box" data-sku="${hero.id}" data-asin="${hero.asin}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">
+            <a class="thumb-box" data-sku="${hero.id}" data-asin="${hero.asin}" data-channel="${channelKey}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">
               <img src="${assetUrl(hero.thumb)}" alt="${hero.title}" loading="eager" style="${String(hero.thumb || '').includes('archer_') ? 'object-fit:contain;background:#fff;padding:4px;' : ''}" />
             </a>
             <div>
@@ -2458,10 +2459,10 @@
             </div>
           </div>
           <div class="cta-group">
-            <a class="btn-amazon" data-sku="${hero.id}" data-asin="${hero.asin}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">${getPrimaryHeroCtaText()}</a>
+            <a class="btn-amazon" data-sku="${hero.id}" data-asin="${hero.asin}" data-channel="${channelKey}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">${getPrimaryHeroCtaText()}</a>
             ${
               regionalUrl
-                ? `<a class="alt-link" data-sku="${hero.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Or check ${regionStore.label} →</a>`
+                ? `<a class="alt-link" data-sku="${hero.id}" data-channel="assoc" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Or check ${regionStore.label} →</a>`
                 : ''
             }
           </div>
@@ -2488,10 +2489,11 @@
       const tagText = `${numBadge} · ${p.keyword}`;
       const isHot = Boolean(p.isArcher) || idx < 4 || Boolean(activeTags[p.id]);
       const isArcherThumb = String(p.thumb || '').includes('archer_');
+      const channelKey = p.archerUrl ? 'archer' : 'assoc';
       const archerAttr = p.archerUrl ? ` data-archer-url="${p.archerUrl}"` : '';
       return `
-        <article class="grid-card ${idx < 4 ? 'rank-top' : ''}" data-grid-sku="${p.id}">
-          <a class="grid-thumb ${isArcherThumb ? 'clean-white' : ''}" data-sku="${p.id}" data-asin="${p.asin}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">
+        <article class="grid-card ${idx < 4 ? 'rank-top' : ''}" data-grid-sku="${p.id}" data-channel="${channelKey}">
+          <a class="grid-thumb ${isArcherThumb ? 'clean-white' : ''}" data-sku="${p.id}" data-asin="${p.asin}" data-channel="${channelKey}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">
             <img class="${isArcherThumb ? 'contain-thumb' : ''}" src="${assetUrl(p.thumb)}" alt="${p.title}" loading="${idx < 6 ? 'eager' : 'lazy'}" />
             <span class="thumb-tag ${isHot ? 'hot' : ''}">${tagText}</span>
           </a>
@@ -2499,8 +2501,8 @@
             <div class="grid-live-badge">Prime • Tap Photo or Button</div>
             <h2 class="grid-title">${p.title}</h2>
             <div class="grid-cta">
-              <a class="btn-amazon" data-sku="${p.id}" data-asin="${p.asin}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">${getGridCtaText()}</a>
-              ${regionalUrl ? `<a class="alt-link" data-sku="${p.id}" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Also on ${regionStore.label}</a>` : ''}
+              <a class="btn-amazon" data-sku="${p.id}" data-asin="${p.asin}" data-channel="${channelKey}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">${getGridCtaText()}</a>
+              ${regionalUrl ? `<a class="alt-link" data-sku="${p.id}" data-channel="assoc" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Also on ${regionStore.label}</a>` : ''}
             </div>
           </div>
         </article>
@@ -2744,6 +2746,12 @@
       const asin = link.getAttribute('data-asin') || '';
       const archerUrl = link.getAttribute('data-archer-url') || '';
       const isRegional = Boolean(link.getAttribute('data-region'));
+      const rawChannel = String(link.getAttribute('data-channel') || '').trim().toLowerCase();
+      const channelKey = !isRegional && (rawChannel === 'archer' || Boolean(archerUrl))
+        ? 'archer'
+        : rawChannel && /^[a-z0-9_]+$/.test(rawChannel)
+          ? rawChannel
+          : 'assoc';
       if (!sku || !href) return;
 
       const now = Date.now();
@@ -2756,7 +2764,9 @@
         const dayKey = getShanghaiDayKey();
         hitMetricSync('click_' + sku);
         hitMetricSync('clicks_total');
-        if (archerUrl) hitMetricSync('clicks_archer');
+        hitMetricSync('clicks_' + channelKey);
+        hitMetricSync('clicks_' + channelKey + '_' + dayKey);
+        hitMetricSync('clicks_' + channelKey + '_acc_' + trafficAccount);
         hitMetricSync('clicks_' + dayKey);
         hitMetricSync('clicks_src_' + trafficSource);
         hitMetricSync('clicks_acc_' + trafficAccount);
@@ -2766,9 +2776,11 @@
         if (countryResolved) {
           if (visitorCountry === 'US') {
             hitMetricSync('clicks_us');
+            hitMetricSync('clicks_' + channelKey + '_us');
             hitMetricSync('clicks_us_acc_' + trafficAccount);
           } else {
             hitMetricSync('clicks_non_us');
+            hitMetricSync('clicks_' + channelKey + '_non_us');
           }
         }
       }
