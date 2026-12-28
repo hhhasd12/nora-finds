@@ -2707,8 +2707,9 @@
       })
       .catch(() => {});
 
-    // Zero-blocking telemetry via sendBeacon + keepalive GET (never blocks userActivation!)
-    const METRIC_BASE = 'https://abacus.jasoncameron.dev/hit/norafinds0d8_live';
+    // Zero-blocking single-request telemetry via Cloudflare Workers + SQLite DO (zero rate-limit, native edge GeoIP)
+    const METRICS_TRACK_URL = 'https://metrics.mzygzyg.com/api/track';
+    const METRICS_GEO_URL = 'https://metrics.mzygzyg.com/api/geo';
     const noTrack = params.get('notrack') === '1';
     const BOT_UA_RE = /bot|crawl|spider|slurp|facebookexternalhit|facebot|meta-external|whatsapp|telegrambot|twitterbot|linkedinbot|discordbot|headless|phantom|puppeteer|playwright|lighthouse|pagespeed|curl|wget|python|go-http|axios|node-fetch|ahrefs|semrush|bingpreview|applebot/i;
 
@@ -2741,32 +2742,66 @@
       return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
     }
 
-    function hitMetricSync(key) {
-      if (isLikelyBot()) return;
-      const url = `${METRIC_BASE}/${key}`;
+    function makeEventId(prefix) {
       try {
-        if (typeof navigator.sendBeacon === 'function') {
-          navigator.sendBeacon(url);
+        if (window.crypto && typeof window.crypto.randomUUID === 'function') {
+          return `${prefix}_${window.crypto.randomUUID().replace(/-/g, '').slice(0, 24)}`;
         }
       } catch {}
+      return `${prefix}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 12)}`;
+    }
+
+    function sendTrackEvent(payload) {
+      if (isLikelyBot()) return;
+      const bodyStr = JSON.stringify({
+        eventId: payload.eventId || makeEventId(payload.event || 'ev'),
+        event: payload.event,
+        sku: payload.sku || '',
+        channel: payload.channel || '',
+        account: trafficAccount,
+        source: trafficSource,
+        track: trafficTrack,
+        tag: cleanTagKey,
+        exp: expGroup || '',
+        country: countryResolved ? visitorCountry : '',
+        path: (window.location.pathname || '/').slice(0, 96),
+      });
+      // Use text/plain to avoid CORS preflight OPTIONS so 1 single edge roundtrip records all dimensions;
+      // keepalive ensures zero drops during outbound Amazon app/web navigation, with sendBeacon fallback.
+      let sent = false;
       try {
-        fetch(url, {
-          method: 'GET',
-          mode: 'cors',
-          keepalive: true,
-          cache: 'no-store',
-        }).catch(() => {});
+        if (typeof fetch === 'function') {
+          fetch(METRICS_TRACK_URL, {
+            method: 'POST',
+            mode: 'cors',
+            keepalive: true,
+            cache: 'no-store',
+            headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+            body: bodyStr,
+          }).catch(() => {
+            try {
+              if (typeof navigator.sendBeacon === 'function') {
+                navigator.sendBeacon(METRICS_TRACK_URL, new Blob([bodyStr], { type: 'text/plain;charset=UTF-8' }));
+              }
+            } catch {}
+          });
+          sent = true;
+        }
       } catch {}
+      if (!sent) {
+        try {
+          if (typeof navigator.sendBeacon === 'function') {
+            navigator.sendBeacon(METRICS_TRACK_URL, new Blob([bodyStr], { type: 'text/plain;charset=UTF-8' }));
+          }
+        } catch {}
+      }
     }
 
     const recordedTools = new Set();
     function recordToolInteract(sku) {
       if (!sku || recordedTools.has(sku)) return;
       recordedTools.add(sku);
-      hitMetricSync('tool_use_' + sku);
-      hitMetricSync('tool_use_total');
-      hitMetricSync('tool_acc_' + trafficAccount);
-      hitMetricSync('tool_track_' + trafficTrack);
+      sendTrackEvent({ event: 'tool_use', sku });
     }
 
     function handleInteractiveControls(e) {
@@ -2836,28 +2871,11 @@
       lastClickTs = now;
 
       if (!isDupTap) {
-        const dayKey = getShanghaiDayKey();
-        hitMetricSync('click_' + sku);
-        hitMetricSync('clicks_total');
-        hitMetricSync('clicks_' + channelKey);
-        hitMetricSync('clicks_' + channelKey + '_' + dayKey);
-        hitMetricSync('clicks_' + channelKey + '_acc_' + trafficAccount);
-        hitMetricSync('clicks_' + dayKey);
-        hitMetricSync('clicks_src_' + trafficSource);
-        hitMetricSync('clicks_acc_' + trafficAccount);
-        hitMetricSync('clicks_track_' + trafficTrack);
-        hitMetricSync('clicks_tag_' + cleanTagKey);
-        if (expGroup) hitMetricSync('clicks_exp_' + expGroup);
-        if (countryResolved) {
-          if (visitorCountry === 'US') {
-            hitMetricSync('clicks_us');
-            hitMetricSync('clicks_' + channelKey + '_us');
-            hitMetricSync('clicks_us_acc_' + trafficAccount);
-          } else {
-            hitMetricSync('clicks_non_us');
-            hitMetricSync('clicks_' + channelKey + '_non_us');
-          }
-        }
+        sendTrackEvent({
+          event: 'click',
+          sku,
+          channel: channelKey,
+        });
       }
 
       const isPlainClick =
@@ -2911,12 +2929,12 @@
       try {
         const ac = new AbortController();
         const tid = setTimeout(() => ac.abort(), 1600);
-        const r = await fetch('https://api.country.is/', { signal: ac.signal, cache: 'no-store' });
+        const r = await fetch(METRICS_GEO_URL, { signal: ac.signal, cache: 'no-store' });
         clearTimeout(tid);
         if (r.ok) {
           const j = await r.json();
           const cc = String(j?.country || '').trim().toUpperCase();
-          if (/^[A-Z]{2}$/.test(cc)) {
+          if (/^[A-Z]{2}$/.test(cc) && cc !== 'XX' && cc !== 'T1') {
             visitorCountry = cc;
             countryResolved = true;
             try { sessionStorage.setItem('nf_cc', cc); } catch {}
@@ -2943,26 +2961,8 @@
         if (sessionStorage.getItem(pvGuardKey)) return;
         sessionStorage.setItem(pvGuardKey, '1');
       } catch {}
-      hitMetricSync('pageview');
-      hitMetricSync('pv_' + dayKey);
-      hitMetricSync('pv_src_' + trafficSource);
-      hitMetricSync('pv_acc_' + trafficAccount);
-      hitMetricSync('pv_track_' + trafficTrack);
-      hitMetricSync('pv_tag_' + cleanTagKey);
-      if (expGroup) hitMetricSync('pv_exp_' + expGroup);
-      const cc = await Promise.race([
-        countryPromise,
-        new Promise((resolve) => setTimeout(() => resolve(countryResolved ? visitorCountry : 'UNK'), 1700)),
-      ]);
-      if (cc === 'US') {
-        hitMetricSync('pv_us');
-        hitMetricSync('pv_us_acc_' + trafficAccount);
-      } else if (cc && cc !== 'UNK') {
-        hitMetricSync('pv_non_us');
-        if (['CA', 'GB', 'AU', 'IN', 'IR', 'TR', 'DE'].includes(cc)) {
-          hitMetricSync('pv_cc_' + cc.toLowerCase());
-        }
-      }
+      // Single edge POST — Cloudflare natively injects request.cf.country/region/city with zero latency!
+      sendTrackEvent({ event: 'pageview' });
     }
 
     if (!isLikelyBot()) {
