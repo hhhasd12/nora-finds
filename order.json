@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28 09:21（沪）",
+  "updatedAt": "2026-12-28 10:08（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
     "steam",
-    "jump",
-    "groom",
-    "proscan",
-    "foamgun",
-    "scrub",
     "blast",
     "bed",
+    "foamgun",
+    "jump",
     "scan",
+    "proscan",
+    "scrub",
+    "groom",
     "batter",
     "froth",
     "spray",
@@ -19,8 +19,10 @@
     "dash",
     "pump",
     "bissell",
+    "foam",
     "pan",
     "balm",
+    "pet",
     "crack",
     "clean",
     "light",
@@ -28,20 +30,18 @@
     "wood",
     "mug",
     "chop",
-    "pet",
     "tape",
     "mold",
-    "foam",
     "glass",
     "rust",
     "drain",
-    "thera",
     "tineco",
     "gb70",
     "creami",
     "lock",
-    "screen",
+    "thera",
     "glow",
+    "screen",
     "opal",
     "cafe",
     "style"
@@ -49,14 +49,14 @@
   "tags": {
     "stain": "Featured Pick",
     "steam": "Featured Pick",
-    "jump": "Featured Pick",
-    "groom": "Featured Pick",
-    "proscan": "Featured Pick",
-    "foamgun": "Featured Pick",
-    "scrub": "Featured Pick",
     "blast": "Featured Pick",
     "bed": "Featured Pick",
+    "foamgun": "Featured Pick",
+    "jump": "Featured Pick",
     "scan": "Featured Pick",
+    "proscan": "Featured Pick",
+    "scrub": "Featured Pick",
+    "groom": "Featured Pick",
     "batter": "Featured Pick",
     "froth": "Featured Pick",
     "spray": "Viral Reel",
@@ -64,42 +64,48 @@
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "steam",
+      "heroSku": "glass",
       "skus": [
+        "glass",
         "steam",
-        "scrub",
-        "blast",
         "bed",
+        "blast",
+        "stain",
+        "scrub",
         "spray",
         "vac",
         "bissell",
+        "foam",
         "pan",
         "balm",
+        "pet",
         "crack",
         "clean",
         "light",
         "scratch",
         "wood",
         "mug",
-        "pet",
+        "chop",
         "tape",
         "mold",
-        "foam",
-        "glass",
         "rust",
         "drain",
         "tineco"
       ]
     },
     "wyattfox901": {
-      "heroSku": "jump",
+      "heroSku": "balm",
       "skus": [
-        "jump",
-        "proscan",
+        "balm",
+        "light",
         "foamgun",
         "scan",
+        "jump",
+        "proscan",
         "dash",
         "pump",
+        "crack",
+        "scratch",
         "gb70",
         "screen"
       ]
@@ -116,6 +122,7 @@
       "skus": [
         "batter",
         "froth",
+        "foam",
         "chop",
         "creami",
         "lock",
@@ -124,8 +131,9 @@
       ]
     },
     "tiger.3783648": {
-      "heroSku": "thera",
+      "heroSku": "clean",
       "skus": [
+        "clean",
         "thera",
         "glow",
         "style"
@@ -149,7 +157,34 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 1237
+      "views": 1252
+    },
+    {
+      "id": "blast",
+      "keyword": "BLAST",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 0,
+      "views": 478
+    },
+    {
+      "id": "bed",
+      "keyword": "BED",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 0,
+      "views": 134
+    },
+    {
+      "id": "foamgun",
+      "keyword": "FOAMGUN",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 0,
+      "views": 128
     },
     {
       "id": "jump",
@@ -161,44 +196,17 @@
       "views": 126
     },
     {
-      "id": "groom",
-      "keyword": "GROOM",
+      "id": "scan",
+      "keyword": "SCAN",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 32
+      "views": 116
     },
     {
       "id": "proscan",
       "keyword": "PROSCAN",
-      "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 0
-    },
-    {
-      "id": "foamgun",
-      "keyword": "FOAMGUN",
-      "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 0
-    },
-    {
-      "id": "scrub",
-      "keyword": "SCRUB",
-      "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 0
-    },
-    {
-      "id": "blast",
-      "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
