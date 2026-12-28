@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 10:08（沪）",
+  "updatedAt": "2026-12-28 12:21（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -29,10 +29,10 @@
     "scratch",
     "wood",
     "mug",
+    "glass",
     "chop",
     "tape",
     "mold",
-    "glass",
     "rust",
     "drain",
     "tineco",
@@ -157,7 +157,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 1252
+      "views": 1269
     },
     {
       "id": "blast",
@@ -166,7 +166,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 478
+      "views": 485
     },
     {
       "id": "bed",
