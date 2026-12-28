@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 21:35（沪）",
+  "updatedAt": "2026-12-29 01:44（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -64,14 +64,14 @@
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "bissell",
+      "heroSku": "blast",
       "skus": [
+        "blast",
         "bissell",
         "glass",
         "chop",
         "steam",
         "bed",
-        "blast",
         "stain",
         "scrub",
         "batter",
