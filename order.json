@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 12:21（沪）",
+  "updatedAt": "2026-12-28 13:37（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -122,7 +122,6 @@
       "skus": [
         "batter",
         "froth",
-        "foam",
         "chop",
         "creami",
         "lock",
@@ -157,7 +156,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 1269
+      "views": 1271
     },
     {
       "id": "blast",
@@ -175,7 +174,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 134
+      "views": 135
     },
     {
       "id": "foamgun",
