@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 05:45（沪）",
+  "updatedAt": "2026-12-29 07:16（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -16,9 +16,9 @@
     "froth",
     "spray",
     "vac",
+    "bissell",
     "dash",
     "pump",
-    "bissell",
     "foam",
     "pan",
     "balm",
@@ -64,10 +64,10 @@
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "bissell",
+      "heroSku": "blast",
       "skus": [
-        "bissell",
         "blast",
+        "bissell",
         "glass",
         "chop",
         "steam",
@@ -96,8 +96,9 @@
       ]
     },
     "wyattfox901": {
-      "heroSku": "scan",
+      "heroSku": "pump",
       "skus": [
+        "pump",
         "scan",
         "balm",
         "light",
@@ -105,7 +106,6 @@
         "jump",
         "proscan",
         "dash",
-        "pump",
         "crack",
         "scratch",
         "gb70",
@@ -159,7 +159,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 1280
+      "views": 1288
     },
     {
       "id": "blast",
@@ -177,7 +177,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 138
+      "views": 139
     },
     {
       "id": "foamgun",
