@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28 13:37（沪）",
+  "updatedAt": "2026-12-28 16:52（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
     "steam",
-    "blast",
-    "bed",
     "foamgun",
     "jump",
     "scan",
+    "blast",
     "proscan",
     "scrub",
+    "bed",
     "groom",
     "batter",
     "froth",
@@ -29,10 +29,10 @@
     "scratch",
     "wood",
     "mug",
-    "glass",
     "chop",
     "tape",
     "mold",
+    "glass",
     "rust",
     "drain",
     "tineco",
@@ -49,13 +49,13 @@
   "tags": {
     "stain": "Featured Pick",
     "steam": "Featured Pick",
-    "blast": "Featured Pick",
-    "bed": "Featured Pick",
     "foamgun": "Featured Pick",
     "jump": "Featured Pick",
     "scan": "Featured Pick",
+    "blast": "Featured Pick",
     "proscan": "Featured Pick",
     "scrub": "Featured Pick",
+    "bed": "Featured Pick",
     "groom": "Featured Pick",
     "batter": "Featured Pick",
     "froth": "Featured Pick",
@@ -156,25 +156,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 1271
-    },
-    {
-      "id": "blast",
-      "keyword": "BLAST",
-      "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 485
-    },
-    {
-      "id": "bed",
-      "keyword": "BED",
-      "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 135
+      "views": 1129
     },
     {
       "id": "foamgun",
@@ -204,8 +186,26 @@
       "views": 116
     },
     {
+      "id": "blast",
+      "keyword": "BLAST",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 0,
+      "views": 0
+    },
+    {
       "id": "proscan",
       "keyword": "PROSCAN",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 0,
+      "views": 0
+    },
+    {
+      "id": "scrub",
+      "keyword": "SCRUB",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
