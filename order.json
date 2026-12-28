@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 05:15（沪）",
+  "updatedAt": "2026-12-29 05:45（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -96,12 +96,12 @@
       ]
     },
     "wyattfox901": {
-      "heroSku": "balm",
+      "heroSku": "scan",
       "skus": [
+        "scan",
         "balm",
         "light",
         "foamgun",
-        "scan",
         "jump",
         "proscan",
         "dash",
