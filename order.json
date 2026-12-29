@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29 13:43（沪）",
+  "updatedAt": "2026-12-29 15:55（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
     "steam",
     "blast",
-    "bed",
     "scan",
+    "bed",
     "foamgun",
     "jump",
     "proscan",
@@ -50,8 +50,8 @@
     "stain": "Featured Pick",
     "steam": "Featured Pick",
     "blast": "Featured Pick",
-    "bed": "Featured Pick",
     "scan": "Featured Pick",
+    "bed": "Featured Pick",
     "foamgun": "Featured Pick",
     "jump": "Featured Pick",
     "proscan": "Featured Pick",
@@ -168,7 +168,16 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 730
+      "views": 866
+    },
+    {
+      "id": "scan",
+      "keyword": "SCAN",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 0,
+      "views": 140
     },
     {
       "id": "bed",
@@ -178,15 +187,6 @@
       "d6h": 0,
       "d24h": 0,
       "views": 139
-    },
-    {
-      "id": "scan",
-      "keyword": "SCAN",
-      "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 137
     },
     {
       "id": "foamgun",
@@ -213,7 +213,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 10
+      "views": 27
     }
   ]
 }
