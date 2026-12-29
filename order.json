@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29 07:16（沪）",
+  "updatedAt": "2026-12-29 08:16（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
     "steam",
     "blast",
     "bed",
+    "scan",
     "foamgun",
     "jump",
-    "scan",
     "proscan",
     "scrub",
     "groom",
@@ -17,8 +17,8 @@
     "spray",
     "vac",
     "bissell",
-    "dash",
     "pump",
+    "dash",
     "foam",
     "pan",
     "balm",
@@ -51,9 +51,9 @@
     "steam": "Featured Pick",
     "blast": "Featured Pick",
     "bed": "Featured Pick",
+    "scan": "Featured Pick",
     "foamgun": "Featured Pick",
     "jump": "Featured Pick",
-    "scan": "Featured Pick",
     "proscan": "Featured Pick",
     "scrub": "Featured Pick",
     "groom": "Featured Pick",
@@ -64,17 +64,17 @@
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "blast",
+      "heroSku": "batter",
       "skus": [
+        "batter",
+        "steam",
         "blast",
         "bissell",
         "glass",
         "chop",
-        "steam",
         "bed",
         "stain",
         "scrub",
-        "batter",
         "froth",
         "spray",
         "vac",
@@ -180,6 +180,15 @@
       "views": 139
     },
     {
+      "id": "scan",
+      "keyword": "SCAN",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 0,
+      "views": 134
+    },
+    {
       "id": "foamgun",
       "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
@@ -196,15 +205,6 @@
       "d6h": 0,
       "d24h": 0,
       "views": 126
-    },
-    {
-      "id": "scan",
-      "keyword": "SCAN",
-      "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 116
     },
     {
       "id": "proscan",
