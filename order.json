@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 20:09（沪）",
+  "updatedAt": "2026-12-29 21:09（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -71,10 +71,10 @@
         "bissell",
         "glass",
         "bed",
+        "scrub",
         "batter",
         "chop",
         "stain",
-        "scrub",
         "froth",
         "spray",
         "vac",
@@ -168,7 +168,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 996
+      "views": 1018
     },
     {
       "id": "proscan",
@@ -177,7 +177,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 182
+      "views": 190
     },
     {
       "id": "scan",
@@ -186,7 +186,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 142
+      "views": 143
     },
     {
       "id": "bed",
