@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 21:09（沪）",
+  "updatedAt": "2026-12-30 05:12（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -64,14 +64,14 @@
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "steam",
+      "heroSku": "scrub",
       "skus": [
+        "scrub",
         "steam",
         "blast",
         "bissell",
         "glass",
         "bed",
-        "scrub",
         "batter",
         "chop",
         "stain",
@@ -159,7 +159,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 1288
+      "views": 1289
     },
     {
       "id": "blast",
@@ -168,7 +168,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 1018
+      "views": 1205
     },
     {
       "id": "proscan",
@@ -177,7 +177,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 190
+      "views": 331
     },
     {
       "id": "scan",
@@ -195,7 +195,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 139
+      "views": 141
     },
     {
       "id": "foamgun",
