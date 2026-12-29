@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 09:55（沪）",
+  "updatedAt": "2026-12-29 13:43（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -67,12 +67,12 @@
       "heroSku": "steam",
       "skus": [
         "steam",
-        "batter",
         "blast",
         "bissell",
         "glass",
-        "chop",
         "bed",
+        "batter",
+        "chop",
         "stain",
         "scrub",
         "froth",
@@ -168,7 +168,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 600
+      "views": 730
     },
     {
       "id": "bed",
@@ -213,7 +213,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 2
+      "views": 10
     }
   ]
 }
