@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 07:13（沪）",
+  "updatedAt": "2026-12-30 07:43（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -72,10 +72,10 @@
         "blast",
         "bissell",
         "glass",
+        "froth",
         "batter",
         "chop",
         "stain",
-        "froth",
         "spray",
         "vac",
         "foam",
