@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 08:54（沪）",
+  "updatedAt": "2026-12-29 09:24（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -9,8 +9,8 @@
     "scan",
     "foamgun",
     "jump",
-    "proscan",
     "scrub",
+    "proscan",
     "groom",
     "batter",
     "froth",
@@ -54,8 +54,8 @@
     "scan": "Featured Pick",
     "foamgun": "Featured Pick",
     "jump": "Featured Pick",
-    "proscan": "Featured Pick",
     "scrub": "Featured Pick",
+    "proscan": "Featured Pick",
     "groom": "Featured Pick",
     "batter": "Featured Pick",
     "froth": "Featured Pick",
@@ -96,15 +96,15 @@
       ]
     },
     "wyattfox901": {
-      "heroSku": "pump",
+      "heroSku": "proscan",
       "skus": [
+        "proscan",
         "pump",
         "scan",
         "balm",
         "light",
         "foamgun",
         "jump",
-        "proscan",
         "dash",
         "crack",
         "scratch",
@@ -168,7 +168,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 485
+      "views": 544
     },
     {
       "id": "bed",
@@ -186,7 +186,7 @@
       "d2h": 0,
       "d6h": 0,
       "d24h": 0,
-      "views": 136
+      "views": 137
     },
     {
       "id": "foamgun",
@@ -207,8 +207,8 @@
       "views": 126
     },
     {
-      "id": "proscan",
-      "keyword": "PROSCAN",
+      "id": "scrub",
+      "keyword": "SCRUB",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
