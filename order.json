@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 09:42（沪）",
+  "updatedAt": "2026-12-30 10:06（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "steam",
@@ -70,8 +70,8 @@
         "steam",
         "blast",
         "glass",
-        "scrub",
         "bed",
+        "scrub",
         "froth",
         "batter",
         "chop",
@@ -157,7 +157,7 @@
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
       "d2h": 2,
-      "d6h": 102,
+      "d6h": 54,
       "d24h": 1730,
       "views": 1730
     },
@@ -175,7 +175,7 @@
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
       "d2h": 6,
-      "d6h": 23,
+      "d6h": 13,
       "d24h": 339,
       "views": 339
     },
@@ -183,10 +183,10 @@
       "id": "bed",
       "keyword": "BED",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 148,
-      "d6h": 148,
-      "d24h": 289,
-      "views": 289
+      "d2h": 152,
+      "d6h": 152,
+      "d24h": 293,
+      "views": 293
     },
     {
       "id": "scan",
