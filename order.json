@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 11:57（沪）",
+  "updatedAt": "2026-12-30 15:58（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "steam",
@@ -14,6 +14,8 @@
     "groom",
     "batter",
     "froth",
+    "press",
+    "door",
     "spray",
     "vac",
     "bissell",
@@ -59,6 +61,8 @@
     "groom": "Featured Pick",
     "batter": "Featured Pick",
     "froth": "Featured Pick",
+    "press": "Featured Pick",
+    "door": "Featured Pick",
     "spray": "Viral Reel",
     "vac": "Viral Reel"
   },
@@ -76,6 +80,8 @@
         "batter",
         "chop",
         "stain",
+        "press",
+        "door",
         "spray",
         "vac",
         "foam",
@@ -148,18 +154,18 @@
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 3,
-      "d24h": 126,
+      "d6h": 0,
+      "d24h": 116,
       "views": 2563
     },
     {
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 39,
-      "d24h": 515,
-      "views": 1730
+      "d2h": 166,
+      "d6h": 166,
+      "d24h": 545,
+      "views": 1896
     },
     {
       "id": "stain",
@@ -175,18 +181,18 @@
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 8,
-      "d24h": 329,
+      "d6h": 0,
+      "d24h": 312,
       "views": 339
     },
     {
       "id": "bed",
       "keyword": "BED",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 6,
-      "d6h": 154,
-      "d24h": 156,
-      "views": 295
+      "d2h": 7,
+      "d6h": 13,
+      "d24h": 163,
+      "views": 302
     },
     {
       "id": "scan",
@@ -194,17 +200,17 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 6,
+      "d24h": 3,
       "views": 259
     },
     {
       "id": "scrub",
       "keyword": "SCRUB",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 151,
-      "d24h": 151,
-      "views": 151
+      "d2h": 5,
+      "d6h": 5,
+      "d24h": 156,
+      "views": 156
     },
     {
       "id": "foamgun",
