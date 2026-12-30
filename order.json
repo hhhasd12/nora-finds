@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 05:28（沪）",
+  "updatedAt": "2026-12-31 05:58（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "steam",
@@ -8,8 +8,8 @@
     "proscan",
     "bed",
     "scan",
-    "scrub",
     "foamgun",
+    "scrub",
     "jump",
     "press",
     "door",
@@ -55,8 +55,8 @@
     "proscan": "Featured Pick",
     "bed": "Featured Pick",
     "scan": "Featured Pick",
-    "scrub": "Featured Pick",
     "foamgun": "Featured Pick",
+    "scrub": "Featured Pick",
     "jump": "Featured Pick",
     "press": "Featured Pick",
     "door": "Featured Pick",
@@ -162,10 +162,10 @@
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 3,
-      "d6h": 17,
-      "d24h": 251,
-      "views": 1942
+      "d2h": 221,
+      "d6h": 235,
+      "d24h": 471,
+      "views": 2162
     },
     {
       "id": "stain",
@@ -190,7 +190,7 @@
       "keyword": "BED",
       "tier": "S_ARCHER_HIGH",
       "d2h": 1,
-      "d6h": 8,
+      "d6h": 7,
       "d24h": 188,
       "views": 329
     },
@@ -204,22 +204,22 @@
       "views": 260
     },
     {
-      "id": "scrub",
-      "keyword": "SCRUB",
-      "tier": "S_ARCHER_HIGH",
-      "d2h": 1,
-      "d6h": 1,
-      "d24h": 160,
-      "views": 160
-    },
-    {
       "id": "foamgun",
       "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 128
+      "d2h": 61,
+      "d6h": 61,
+      "d24h": 61,
+      "views": 189
+    },
+    {
+      "id": "scrub",
+      "keyword": "SCRUB",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 2,
+      "d6h": 2,
+      "d24h": 161,
+      "views": 161
     }
   ]
 }
