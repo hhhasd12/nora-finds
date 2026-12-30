@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 09:26（沪）",
+  "updatedAt": "2026-12-30 09:42（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "steam",
@@ -70,8 +70,8 @@
         "steam",
         "blast",
         "glass",
-        "bed",
         "scrub",
+        "bed",
         "froth",
         "batter",
         "chop",
@@ -183,10 +183,10 @@
       "id": "bed",
       "keyword": "BED",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 143,
-      "d6h": 143,
-      "d24h": 284,
-      "views": 284
+      "d2h": 148,
+      "d6h": 148,
+      "d24h": 289,
+      "views": 289
     },
     {
       "id": "scan",
@@ -201,10 +201,10 @@
       "id": "scrub",
       "keyword": "SCRUB",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 4,
-      "d6h": 146,
-      "d24h": 146,
-      "views": 146
+      "d2h": 9,
+      "d6h": 151,
+      "d24h": 151,
+      "views": 151
     },
     {
       "id": "foamgun",
