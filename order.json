@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 16:27（沪）",
+  "updatedAt": "2026-12-30 21:54（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "steam",
@@ -76,8 +76,8 @@
         "bed",
         "scrub",
         "glass",
-        "froth",
         "batter",
+        "froth",
         "chop",
         "stain",
         "press",
@@ -155,17 +155,17 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 107,
+      "d24h": 11,
       "views": 2563
     },
     {
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 176,
-      "d6h": 176,
-      "d24h": 540,
-      "views": 1906
+      "d2h": 0,
+      "d6h": 23,
+      "d24h": 416,
+      "views": 1919
     },
     {
       "id": "stain",
@@ -182,17 +182,17 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 309,
+      "d24h": 149,
       "views": 339
     },
     {
       "id": "bed",
       "keyword": "BED",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 9,
-      "d6h": 9,
-      "d24h": 165,
-      "views": 304
+      "d2h": 0,
+      "d6h": 8,
+      "d24h": 171,
+      "views": 310
     },
     {
       "id": "scan",
@@ -200,15 +200,15 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 3,
+      "d24h": 0,
       "views": 259
     },
     {
       "id": "scrub",
       "keyword": "SCRUB",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 8,
-      "d6h": 8,
+      "d2h": 0,
+      "d6h": 3,
       "d24h": 159,
       "views": 159
     },
