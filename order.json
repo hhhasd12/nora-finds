@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 03:57（沪）",
+  "updatedAt": "2026-12-31 05:28（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "steam",
@@ -105,11 +105,11 @@
       "heroSku": "proscan",
       "skus": [
         "proscan",
+        "foamgun",
         "pump",
         "scan",
         "balm",
         "light",
-        "foamgun",
         "jump",
         "dash",
         "crack",
@@ -154,18 +154,18 @@
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 3,
-      "d24h": 7,
+      "d6h": 1,
+      "d24h": 6,
       "views": 2566
     },
     {
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 10,
-      "d6h": 22,
-      "d24h": 313,
-      "views": 1941
+      "d2h": 3,
+      "d6h": 17,
+      "d24h": 251,
+      "views": 1942
     },
     {
       "id": "stain",
@@ -180,26 +180,26 @@
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 2,
-      "d6h": 4,
-      "d24h": 27,
+      "d2h": 0,
+      "d6h": 3,
+      "d24h": 12,
       "views": 343
     },
     {
       "id": "bed",
       "keyword": "BED",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 4,
-      "d6h": 18,
-      "d24h": 187,
-      "views": 328
+      "d2h": 1,
+      "d6h": 8,
+      "d24h": 188,
+      "views": 329
     },
     {
       "id": "scan",
       "keyword": "SCAN",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 1,
+      "d6h": 0,
       "d24h": 1,
       "views": 260
     },
@@ -207,10 +207,10 @@
       "id": "scrub",
       "keyword": "SCRUB",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 159,
-      "views": 159
+      "d2h": 1,
+      "d6h": 1,
+      "d24h": 160,
+      "views": 160
     },
     {
       "id": "foamgun",
