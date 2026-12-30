@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 06:58（沪）",
+  "updatedAt": "2026-12-31 07:59（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -11,11 +11,11 @@
     "foamgun",
     "scrub",
     "jump",
+    "press",
     "door",
     "groom",
     "batter",
     "froth",
-    "press",
     "spray",
     "vac",
     "bissell",
@@ -58,11 +58,11 @@
     "foamgun": "Featured Pick",
     "scrub": "Featured Pick",
     "jump": "Featured Pick",
+    "press": "Featured Pick",
     "door": "Featured Pick",
     "groom": "Featured Pick",
     "batter": "Featured Pick",
     "froth": "Featured Pick",
-    "press": "Featured Pick",
     "spray": "Viral Reel",
     "vac": "Viral Reel"
   },
@@ -79,7 +79,6 @@
         "glass",
         "batter",
         "froth",
-        "chop",
         "stain",
         "door",
         "spray",
@@ -94,6 +93,7 @@
         "scratch",
         "wood",
         "mug",
+        "chop",
         "tape",
         "mold",
         "rust",
@@ -153,10 +153,10 @@
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 916,
-      "d6h": 929,
-      "d24h": 1130,
-      "views": 2858
+      "d2h": 1009,
+      "d6h": 1240,
+      "d24h": 1443,
+      "views": 3171
     },
     {
       "id": "steam",
@@ -180,10 +180,10 @@
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 3,
-      "d24h": 10,
-      "views": 343
+      "d2h": 9,
+      "d6h": 11,
+      "d24h": 19,
+      "views": 352
     },
     {
       "id": "bed",
@@ -207,7 +207,7 @@
       "id": "foamgun",
       "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 124,
+      "d2h": 63,
       "d6h": 124,
       "d24h": 124,
       "views": 252
@@ -216,9 +216,9 @@
       "id": "scrub",
       "keyword": "SCRUB",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 1,
+      "d2h": 0,
       "d6h": 2,
-      "d24h": 20,
+      "d24h": 19,
       "views": 161
     }
   ]
