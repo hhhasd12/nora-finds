@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30 08:14（沪）",
+  "updatedAt": "2026-12-30 09:26（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
-    "stain",
     "steam",
     "blast",
+    "stain",
     "proscan",
-    "scrub",
-    "scan",
     "bed",
+    "scan",
+    "scrub",
     "foamgun",
     "jump",
     "groom",
@@ -20,12 +20,12 @@
     "pump",
     "dash",
     "foam",
-    "pan",
     "balm",
+    "pan",
+    "light",
     "pet",
     "crack",
     "clean",
-    "light",
     "scratch",
     "wood",
     "mug",
@@ -47,13 +47,13 @@
     "style"
   ],
   "tags": {
-    "stain": "Featured Pick",
     "steam": "Featured Pick",
     "blast": "Featured Pick",
+    "stain": "Featured Pick",
     "proscan": "Featured Pick",
-    "scrub": "Featured Pick",
-    "scan": "Featured Pick",
     "bed": "Featured Pick",
+    "scan": "Featured Pick",
+    "scrub": "Featured Pick",
     "foamgun": "Featured Pick",
     "jump": "Featured Pick",
     "groom": "Featured Pick",
@@ -64,14 +64,14 @@
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "bed",
+      "heroSku": "bissell",
       "skus": [
-        "bed",
-        "scrub",
+        "bissell",
         "steam",
         "blast",
-        "bissell",
         "glass",
+        "bed",
+        "scrub",
         "froth",
         "batter",
         "chop",
@@ -79,12 +79,12 @@
         "spray",
         "vac",
         "foam",
-        "pan",
         "balm",
+        "pan",
+        "light",
         "pet",
         "crack",
         "clean",
-        "light",
         "scratch",
         "wood",
         "mug",
@@ -100,9 +100,9 @@
       "skus": [
         "proscan",
         "pump",
+        "light",
         "scan",
         "balm",
-        "light",
         "foamgun",
         "jump",
         "dash",
@@ -144,49 +144,49 @@
   },
   "topMomentum": [
     {
-      "id": "stain",
-      "keyword": "STAIN",
-      "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 1355
-    },
-    {
       "id": "steam",
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 1289
+      "d6h": 4,
+      "d24h": 2563,
+      "views": 2563
     },
     {
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
+      "d2h": 2,
+      "d6h": 102,
+      "d24h": 1730,
+      "views": 1730
+    },
+    {
+      "id": "stain",
+      "keyword": "STAIN",
+      "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 0,
-      "views": 1244
+      "d24h": 1355,
+      "views": 1355
     },
     {
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 335
+      "d2h": 6,
+      "d6h": 23,
+      "d24h": 339,
+      "views": 339
     },
     {
-      "id": "scrub",
-      "keyword": "SCRUB",
+      "id": "bed",
+      "keyword": "BED",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 145
+      "d2h": 143,
+      "d6h": 143,
+      "d24h": 284,
+      "views": 284
     },
     {
       "id": "scan",
@@ -194,17 +194,17 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 0,
-      "views": 143
+      "d24h": 259,
+      "views": 259
     },
     {
-      "id": "bed",
-      "keyword": "BED",
+      "id": "scrub",
+      "keyword": "SCRUB",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 141
+      "d2h": 4,
+      "d6h": 146,
+      "d24h": 146,
+      "views": 146
     },
     {
       "id": "foamgun",
@@ -212,7 +212,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 0,
+      "d24h": 128,
       "views": 128
     }
   ]
