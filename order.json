@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 07:59（沪）",
+  "updatedAt": "2026-12-31 08:29（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -9,9 +9,9 @@
     "bed",
     "scan",
     "foamgun",
+    "press",
     "scrub",
     "jump",
-    "press",
     "door",
     "groom",
     "batter",
@@ -56,9 +56,9 @@
     "bed": "Featured Pick",
     "scan": "Featured Pick",
     "foamgun": "Featured Pick",
+    "press": "Featured Pick",
     "scrub": "Featured Pick",
     "jump": "Featured Pick",
-    "press": "Featured Pick",
     "door": "Featured Pick",
     "groom": "Featured Pick",
     "batter": "Featured Pick",
@@ -72,8 +72,8 @@
       "skus": [
         "bissell",
         "blast",
-        "bed",
         "press",
+        "bed",
         "scrub",
         "steam",
         "glass",
@@ -153,10 +153,10 @@
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 1009,
-      "d6h": 1240,
-      "d24h": 1443,
-      "views": 3171
+      "d2h": 1127,
+      "d6h": 1358,
+      "d24h": 1559,
+      "views": 3289
     },
     {
       "id": "steam",
@@ -180,10 +180,10 @@
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 9,
-      "d6h": 11,
-      "d24h": 19,
-      "views": 352
+      "d2h": 29,
+      "d6h": 31,
+      "d24h": 37,
+      "views": 372
     },
     {
       "id": "bed",
@@ -191,7 +191,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 5,
-      "d24h": 188,
+      "d24h": 70,
       "views": 329
     },
     {
@@ -213,13 +213,13 @@
       "views": 252
     },
     {
-      "id": "scrub",
-      "keyword": "SCRUB",
+      "id": "press",
+      "keyword": "PRESS",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 2,
-      "d24h": 19,
-      "views": 161
+      "d2h": 165,
+      "d6h": 165,
+      "d24h": 165,
+      "views": 165
     }
   ]
 }
