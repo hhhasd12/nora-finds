@@ -814,7 +814,7 @@
       </div>
     </section>
 
-    <section id="heroContainer" aria-label="Featured Amazon product"></section>
+    <section id="heroContainer" data-cta="View Live Price &amp; Reviews on Amazon →" aria-label="Featured Amazon product"></section>
 
     <div class="chips" id="chipBar"></div>
 
@@ -823,7 +823,7 @@
       <span>Tap photo → Amazon</span>
     </div>
 
-    <section id="gridContainer" aria-label="More recommended Amazon products"></section>
+    <section id="gridContainer" data-cta="View Live Price on Amazon →" aria-label="More recommended Amazon products"></section>
 
     <div id="emptyState" class="empty-state">
       <p>No guide matched that code. Try SPOT, PUMP, PINT, RELIEF, GROOM, JUMP, VAC, or SPRAY.</p>
@@ -1045,30 +1045,6 @@
       return 'desktop';
     }
 
-    function buildAmazonJumpTargets(asin, tag, ua, maxTouchPoints, archerUrl = '') {
-      const cleanAsin = String(asin || '').trim();
-      const cleanTag = String(tag || 'norafinds0d8-20').trim();
-      const cleanArcher = String(archerUrl || '').trim();
-      const webUrl = cleanArcher && /^https:\/\/www\.amazon\.com\/dp\//i.test(cleanArcher)
-        ? cleanArcher
-        : `https://www.amazon.com/dp/${cleanAsin}?tag=${encodeURIComponent(cleanTag)}&linkCode=ll1`;
-      const strippedPath = webUrl.replace(/^https?:\/\//i, '');
-      const platform = detectPlatformFromUA(ua, maxTouchPoints);
-      if (platform === 'android') {
-        const intentUri =
-          `intent://${strippedPath}` +
-          `#Intent;scheme=com.amazon.mobile.shopping.web;package=com.amazon.mShop.android.shopping;` +
-          `S.browser_fallback_url=${encodeURIComponent(webUrl)};end`;
-        return { platform, primaryUri: intentUri, fallbackUri: webUrl, webUrl, isArcher: Boolean(cleanArcher) };
-      }
-      if (platform === 'ios') {
-        const iosSchemeUri = `com.amazon.mobile.shopping.web://${strippedPath}`;
-        return { platform, primaryUri: iosSchemeUri, fallbackUri: webUrl, webUrl, isArcher: Boolean(cleanArcher) };
-      }
-      return { platform: 'desktop', primaryUri: webUrl, fallbackUri: webUrl, webUrl, isArcher: Boolean(cleanArcher) };
-    }
-    window.buildAmazonJumpTargets = buildAmazonJumpTargets;
-
     const params = new URLSearchParams(window.location.search);
     const routing = resolveActiveRouting(window.location.search, window.location.pathname);
     const ASSET_PREFIX = window.__NF_ASSET_PREFIX || (routing.isSubdir ? '../' : '');
@@ -1078,7 +1054,7 @@
     const expGroup = routing.expGroup;
     const ACTIVE_TAG = routing.tag;
     const clientPlatform = detectPlatformFromUA(navigator.userAgent, navigator.maxTouchPoints);
-    const isMobileClient = clientPlatform === 'ios' || clientPlatform === 'android';
+    const outboundTarget = clientPlatform === 'desktop' ? '_blank' : '_self';
 
     function assetUrl(rel) {
       if (!rel || /^https?:\/\//i.test(rel) || rel.startsWith('/') || rel.startsWith('../')) return rel;
@@ -2604,7 +2580,7 @@
               <div>${opt.verdict}</div>
               ${
                 altHref
-                  ? `<a class="verdict-alt-btn" data-sku="${opt.altSku || p.id}" data-asin="${opt.altAsin}" href="${altHref}" target="_blank" rel="noopener sponsored">${opt.altTitle}</a>`
+                  ? `<a class="verdict-alt-btn" data-sku="${opt.altSku || p.id}" data-asin="${opt.altAsin}" href="${altHref}" target="${outboundTarget}" rel="noopener sponsored">${opt.altTitle}</a>`
                   : ''
               }
             </div>
@@ -2639,16 +2615,6 @@
       return '';
     }
 
-    function getPrimaryHeroCtaText() {
-      return isMobileClient
-        ? 'Open in Amazon App (Check Live Price & Deal) →'
-        : 'View Live Price & Reviews on Amazon →';
-    }
-
-    function getGridCtaText() {
-      return isMobileClient ? 'Open in Amazon App →' : 'View Live Price on Amazon →';
-    }
-
     function resolveOutboundUrl(p) {
       if (p.archerUrl && /^https:\/\/www\.amazon\.com\/dp\//i.test(p.archerUrl)) {
         return p.archerUrl;
@@ -2671,12 +2637,11 @@
           : `${numPrefix}Code: ${hero.keyword}`;
       const isOpen = openAccordions.has(hero.id) ? 'open' : '';
       const channelKey = hero.archerUrl ? 'archer' : 'assoc';
-      const archerAttr = hero.archerUrl ? ` data-archer-url="${hero.archerUrl}"` : '';
 
       return `
         <article class="featured-card" data-hero-sku="${hero.id}" data-channel="${channelKey}">
           <div class="featured-top">
-            <a class="thumb-box" data-sku="${hero.id}" data-asin="${hero.asin}" data-channel="${channelKey}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">
+            <a class="thumb-box" data-sku="${hero.id}" data-asin="${hero.asin}" data-channel="${channelKey}" href="${dpUrl}" target="${outboundTarget}" rel="noopener sponsored">
               <img src="${assetUrl(hero.thumb)}" alt="${hero.title}" loading="eager" style="${String(hero.thumb || '').includes('archer_') ? 'object-fit:contain;background:#fff;padding:4px;' : ''}" />
             </a>
             <div>
@@ -2689,10 +2654,10 @@
             </div>
           </div>
           <div class="cta-group">
-            <a class="btn-amazon" data-sku="${hero.id}" data-asin="${hero.asin}" data-channel="${channelKey}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">${getPrimaryHeroCtaText()}</a>
+            <a class="btn-amazon" data-sku="${hero.id}" data-asin="${hero.asin}" data-channel="${channelKey}" href="${dpUrl}" target="${outboundTarget}" rel="noopener sponsored">${heroContainer.dataset.cta}</a>
             ${
               regionalUrl
-                ? `<a class="alt-link" data-sku="${hero.id}" data-channel="assoc" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Or check ${regionStore.label} →</a>`
+                ? `<a class="alt-link" data-sku="${hero.id}" data-channel="assoc" data-region="${visitorCountry}" href="${regionalUrl}" target="${outboundTarget}" rel="noopener sponsored">Or check ${regionStore.label} →</a>`
                 : ''
             }
           </div>
@@ -2720,10 +2685,9 @@
       const isHot = Boolean(p.isArcher) || idx < 4 || Boolean(activeTags[p.id]);
       const isArcherThumb = String(p.thumb || '').includes('archer_');
       const channelKey = p.archerUrl ? 'archer' : 'assoc';
-      const archerAttr = p.archerUrl ? ` data-archer-url="${p.archerUrl}"` : '';
       return `
         <article class="grid-card ${idx < 4 ? 'rank-top' : ''}" data-grid-sku="${p.id}" data-channel="${channelKey}">
-          <a class="grid-thumb ${isArcherThumb ? 'clean-white' : ''}" data-sku="${p.id}" data-asin="${p.asin}" data-channel="${channelKey}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">
+          <a class="grid-thumb ${isArcherThumb ? 'clean-white' : ''}" data-sku="${p.id}" data-asin="${p.asin}" data-channel="${channelKey}" href="${dpUrl}" target="${outboundTarget}" rel="noopener sponsored">
             <img class="${isArcherThumb ? 'contain-thumb' : ''}" src="${assetUrl(p.thumb)}" alt="${p.title}" loading="${idx < 6 ? 'eager' : 'lazy'}" />
             <span class="thumb-tag ${isHot ? 'hot' : ''}">${tagText}</span>
           </a>
@@ -2731,8 +2695,8 @@
             <div class="grid-live-badge">Prime • Tap Photo or Button</div>
             <h2 class="grid-title">${p.title}</h2>
             <div class="grid-cta">
-              <a class="btn-amazon" data-sku="${p.id}" data-asin="${p.asin}" data-channel="${channelKey}"${archerAttr} href="${dpUrl}" target="_blank" rel="noopener sponsored">${getGridCtaText()}</a>
-              ${regionalUrl ? `<a class="alt-link" data-sku="${p.id}" data-channel="assoc" data-region="${visitorCountry}" href="${regionalUrl}" target="_blank" rel="noopener sponsored">Also on ${regionStore.label}</a>` : ''}
+              <a class="btn-amazon" data-sku="${p.id}" data-asin="${p.asin}" data-channel="${channelKey}" href="${dpUrl}" target="${outboundTarget}" rel="noopener sponsored">${gridContainer.dataset.cta}</a>
+              ${regionalUrl ? `<a class="alt-link" data-sku="${p.id}" data-channel="assoc" data-region="${visitorCountry}" href="${regionalUrl}" target="${outboundTarget}" rel="noopener sponsored">Also on ${regionStore.label}</a>` : ''}
             </div>
           </div>
         </article>
@@ -2772,7 +2736,7 @@
       }
 
       emptyState.style.display = 'none';
-      // Visual Fast-Tap First Screen: 2-column numbered visual cards right above the fold (1 tap -> Amazon App)
+      // Visual Fast-Tap First Screen: 2-column numbered visual cards right above the fold
       heroContainer.innerHTML = '';
 
       if (isChannelLanding && !showAllAcrossChannels) {
@@ -3009,11 +2973,9 @@
       if (!link) return;
       const sku = link.getAttribute('data-sku');
       const href = link.getAttribute('href');
-      const asin = link.getAttribute('data-asin') || '';
-      const archerUrl = link.getAttribute('data-archer-url') || '';
       const isRegional = Boolean(link.getAttribute('data-region'));
       const rawChannel = String(link.getAttribute('data-channel') || '').trim().toLowerCase();
-      const channelKey = !isRegional && (rawChannel === 'archer' || Boolean(archerUrl))
+      const channelKey = !isRegional && rawChannel === 'archer'
         ? 'archer'
         : rawChannel && /^[a-z0-9_]+$/.test(rawChannel)
           ? rawChannel
@@ -3033,40 +2995,7 @@
           channel: channelKey,
         });
       }
-
-      const isPlainClick =
-        e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
-      if (!isPlainClick || !asin || isRegional) return;
-
-      const jump = buildAmazonJumpTargets(asin, ACTIVE_TAG, navigator.userAgent, navigator.maxTouchPoints, archerUrl);
-      if (jump.platform === 'android') {
-        e.preventDefault();
-        window.location.href = jump.primaryUri;
-      } else if (jump.platform === 'ios') {
-        e.preventDefault();
-        let appBackgrounded = false;
-        const onVis = () => {
-          if (document.visibilityState === 'hidden') appBackgrounded = true;
-        };
-        const onHide = () => {
-          appBackgrounded = true;
-        };
-        const cleanup = () => {
-          document.removeEventListener('visibilitychange', onVis);
-          window.removeEventListener('pagehide', onHide);
-        };
-        document.addEventListener('visibilitychange', onVis);
-        window.addEventListener('pagehide', onHide);
-        // Synchronous same-frame jump preserves WKWebView userActivation!
-        window.location.href = jump.primaryUri;
-        setTimeout(() => {
-          cleanup();
-          if (!appBackgrounded && document.visibilityState !== 'hidden') {
-            window.location.href = jump.fallbackUri;
-          }
-        }, 1450);
-      }
-      // Desktop: native <a target="_blank"> opens jump.webUrl cleanly with zero blocking
+      // Leave navigation to the original HTTPS link, including inside mobile webviews.
     }
 
     heroContainer.addEventListener('click', handleAmazonLinkClick);
