@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 14:15（沪）",
+  "updatedAt": "2026-12-31 15:16（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -14,8 +14,8 @@
     "scan",
     "foamgun",
     "chop",
-    "scrub",
     "door",
+    "scrub",
     "thera",
     "batter",
     "froth",
@@ -61,8 +61,8 @@
     "scan": "Featured Pick",
     "foamgun": "Featured Pick",
     "chop": "Featured Pick",
-    "scrub": "Featured Pick",
     "door": "Featured Pick",
+    "scrub": "Featured Pick",
     "thera": "Featured Pick",
     "batter": "Featured Pick",
     "froth": "Featured Pick",
@@ -78,8 +78,8 @@
       "skus": [
         "blast",
         "press",
-        "bissell",
         "door",
+        "bissell",
         "bed",
         "scrub",
         "steam",
@@ -115,10 +115,10 @@
       ]
     },
     "wyattfox901": {
-      "heroSku": "proscan",
+      "heroSku": "jump",
       "skus": [
-        "proscan",
         "jump",
+        "proscan",
         "foamgun",
         "pump",
         "scan",
@@ -166,10 +166,10 @@
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 5,
-      "d6h": 16,
-      "d24h": 1573,
-      "views": 3303
+      "d2h": 4,
+      "d6h": 10,
+      "d24h": 1574,
+      "views": 3304
     },
     {
       "id": "foam",
@@ -184,10 +184,10 @@
       "id": "steam",
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 1,
-      "d24h": 4,
-      "views": 2567
+      "d2h": 3,
+      "d6h": 4,
+      "d24h": 7,
+      "views": 2570
     },
     {
       "id": "clean",
@@ -211,28 +211,28 @@
       "id": "press",
       "keyword": "PRESS",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 193,
-      "d6h": 404,
-      "d24h": 543,
-      "views": 543
+      "d2h": 318,
+      "d6h": 542,
+      "d24h": 742,
+      "views": 742
     },
     {
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 29,
-      "d6h": 55,
-      "d24h": 87,
-      "views": 426
+      "d2h": 66,
+      "d6h": 87,
+      "d24h": 132,
+      "views": 471
     },
     {
       "id": "bed",
       "keyword": "BED",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 34,
-      "views": 329
+      "d2h": 1,
+      "d6h": 1,
+      "d24h": 35,
+      "views": 330
     }
   ]
 }
