@@ -1101,9 +1101,9 @@
 
     let visitorCountry = 'US';
     // AUTO_ORDER_START
-    const DEFAULT_ORDER = ["blast","foam","steam","clean","stain","proscan","bed","scan","foamgun","press","chop","scrub","jump","door","thera","batter","froth","groom","glow","spray","vac","bissell","pump","dash","balm","pan","light","pet","crack","scratch","wood","mug","glass","tape","mold","rust","drain","tineco","gb70","creami","lock","screen","opal","cafe","style"];
-    const DEFAULT_TAGS = {"blast":"Featured Pick","foam":"Featured Pick","steam":"Featured Pick","clean":"Featured Pick","stain":"Featured Pick","proscan":"Featured Pick","bed":"Featured Pick","scan":"Featured Pick","foamgun":"Featured Pick","press":"Featured Pick","chop":"Featured Pick","scrub":"Featured Pick","jump":"Featured Pick","door":"Featured Pick","thera":"Featured Pick","batter":"Featured Pick","froth":"Featured Pick","groom":"Featured Pick","glow":"Featured Pick","spray":"Viral Reel","vac":"Viral Reel"};
-    const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"blast","skus":["blast","press","bissell","door","bed","scrub","steam","jump","batter","proscan","foamgun","froth","pump","scan","foam","clean","stain","chop","spray","vac","dash","balm","pan","light","pet","crack","scratch","wood","mug","glass","tape","mold","rust","drain","tineco","screen"]},"wyattfox901":{"heroSku":"proscan","skus":["proscan","jump","foamgun","pump","scan","dash","balm","light","crack","scratch","gb70","screen"]},"jellyfish.7027794":{"heroSku":"stain","skus":["stain","groom"]},"badger.7920051":{"heroSku":"foam","skus":["foam","chop","batter","froth","creami","lock","opal","cafe"]},"tiger.3783648":{"heroSku":"clean","skus":["clean","thera","glow","style"]}};
+    const DEFAULT_ORDER = ["blast","foam","steam","clean","stain","proscan","bed","press","scan","foamgun","chop","scrub","jump","door","thera","batter","froth","groom","glow","cafe","spray","vac","bissell","pump","dash","balm","pan","light","pet","crack","scratch","wood","mug","glass","tape","mold","rust","drain","tineco","gb70","creami","lock","screen","opal","style"];
+    const DEFAULT_TAGS = {"blast":"Featured Pick","foam":"Featured Pick","steam":"Featured Pick","clean":"Featured Pick","stain":"Featured Pick","proscan":"Featured Pick","bed":"Featured Pick","press":"Featured Pick","scan":"Featured Pick","foamgun":"Featured Pick","chop":"Featured Pick","scrub":"Featured Pick","jump":"Featured Pick","door":"Featured Pick","thera":"Featured Pick","batter":"Featured Pick","froth":"Featured Pick","groom":"Featured Pick","glow":"Featured Pick","cafe":"Featured Pick","spray":"Viral Reel","vac":"Viral Reel"};
+    const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"blast","skus":["blast","press","bissell","door","bed","scrub","steam","jump","batter","proscan","foamgun","froth","pump","scan","foam","clean","stain","chop","spray","vac","dash","balm","pan","light","pet","crack","scratch","wood","mug","glass","tape","mold","rust","drain","tineco","screen"]},"wyattfox901":{"heroSku":"proscan","skus":["proscan","jump","foamgun","pump","scan","dash","balm","light","crack","scratch","gb70","screen"]},"jellyfish.7027794":{"heroSku":"stain","skus":["stain","groom"]},"badger.7920051":{"heroSku":"batter","skus":["batter","foam","chop","froth","cafe","creami","lock","opal"]},"tiger.3783648":{"heroSku":"clean","skus":["clean","thera","glow","style"]}};
     // AUTO_ORDER_END
 
     const PRODUCTS = [
@@ -1750,19 +1750,23 @@
       },
       {
         id: 'cafe',
+        itemNo: '21',
         owner: 'badger.7920051',
-        tier: 'RETIRED_COLD_SCROLL',
+        tier: 'S_ARCHER_HIGH',
+        isArcher: true,
+        commissionPct: 21,
         keyword: 'CAFE',
-        keywordAliases: ['cafe', 'espresso', 'breville', 'bes870'],
-        aliases: ['cafe', 'coffee', 'espresso', 'breville', 'latte', 'barista'],
-        title: 'Breville Barista Express Espresso Machine (BES870XL)',
-        desc: 'All-in-one stainless bean-to-espresso station with integrated conical burr grinder, digital PID temperature control, and microfoam steam wand.',
-        bestFor: 'Daily latte and americano drinkers who enjoy grinding fresh whole beans at home in ~90 seconds.',
-        howToUse: 'Grind fresh beans directly into the 54mm portafilter, tamp level, extract a 25–30s shot, and texture milk.',
-        buyingNote: 'Check 15.9" height clearance under upper kitchen cabinets for top bean-hopper refills.',
-        thumb: 'thumbs/b5_cafe.jpg',
-        asin: 'B00CH9QWOU',
-        searchQuery: 'stainless+espresso+machine+with+built+in+burr+grinder',
+        keywordAliases: ['cafe', '21', '#21', 'espresso', 'casabrews'],
+        aliases: ['cafe', '21', 'coffee', 'espresso', 'casabrews', 'latte', 'barista'],
+        title: 'CASABREWS CM5418 20-Bar Compact Stainless Steel Espresso Machine with Steam Milk Frother',
+        desc: 'Compact 20-bar stainless espresso maker with live pressure gauge and microfoam steam wand pulls rich golden crema and silky cafe lattes in 30 seconds.',
+        bestFor: 'Daily iced latte, cappuccino, and espresso drinkers replacing $7 coffee-shop runs on narrow apartment counters.',
+        howToUse: 'Dose and tamp ground espresso into the dual-spout portafilter, lock in to pull a 25–30s crema shot, and steam milk into velvety microfoam.',
+        buyingNote: 'Slim stainless footprint with 34 oz removable water tank fits easily under standard kitchen cabinets.',
+        thumb: 'thumbs/archer_cafe.jpg',
+        asin: 'B09X3WGJ3R',
+        archerUrl: 'https://www.amazon.com/dp/B09X3WGJ3R?maas=maas_adg_api_587358529646918801_static_12_113&ref_=aa_maas&tag=maas&aa_campaignid=CASABREWSe3e826c2&aa_adgroupid=3208fb1568e1523ecd334948a7c9a15d6b164b2b&aa_creativeid=aab36089de144e448e7800ba07b56991',
+        searchQuery: 'CASABREWS+CM5418+20+Bar+Stainless+Steel+Espresso+Machine',
         altLabel: 'Compare home espresso machines on Amazon',
         tool: {
           type: 'roi',
@@ -1772,7 +1776,7 @@
           freqMin: 1,
           freqMax: 21,
           unitLabel: 'fresh-ground home lattes/yr',
-          note: 'Tip: Freshly roasted whole espresso beans dial in cleanest around grind settings 4–8.'
+          note: 'Tip: Pre-warm the portafilter with a quick blank water shot for thicker golden crema.'
         }
       },
 

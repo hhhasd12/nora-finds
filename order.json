@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 10:45（沪）",
+  "updatedAt": "2026-12-31 11:15（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -9,9 +9,9 @@
     "stain",
     "proscan",
     "bed",
+    "press",
     "scan",
     "foamgun",
-    "press",
     "chop",
     "scrub",
     "jump",
@@ -21,6 +21,7 @@
     "froth",
     "groom",
     "glow",
+    "cafe",
     "spray",
     "vac",
     "bissell",
@@ -45,7 +46,6 @@
     "lock",
     "screen",
     "opal",
-    "cafe",
     "style"
   ],
   "tags": {
@@ -56,9 +56,9 @@
     "stain": "Featured Pick",
     "proscan": "Featured Pick",
     "bed": "Featured Pick",
+    "press": "Featured Pick",
     "scan": "Featured Pick",
     "foamgun": "Featured Pick",
-    "press": "Featured Pick",
     "chop": "Featured Pick",
     "scrub": "Featured Pick",
     "jump": "Featured Pick",
@@ -68,6 +68,7 @@
     "froth": "Featured Pick",
     "groom": "Featured Pick",
     "glow": "Featured Pick",
+    "cafe": "Featured Pick",
     "spray": "Viral Reel",
     "vac": "Viral Reel"
   },
@@ -138,16 +139,16 @@
       ]
     },
     "badger.7920051": {
-      "heroSku": "foam",
+      "heroSku": "batter",
       "skus": [
+        "batter",
         "foam",
         "chop",
-        "batter",
         "froth",
+        "cafe",
         "creami",
         "lock",
-        "opal",
-        "cafe"
+        "opal"
       ]
     },
     "tiger.3783648": {
@@ -165,10 +166,10 @@
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 7,
-      "d6h": 1354,
-      "d24h": 1566,
-      "views": 3296
+      "d2h": 4,
+      "d6h": 1356,
+      "d24h": 1568,
+      "views": 3298
     },
     {
       "id": "foam",
@@ -210,10 +211,10 @@
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 21,
-      "d6h": 50,
-      "d24h": 54,
-      "views": 393
+      "d2h": 13,
+      "d6h": 54,
+      "d24h": 58,
+      "views": 397
     },
     {
       "id": "bed",
@@ -225,13 +226,13 @@
       "views": 329
     },
     {
-      "id": "scan",
-      "keyword": "SCAN",
+      "id": "press",
+      "keyword": "PRESS",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 1,
-      "views": 260
+      "d2h": 72,
+      "d6h": 272,
+      "d24h": 272,
+      "views": 272
     }
   ]
 }
