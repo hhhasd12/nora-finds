@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 09:15（沪）",
+  "updatedAt": "2026-12-31 09:45（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -15,12 +15,12 @@
     "chop",
     "scrub",
     "jump",
-    "door",
     "batter",
     "thera",
     "froth",
     "groom",
     "glow",
+    "door",
     "spray",
     "vac",
     "bissell",
@@ -62,12 +62,12 @@
     "chop": "Featured Pick",
     "scrub": "Featured Pick",
     "jump": "Featured Pick",
-    "door": "Featured Pick",
     "batter": "Featured Pick",
     "thera": "Featured Pick",
     "froth": "Featured Pick",
     "groom": "Featured Pick",
     "glow": "Featured Pick",
+    "door": "Featured Pick",
     "spray": "Viral Reel",
     "vac": "Viral Reel"
   },
@@ -165,8 +165,8 @@
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 436,
-      "d6h": 1360,
+      "d2h": 123,
+      "d6h": 1355,
       "d24h": 1564,
       "views": 3294
     },
@@ -210,18 +210,18 @@
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 41,
-      "d6h": 41,
-      "d24h": 46,
-      "views": 384
+      "d2h": 34,
+      "d6h": 43,
+      "d24h": 47,
+      "views": 386
     },
     {
       "id": "bed",
       "keyword": "BED",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 3,
-      "d24h": 50,
+      "d6h": 1,
+      "d24h": 40,
       "views": 329
     },
     {
