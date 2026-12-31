@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 07:14（沪）",
+  "updatedAt": "2027-01-01 07:44（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -11,8 +11,8 @@
     "proscan",
     "bed",
     "jump",
-    "scan",
     "foamgun",
+    "scan",
     "door",
     "chop",
     "scrub",
@@ -58,8 +58,8 @@
     "proscan": "Featured Pick",
     "bed": "Featured Pick",
     "jump": "Featured Pick",
-    "scan": "Featured Pick",
     "foamgun": "Featured Pick",
+    "scan": "Featured Pick",
     "door": "Featured Pick",
     "chop": "Featured Pick",
     "scrub": "Featured Pick",
@@ -77,8 +77,8 @@
       "heroSku": "press",
       "skus": [
         "press",
-        "blast",
         "door",
+        "blast",
         "steam",
         "bed",
         "scrub",
@@ -115,10 +115,10 @@
       ]
     },
     "wyattfox901": {
-      "heroSku": "jump",
+      "heroSku": "proscan",
       "skus": [
-        "jump",
         "proscan",
+        "jump",
         "foamgun",
         "scan",
         "pump",
@@ -168,7 +168,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 1,
       "d6h": 4,
-      "d24h": 464,
+      "d24h": 151,
       "views": 3322
     },
     {
@@ -184,10 +184,10 @@
       "id": "steam",
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 136,
-      "d6h": 136,
-      "d24h": 142,
-      "views": 2708
+      "d2h": 158,
+      "d6h": 229,
+      "d24h": 235,
+      "views": 2801
     },
     {
       "id": "clean",
@@ -212,18 +212,18 @@
       "keyword": "PRESS",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 5,
-      "d24h": 1345,
+      "d6h": 4,
+      "d24h": 1286,
       "views": 1345
     },
     {
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 62,
-      "d6h": 62,
-      "d24h": 208,
-      "views": 551
+      "d2h": 168,
+      "d6h": 174,
+      "d24h": 311,
+      "views": 663
     },
     {
       "id": "bed",
