@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 05:13（沪）",
+  "updatedAt": "2027-01-01 05:43（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -74,10 +74,10 @@
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "blast",
+      "heroSku": "press",
       "skus": [
-        "blast",
         "press",
+        "blast",
         "door",
         "steam",
         "bed",
@@ -166,9 +166,9 @@
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 2,
+      "d2h": 1,
       "d6h": 5,
-      "d24h": 1379,
+      "d24h": 1159,
       "views": 3321
     },
     {
@@ -184,10 +184,10 @@
       "id": "steam",
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 1,
-      "d24h": 6,
-      "views": 2572
+      "d2h": 71,
+      "d6h": 72,
+      "d24h": 77,
+      "views": 2643
     },
     {
       "id": "clean",
@@ -211,7 +211,7 @@
       "id": "press",
       "keyword": "PRESS",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 4,
+      "d2h": 1,
       "d6h": 7,
       "d24h": 1345,
       "views": 1345
@@ -220,10 +220,10 @@
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 146,
-      "views": 489
+      "d2h": 6,
+      "d6h": 6,
+      "d24h": 152,
+      "views": 495
     },
     {
       "id": "bed",
