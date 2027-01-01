@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 17:19（沪）",
+  "updatedAt": "2027-01-01 18:19（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -74,11 +74,11 @@
   },
   "byAccount": {
     "norasimmons105": {
-      "heroSku": "press",
+      "heroSku": "stain",
       "skus": [
-        "press",
-        "steam",
         "stain",
+        "steam",
+        "press",
         "blast",
         "door",
         "bed",
@@ -166,37 +166,37 @@
       "id": "blast",
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 1,
+      "d2h": 0,
       "d6h": 1,
-      "d24h": 15,
+      "d24h": 11,
       "views": 3323
     },
     {
       "id": "steam",
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 12,
-      "d6h": 26,
-      "d24h": 328,
-      "views": 2898
+      "d2h": 14,
+      "d6h": 35,
+      "d24h": 338,
+      "views": 2908
     },
     {
       "id": "foam",
       "keyword": "FOAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 2874
+      "d2h": 1,
+      "d6h": 1,
+      "d24h": 1,
+      "views": 2875
     },
     {
       "id": "stain",
       "keyword": "STAIN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 126,
-      "d6h": 152,
-      "d24h": 166,
-      "views": 1521
+      "d2h": 190,
+      "d6h": 241,
+      "d24h": 259,
+      "views": 1614
     },
     {
       "id": "clean",
@@ -213,7 +213,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 264,
+      "d24h": 78,
       "views": 1345
     },
     {
@@ -229,10 +229,10 @@
       "id": "foamgun",
       "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 10,
-      "d6h": 59,
-      "d24h": 131,
-      "views": 388
+      "d2h": 14,
+      "d6h": 61,
+      "d24h": 139,
+      "views": 396
     }
   ]
 }
