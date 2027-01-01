@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 07:25（沪）",
+  "updatedAt": "2027-01-02 07:55（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -139,11 +139,11 @@
       ]
     },
     "badger.7920051": {
-      "heroSku": "chop",
+      "heroSku": "foam",
       "skus": [
+        "foam",
         "chop",
         "batter",
-        "foam",
         "froth",
         "cafe",
         "creami",
@@ -186,7 +186,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 4,
       "d6h": 93,
-      "d24h": 394,
+      "d24h": 301,
       "views": 3102
     },
     {
@@ -222,7 +222,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 121,
+      "d24h": 9,
       "views": 672
     },
     {
@@ -231,7 +231,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 67,
-      "d24h": 242,
+      "d24h": 226,
       "views": 500
     }
   ]
