@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01 12:16（沪）",
+  "updatedAt": "2027-01-01 12:47（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
-    "foam",
     "steam",
+    "foam",
     "clean",
     "stain",
     "press",
@@ -50,8 +50,8 @@
   ],
   "tags": {
     "blast": "Featured Pick",
-    "foam": "Featured Pick",
     "steam": "Featured Pick",
+    "foam": "Featured Pick",
     "clean": "Featured Pick",
     "stain": "Featured Pick",
     "press": "Featured Pick",
@@ -167,9 +167,18 @@
       "keyword": "BLAST",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 1,
+      "d6h": 0,
       "d24h": 24,
       "views": 3322
+    },
+    {
+      "id": "steam",
+      "keyword": "STEAM",
+      "tier": "S_ARCHER_HIGH",
+      "d2h": 2,
+      "d6h": 166,
+      "d24h": 307,
+      "views": 2874
     },
     {
       "id": "foam",
@@ -179,15 +188,6 @@
       "d6h": 0,
       "d24h": 0,
       "views": 2874
-    },
-    {
-      "id": "steam",
-      "keyword": "STEAM",
-      "tier": "S_ARCHER_HIGH",
-      "d2h": 8,
-      "d6h": 230,
-      "d24h": 306,
-      "views": 2873
     },
     {
       "id": "clean",
@@ -202,10 +202,10 @@
       "id": "stain",
       "keyword": "STAIN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 16,
-      "d6h": 18,
-      "d24h": 18,
-      "views": 1373
+      "d2h": 8,
+      "d6h": 22,
+      "d24h": 22,
+      "views": 1377
     },
     {
       "id": "press",
@@ -220,19 +220,19 @@
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 169,
-      "d24h": 267,
-      "views": 664
+      "d2h": 1,
+      "d6h": 114,
+      "d24h": 268,
+      "views": 665
     },
     {
       "id": "foamgun",
       "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 24,
-      "d6h": 77,
-      "d24h": 83,
-      "views": 335
+      "d2h": 13,
+      "d6h": 84,
+      "d24h": 90,
+      "views": 342
     }
   ]
 }
