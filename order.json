@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 12:47（沪）",
+  "updatedAt": "2027-01-01 13:17（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -118,8 +118,8 @@
       "heroSku": "proscan",
       "skus": [
         "proscan",
-        "jump",
         "foamgun",
+        "jump",
         "scan",
         "pump",
         "dash",
@@ -168,7 +168,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 24,
+      "d24h": 22,
       "views": 3322
     },
     {
@@ -213,7 +213,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 995,
+      "d24h": 921,
       "views": 1345
     },
     {
@@ -222,7 +222,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 1,
       "d6h": 114,
-      "d24h": 268,
+      "d24h": 260,
       "views": 665
     },
     {
