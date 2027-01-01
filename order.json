@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 08:45（沪）",
+  "updatedAt": "2027-01-01 09:15（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -79,12 +79,12 @@
         "press",
         "door",
         "blast",
+        "stain",
         "steam",
         "bed",
         "scrub",
-        "froth",
-        "stain",
         "foamgun",
+        "froth",
         "proscan",
         "jump",
         "batter",
@@ -139,11 +139,11 @@
       ]
     },
     "badger.7920051": {
-      "heroSku": "batter",
+      "heroSku": "chop",
       "skus": [
+        "chop",
         "batter",
         "foam",
-        "chop",
         "froth",
         "cafe",
         "creami",
@@ -168,7 +168,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 3,
-      "d24h": 33,
+      "d24h": 28,
       "views": 3322
     },
     {
@@ -213,7 +213,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 4,
-      "d24h": 1180,
+      "d24h": 1145,
       "views": 1345
     },
     {
@@ -222,7 +222,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 113,
       "d6h": 175,
-      "d24h": 292,
+      "d24h": 280,
       "views": 664
     },
     {
