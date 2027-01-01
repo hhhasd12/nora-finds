@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 22:21（沪）",
+  "updatedAt": "2027-01-02 03:53（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -78,8 +78,8 @@
       "skus": [
         "stain",
         "steam",
-        "press",
         "blast",
+        "press",
         "door",
         "bed",
         "scrub",
@@ -166,10 +166,10 @@
       "id": "stain",
       "keyword": "STAIN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 1378,
-      "d6h": 2528,
-      "d24h": 2597,
-      "views": 3952
+      "d2h": 160,
+      "d6h": 1465,
+      "d24h": 3424,
+      "views": 4779
     },
     {
       "id": "blast",
@@ -177,26 +177,26 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 7,
+      "d24h": 3,
       "views": 3323
     },
     {
       "id": "steam",
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 32,
-      "d6h": 58,
-      "d24h": 382,
-      "views": 2952
+      "d2h": 42,
+      "d6h": 108,
+      "d24h": 479,
+      "views": 3051
     },
     {
       "id": "foam",
       "keyword": "FOAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 1,
-      "d6h": 2,
-      "d24h": 2,
-      "views": 2876
+      "d2h": 3,
+      "d6h": 3,
+      "d24h": 5,
+      "views": 2879
     },
     {
       "id": "clean",
@@ -211,28 +211,28 @@
       "id": "press",
       "keyword": "PRESS",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 1,
-      "d6h": 2,
-      "d24h": 20,
+      "d2h": 0,
+      "d6h": 0,
+      "d24h": 3,
       "views": 1347
     },
     {
       "id": "proscan",
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 2,
-      "d6h": 4,
-      "d24h": 182,
-      "views": 671
+      "d2h": 0,
+      "d6h": 1,
+      "d24h": 183,
+      "views": 672
     },
     {
       "id": "foamgun",
       "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 7,
-      "d6h": 30,
-      "d24h": 155,
-      "views": 412
+      "d2h": 41,
+      "d6h": 68,
+      "d24h": 217,
+      "views": 474
     }
   ]
 }
