@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 10:46（沪）",
+  "updatedAt": "2027-01-01 11:46（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -9,8 +9,8 @@
     "stain",
     "press",
     "proscan",
-    "bed",
     "foamgun",
+    "bed",
     "jump",
     "scan",
     "door",
@@ -56,8 +56,8 @@
     "stain": "Featured Pick",
     "press": "Featured Pick",
     "proscan": "Featured Pick",
-    "bed": "Featured Pick",
     "foamgun": "Featured Pick",
+    "bed": "Featured Pick",
     "jump": "Featured Pick",
     "scan": "Featured Pick",
     "door": "Featured Pick",
@@ -77,8 +77,8 @@
       "heroSku": "press",
       "skus": [
         "press",
-        "door",
         "steam",
+        "door",
         "blast",
         "stain",
         "bed",
@@ -168,7 +168,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 1,
-      "d24h": 26,
+      "d24h": 24,
       "views": 3322
     },
     {
@@ -184,10 +184,10 @@
       "id": "steam",
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 11,
-      "d6h": 300,
+      "d2h": 8,
+      "d6h": 230,
       "d24h": 306,
-      "views": 2872
+      "views": 2873
     },
     {
       "id": "clean",
@@ -202,10 +202,10 @@
       "id": "stain",
       "keyword": "STAIN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 14,
-      "d6h": 14,
-      "d24h": 14,
-      "views": 1369
+      "d2h": 16,
+      "d6h": 18,
+      "d24h": 18,
+      "views": 1373
     },
     {
       "id": "press",
@@ -213,7 +213,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 1115,
+      "d24h": 1037,
       "views": 1345
     },
     {
@@ -221,18 +221,18 @@
       "keyword": "PROSCAN",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 175,
-      "d24h": 271,
+      "d6h": 169,
+      "d24h": 267,
       "views": 664
     },
     {
-      "id": "bed",
-      "keyword": "BED",
+      "id": "foamgun",
+      "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 1,
-      "views": 330
+      "d2h": 24,
+      "d6h": 77,
+      "d24h": 83,
+      "views": 335
     }
   ]
 }
