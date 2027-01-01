@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 07:44（沪）",
+  "updatedAt": "2027-01-01 08:15（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -82,6 +82,7 @@
         "steam",
         "bed",
         "scrub",
+        "stain",
         "foamgun",
         "proscan",
         "froth",
@@ -89,7 +90,6 @@
         "batter",
         "foam",
         "clean",
-        "stain",
         "scan",
         "chop",
         "spray",
@@ -168,7 +168,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 1,
       "d6h": 4,
-      "d24h": 151,
+      "d24h": 35,
       "views": 3322
     },
     {
@@ -213,7 +213,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 4,
-      "d24h": 1286,
+      "d24h": 1206,
       "views": 1345
     },
     {
@@ -222,7 +222,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 168,
       "d6h": 174,
-      "d24h": 311,
+      "d24h": 292,
       "views": 663
     },
     {
