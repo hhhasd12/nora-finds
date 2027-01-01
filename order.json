@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 03:53（沪）",
+  "updatedAt": "2027-01-02 05:24（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -82,7 +82,6 @@
         "press",
         "door",
         "bed",
-        "scrub",
         "chop",
         "foamgun",
         "froth",
@@ -92,6 +91,7 @@
         "foam",
         "clean",
         "scan",
+        "scrub",
         "spray",
         "vac",
         "bissell",
@@ -166,10 +166,10 @@
       "id": "stain",
       "keyword": "STAIN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 160,
-      "d6h": 1465,
-      "d24h": 3424,
-      "views": 4779
+      "d2h": 81,
+      "d6h": 476,
+      "d24h": 3505,
+      "views": 4860
     },
     {
       "id": "blast",
@@ -177,23 +177,23 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 3,
+      "d24h": 2,
       "views": 3323
     },
     {
       "id": "steam",
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 42,
-      "d6h": 108,
-      "d24h": 479,
-      "views": 3051
+      "d2h": 47,
+      "d6h": 119,
+      "d24h": 526,
+      "views": 3098
     },
     {
       "id": "foam",
       "keyword": "FOAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 3,
+      "d2h": 0,
       "d6h": 3,
       "d24h": 5,
       "views": 2879
@@ -213,7 +213,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 3,
+      "d24h": 2,
       "views": 1347
     },
     {
@@ -229,10 +229,10 @@
       "id": "foamgun",
       "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 41,
-      "d6h": 68,
-      "d24h": 217,
-      "views": 474
+      "d2h": 26,
+      "d6h": 87,
+      "d24h": 242,
+      "views": 500
     }
   ]
 }
