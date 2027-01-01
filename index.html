@@ -933,13 +933,20 @@
       JP: { label: 'Amazon.co.jp', host: 'www.amazon.co.jp', tag: '' },
     };
 
-    function sanitizeHandleToken(raw) {
-      return String(raw || '').trim().toLowerCase().replace(/^@/, '').replace(/[^a-z0-9_.]/g, '');
+    function sanitizeHandleToken(raw, exact = false) {
+      const value = String(raw || '').trim().toLowerCase().replace(/^@/, '');
+      const clean = value.replace(/[^a-z0-9_.]/g, '');
+      return exact && clean !== value ? '' : clean;
     }
 
-    function normalizeAccountParam(raw) {
-      const s = sanitizeHandleToken(raw);
-      const compact = s.replace(/\./g, '');
+    function normalizeAccountParam(raw, exact = false) {
+      const s = sanitizeHandleToken(raw, exact);
+      if (exact) {
+        const handle = Object.keys(CHANNEL_PROFILES).find((key) => s === key || s === key.replace(/\./g, ''));
+        if (handle) return handle;
+      }
+      // Only display routing accepts legacy prefix matches; exact aliases work for both.
+      const compact = exact ? '' : s.replace(/\./g, '');
       if (s === 'wyatt' || s === 'auto' || compact.startsWith('wyattfox')) return 'wyattfox901';
       if (
         s === 'kitchen' ||
@@ -985,11 +992,11 @@
       return '';
     }
 
-    function detectPathnameChannel(pathname) {
+    function detectPathnameChannel(pathname, exact = false) {
       const segs = String(pathname || '').split('/').filter(Boolean);
       for (let i = segs.length - 1; i >= 0; i--) {
         if (segs[i].endsWith('.html')) continue;
-        const hit = normalizeAccountParam(segs[i]);
+        const hit = normalizeAccountParam(segs[i], exact);
         if (hit) return { channel: hit, isSubdir: true };
       }
       return { channel: '', isSubdir: false };
@@ -998,7 +1005,8 @@
     function resolveActiveRouting(searchStr, pathname) {
       const qParams = new URLSearchParams(searchStr || '');
       const pathInfo = detectPathnameChannel(pathname);
-      const rawAccParam = sanitizeHandleToken(qParams.get('acc') || qParams.get('channel'));
+      const accountParam = qParams.get('acc') || qParams.get('channel');
+      const rawAccParam = sanitizeHandleToken(accountParam);
       const rawSrc = String(qParams.get('src') || qParams.get('utm_source') || '').trim().toLowerCase();
       const isTkSrc = rawSrc === 'tk' || rawSrc === 'tiktok';
       const tkMeta = rawAccParam ? TK_CHANNEL_MAP[rawAccParam] || null : null;
@@ -1017,7 +1025,11 @@
             platform: 'tiktok',
           }
         : { ...baseChannel, platform: 'instagram' };
-      const trafficAccount = isTkAttribution ? rawAccParam : accountKey;
+      // Keep legacy prefix matches and default branding out of attribution.
+      const exactHandle = sanitizeHandleToken(accountParam, true);
+      const trafficAccount = Object.prototype.hasOwnProperty.call(TK_CHANNEL_MAP, exactHandle)
+        ? exactHandle
+        : normalizeAccountParam(exactHandle, true) || detectPathnameChannel(pathname, true).channel || 'direct';
       const rawExp = String(qParams.get('exp') || '').trim().toLowerCase();
       const expGroup = EXP_TAGS[rawExp] ? (EXP_TAGS[rawExp] === 'expactrl-20' ? 'a' : 'b') : '';
       const tag = EXP_TAGS[rawExp] || channel.tag || 'norafinds0d8-20';
@@ -1077,8 +1089,8 @@
 
     let visitorCountry = 'US';
     // AUTO_ORDER_START
-    const DEFAULT_ORDER = ["blast","stain","steam","foam","clean","press","proscan","foamgun","bed","jump","scan","door","chop","scrub","batter","froth","groom","glow","cafe","thera","spray","vac","bissell","pump","dash","balm","pan","light","pet","crack","scratch","wood","mug","glass","tape","mold","rust","drain","tineco","gb70","creami","lock","screen","opal","style"];
-    const DEFAULT_TAGS = {"blast":"Featured Pick","stain":"Featured Pick","steam":"Featured Pick","foam":"Featured Pick","clean":"Featured Pick","press":"Featured Pick","proscan":"Featured Pick","foamgun":"Featured Pick","bed":"Featured Pick","jump":"Featured Pick","scan":"Featured Pick","door":"Featured Pick","chop":"Featured Pick","scrub":"Featured Pick","batter":"Featured Pick","froth":"Featured Pick","groom":"Featured Pick","glow":"Featured Pick","cafe":"Featured Pick","thera":"Featured Pick","spray":"Viral Reel","vac":"Viral Reel"};
+    const DEFAULT_ORDER = ["stain","blast","steam","foam","clean","press","proscan","foamgun","bed","jump","scan","door","chop","scrub","batter","froth","groom","glow","cafe","thera","spray","vac","bissell","pump","dash","balm","pan","light","pet","crack","scratch","wood","mug","glass","tape","mold","rust","drain","tineco","gb70","creami","lock","screen","opal","style"];
+    const DEFAULT_TAGS = {"stain":"Featured Pick","blast":"Featured Pick","steam":"Featured Pick","foam":"Featured Pick","clean":"Featured Pick","press":"Featured Pick","proscan":"Featured Pick","foamgun":"Featured Pick","bed":"Featured Pick","jump":"Featured Pick","scan":"Featured Pick","door":"Featured Pick","chop":"Featured Pick","scrub":"Featured Pick","batter":"Featured Pick","froth":"Featured Pick","groom":"Featured Pick","glow":"Featured Pick","cafe":"Featured Pick","thera":"Featured Pick","spray":"Viral Reel","vac":"Viral Reel"};
     const DEFAULT_BY_ACCOUNT = {"norasimmons105":{"heroSku":"stain","skus":["stain","steam","press","blast","door","bed","scrub","chop","foamgun","froth","proscan","jump","batter","foam","clean","scan","spray","vac","bissell","pump","dash","balm","pan","light","pet","crack","scratch","wood","mug","glass","tape","mold","rust","drain","tineco","screen"]},"wyattfox901":{"heroSku":"proscan","skus":["proscan","foamgun","jump","scan","pump","dash","balm","light","crack","scratch","gb70","screen"]},"jellyfish.7027794":{"heroSku":"stain","skus":["stain","groom"]},"badger.7920051":{"heroSku":"chop","skus":["chop","batter","foam","froth","cafe","creami","lock","opal"]},"tiger.3783648":{"heroSku":"clean","skus":["clean","glow","thera","style"]}};
     // AUTO_ORDER_END
 
@@ -2835,18 +2847,15 @@
 
     function resolveTrafficSource() {
       const rawSrc = (params.get('src') || params.get('utm_source') || '').trim().toLowerCase();
-      if (rawSrc === 'dm' || rawSrc === 'comment' || rawSrc === 'autodm') return 'dm';
+      if (rawSrc === 'ig' || rawSrc === 'comment') return rawSrc;
+      if (rawSrc === 'dm' || rawSrc === 'autodm') return 'dm';
       if (rawSrc === 'story' || rawSrc === 'ig_story') return 'story';
-      if (rawSrc === 'bio' || rawSrc === 'ig' || rawSrc === 'profile') return 'bio';
+      if (rawSrc === 'bio' || rawSrc === 'profile') return 'bio';
       if (rawSrc === 'tk' || rawSrc === 'tiktok') return 'tk';
-      if (routing.isTkAttribution) return 'tk';
-      const ref = (document.referrer || '').toLowerCase();
-      if (ref.includes('instagram.com')) return initialKw ? 'dm' : 'bio';
-      if (ref.includes('tiktok.com')) return 'tk';
-      return initialKw ? 'dm' : 'bio';
+      return 'direct';
     }
     const trafficSource = resolveTrafficSource();
-    const trafficAccount = routing.trafficAccount || activeAccountKey;
+    const { trafficAccount } = routing;
     const trafficTrack = routing.pipelineTrack || 'creative_us';
     const cleanTagKey = ACTIVE_TAG.replace(/[^a-z0-9]/gi, '').toLowerCase();
 
