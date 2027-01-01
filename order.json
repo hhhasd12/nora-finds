@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 11:46（沪）",
+  "updatedAt": "2027-01-01 12:16（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "blast",
@@ -78,9 +78,9 @@
       "skus": [
         "press",
         "steam",
-        "door",
         "blast",
         "stain",
+        "door",
         "bed",
         "scrub",
         "foamgun",
@@ -213,7 +213,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 1037,
+      "d24h": 995,
       "views": 1345
     },
     {
