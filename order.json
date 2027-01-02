@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 09:14（沪）",
+  "updatedAt": "2027-01-02 15:44（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -16,12 +16,12 @@
     "door",
     "chop",
     "scrub",
+    "groom",
     "batter",
     "froth",
-    "groom",
-    "glow",
     "cafe",
     "thera",
+    "glow",
     "spray",
     "vac",
     "bissell",
@@ -63,12 +63,12 @@
     "door": "Featured Pick",
     "chop": "Featured Pick",
     "scrub": "Featured Pick",
+    "groom": "Featured Pick",
     "batter": "Featured Pick",
     "froth": "Featured Pick",
-    "groom": "Featured Pick",
-    "glow": "Featured Pick",
     "cafe": "Featured Pick",
     "thera": "Featured Pick",
+    "glow": "Featured Pick",
     "spray": "Viral Reel",
     "vac": "Viral Reel"
   },
@@ -155,8 +155,8 @@
       "heroSku": "clean",
       "skus": [
         "clean",
-        "glow",
         "thera",
+        "glow",
         "style"
       ]
     }
@@ -166,10 +166,10 @@
       "id": "stain",
       "keyword": "STAIN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 2,
-      "d6h": 95,
-      "d24h": 3519,
-      "views": 4874
+      "d2h": 4,
+      "d6h": 7,
+      "d24h": 3487,
+      "views": 4882
     },
     {
       "id": "blast",
@@ -184,10 +184,10 @@
       "id": "steam",
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 2,
-      "d6h": 51,
-      "d24h": 241,
-      "views": 3102
+      "d2h": 0,
+      "d6h": 1,
+      "d24h": 217,
+      "views": 3103
     },
     {
       "id": "foam",
@@ -222,7 +222,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 8,
+      "d24h": 5,
       "views": 672
     },
     {
@@ -230,8 +230,8 @@
       "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 26,
-      "d24h": 212,
+      "d6h": 0,
+      "d24h": 122,
       "views": 500
     }
   ]
