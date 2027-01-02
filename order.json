@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 17:46（沪）",
+  "updatedAt": "2027-01-02 19:24（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -151,7 +151,7 @@
         "opal"
       ]
     },
-    "tiger.3783648": {
+    "charleswhite2920006": {
       "heroSku": "clean",
       "skus": [
         "clean",
@@ -166,10 +166,10 @@
       "id": "stain",
       "keyword": "STAIN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 1,
-      "d6h": 7,
-      "d24h": 3362,
-      "views": 4883
+      "d2h": 2,
+      "d6h": 8,
+      "d24h": 3214,
+      "views": 4884
     },
     {
       "id": "blast",
@@ -186,7 +186,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 205,
+      "d24h": 187,
       "views": 3103
     },
     {
@@ -195,7 +195,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 5,
+      "d24h": 4,
       "views": 2879
     },
     {
@@ -213,7 +213,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 2,
+      "d24h": 1,
       "views": 1347
     },
     {
@@ -231,7 +231,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 112,
+      "d24h": 102,
       "views": 500
     }
   ]
