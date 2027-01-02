@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 19:24（沪）",
+  "updatedAt": "2027-01-02 20:58（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -77,13 +77,13 @@
       "heroSku": "stain",
       "skus": [
         "stain",
-        "press",
         "blast",
+        "press",
         "steam",
         "door",
-        "chop",
-        "foamgun",
         "froth",
+        "foamgun",
+        "chop",
         "proscan",
         "jump",
         "batter",
@@ -139,11 +139,11 @@
       ]
     },
     "badger.7920051": {
-      "heroSku": "foam",
+      "heroSku": "batter",
       "skus": [
+        "batter",
         "foam",
         "chop",
-        "batter",
         "froth",
         "cafe",
         "creami",
@@ -166,9 +166,9 @@
       "id": "stain",
       "keyword": "STAIN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 2,
-      "d6h": 8,
-      "d24h": 3214,
+      "d2h": 0,
+      "d6h": 2,
+      "d24h": 1845,
       "views": 4884
     },
     {
@@ -186,7 +186,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 187,
+      "d24h": 176,
       "views": 3103
     },
     {
@@ -213,7 +213,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 1,
+      "d24h": 0,
       "views": 1347
     },
     {
@@ -222,7 +222,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 4,
+      "d24h": 3,
       "views": 672
     },
     {
@@ -231,7 +231,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 102,
+      "d24h": 95,
       "views": 500
     }
   ]
