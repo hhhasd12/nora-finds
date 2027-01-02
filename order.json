@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 20:58（沪）",
+  "updatedAt": "2027-01-02 21:29（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -77,8 +77,8 @@
       "heroSku": "stain",
       "skus": [
         "stain",
-        "blast",
         "press",
+        "blast",
         "steam",
         "door",
         "froth",
@@ -166,10 +166,10 @@
       "id": "stain",
       "keyword": "STAIN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 2,
-      "d24h": 1845,
-      "views": 4884
+      "d2h": 2,
+      "d6h": 4,
+      "d24h": 1688,
+      "views": 4886
     },
     {
       "id": "blast",
@@ -186,7 +186,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 176,
+      "d24h": 167,
       "views": 3103
     },
     {
@@ -195,7 +195,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 4,
+      "d24h": 3,
       "views": 2879
     },
     {
@@ -211,10 +211,10 @@
       "id": "press",
       "keyword": "PRESS",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 0,
-      "views": 1347
+      "d2h": 2,
+      "d6h": 2,
+      "d24h": 2,
+      "views": 1349
     },
     {
       "id": "proscan",
@@ -229,10 +229,10 @@
       "id": "foamgun",
       "keyword": "FOAMGUN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 0,
-      "d6h": 0,
-      "d24h": 95,
-      "views": 500
+      "d2h": 113,
+      "d6h": 113,
+      "d24h": 208,
+      "views": 613
     }
   ]
 }
