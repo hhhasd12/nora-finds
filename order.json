@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 15:44（沪）",
+  "updatedAt": "2027-01-02 17:46（沪）",
   "sortRule": "ProvenViral(views>=5000|d6h>=1500) -> Tier-S CashCow -> Validated(views>=1000) -> Tier-A Impulse -> Tier-B Anchor -> RetiredColdScroll(bottom)",
   "order": [
     "stain",
@@ -16,9 +16,9 @@
     "door",
     "chop",
     "scrub",
-    "groom",
     "batter",
     "froth",
+    "groom",
     "cafe",
     "thera",
     "glow",
@@ -63,9 +63,9 @@
     "door": "Featured Pick",
     "chop": "Featured Pick",
     "scrub": "Featured Pick",
-    "groom": "Featured Pick",
     "batter": "Featured Pick",
     "froth": "Featured Pick",
+    "groom": "Featured Pick",
     "cafe": "Featured Pick",
     "thera": "Featured Pick",
     "glow": "Featured Pick",
@@ -166,10 +166,10 @@
       "id": "stain",
       "keyword": "STAIN",
       "tier": "S_ARCHER_HIGH",
-      "d2h": 4,
+      "d2h": 1,
       "d6h": 7,
-      "d24h": 3487,
-      "views": 4882
+      "d24h": 3362,
+      "views": 4883
     },
     {
       "id": "blast",
@@ -177,7 +177,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 1,
+      "d24h": 0,
       "views": 3323
     },
     {
@@ -185,8 +185,8 @@
       "keyword": "STEAM",
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
-      "d6h": 1,
-      "d24h": 217,
+      "d6h": 0,
+      "d24h": 205,
       "views": 3103
     },
     {
@@ -222,7 +222,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 5,
+      "d24h": 4,
       "views": 672
     },
     {
@@ -231,7 +231,7 @@
       "tier": "S_ARCHER_HIGH",
       "d2h": 0,
       "d6h": 0,
-      "d24h": 122,
+      "d24h": 112,
       "views": 500
     }
   ]
